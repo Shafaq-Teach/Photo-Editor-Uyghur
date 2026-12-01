@@ -1,0 +1,4298 @@
+# Uyghur (ug) catalog. Columns, separated by a TAB:  context <TAB> source <TAB> translation
+# Clean-room literary Uyghur localization for PhotoCraft.
+# Strict Uyghur typography standards with UKIJ Ekran font.
+
+	Paper Width	قەغەز كەڭلىكى
+	Paper Height	قەغەز ئېگىزلىكى
+	Rows	قۇرلار
+	Number	سانى
+	Top:	ئۈستى:
+	Left:	سول:
+	Bottom:	Alt:
+	Right:	ئوڭ:
+	Target:	نىشان:
+	Selected Artboards	تاللانغان خىزمەت تاختىلىرى
+	Center Columns	ئىستونلارنى ئوتتۇرىغا توغرىلاش
+	Clear Existing Guides	مەۋجۇت يېتەكچى سىزىقلارنى تازىلاش
+	Invalid guide layout	ئىناۋەتسىز يېتەكچى سىزىق ئورۇنلاشتۇرۇشى
+	Leave empty for automatic size	ئاپتوماتىك چوڭلۇق ئۈچۈن بوش قالدۇرۇڭ
+	5 Columns, 3 Rows	5 ئىستون، 3 قۇر
+	8 Columns	8 ئىستون
+	12 Columns	12 ئىستون
+	File	ھۆججەت
+	Edit	تەھرىر
+	Image	تەسۋىر
+	Layer	قەۋەت
+	Type	تېكىست
+	Select	تاللاش
+	Scope	دائىرە
+	Top Left	ئۈستۈنكى سول
+	Top Right	ئۈستۈنكى ئوڭ
+	Bottom Left	سول Alt
+	Bottom Right	ئوڭ Alt
+	Filter	سۈزگۈچ
+	View	كۆرۈنۈش
+	Window	كۆزنەك
+	Help	ياردەم
+	(coming soon)	(پات يېقىندا)
+	New…	يېڭى…
+	New from Clipboard	چاپلاش تاختىسىدىن يېڭى قۇرۇش
+	Open…	ئېچىش…
+	Open As…	باشقا شەكىلدە ئېچىش…
+	Open EXR Parts…	EXR بۆلەكلىرىنى ئېچىش…
+	Add beauty precomp from the AOVs	AOV دىن گۈزەللىك ئۈلگىسىنى قوشۇڭ
+	Both	ئىككىلىسى
+	Left	سول
+	Right	ئوڭ
+	Open Recent	يېقىنقىلارنى ئېچىش
+	Clear Recent Files	يېقىنقى ھۆججەتلەرنى تازىلاش
+	Clear Recent File List	يېقىنقى ھۆججەتلەر تىزىمىنى تازىلاش
+	Remove from Recent	يېقىنقىلاردىن چىقىرىۋېتىش
+	Remove {name} from Recent	{name} نى يېقىنقىلاردىن چىقىرىۋېتىش
+	Close	تاقاش
+	Minimize	كىچىكلىتىش
+	Maximize	چوڭايتىش
+	Restore	ئەسلىگە كەلتۈرۈش
+	Close All	ھەممىنى تاقاش
+	Close Others	باشقىلارنى تاقاش
+	New Document…	يېڭى پۈتۈك…
+	Open Document…	پۈتۈكنى ئېچىش…
+	Consolidate All to Here	ھەممىنى بۇ يەرگە بىرلەشتۈرۈش
+	Move to New Window	يېڭى كۆزنەككە يۆتكەش
+	Save	ساقلاش
+	Save As…	باشقا نامدا ساقلاش…
+	Save a Copy…	كۆچۈرمىسىنى ساقلاش…
+	{name} can't keep everything in this document	{name} بۇ پۈتۈكتىكى بارلىق مەزمۇنلارنى ساقلاپ قالالمايدۇ
+	Choose a format that keeps it, such as Photoshop (PSD), or save a copy.	ئۇنى ساقلايدىغان پىچىمنى تاللاڭ ، مەسىلەن Photoshop (PSD) ياكى كۆپەيتىلگەن نۇسخىسىنى ساقلاڭ.
+	Revert	ئەسلىگە قايتۇرۇش
+	Export	چىقىرىش
+	Quick Export as PNG	PNG شەكلىدە تېز چىقىرىش
+	Export As…	باشقا شەكىلدە چىقىرىش…
+	Export Preferences…	چىقىرىش مايىللىقى…
+	Save for Web (Legacy)…	تور ئۈچۈن ساقلاش (كونا)…
+	Artboards to Files…	خىزمەت تاختىلىرىدىن ھۆججەتلەرگە…
+	Artboards to PDF…	خىزمەت تاختىلىرىدىن PDF قا…
+	Layers to Files…	قەۋەتلەرنى ھۆججەتلەرگە ئايرىش…
+	Layer Comps to Files…	قەۋەت بىرىكمىلىرىدىن ھۆججەتلەرگە…
+	Color Lookup Tables…	رەڭ ئىزدەش جەدۋەللىرى…
+	Data Sets as Files…	سانلىق مەلۇمات توپلاملىرىنى ھۆججەت قىلىش…
+	Paths to Illustrator…	يوللارنى Illustrator غا چىقىرىش…
+	Render Video…	سىن تەييارلاش…
+	Generate	ھاسىل قىلىش
+	Image Assets	تەسۋىر مەنبەلىرى
+	Place Embedded…	سىڭدۈرۈپ قويۇش…
+	Place Linked…	ئۇلاپ قويۇش…
+	Package…	بولاقلاش…
+	Automate	ئاپتوماتلاشتۇرۇش
+	Batch…	تۈركۈملەپ بىر تەرەپ قىلىش…
+	Create Droplet…	تامچە قۇرۇش…
+	Crop and Straighten Photos	سۈرەتلەرنى كېسىش ۋە توغرىلاش
+	Contact Sheet II…	ئالاقىلىشىش جەدۋىلى II…
+	Conditional Mode Change…	شەرتلىك ھالەت ئۆزگەرتىش…
+	Fit Image…	تەسۋىرنى پاتقۇزۇش…
+	Lens Correction…	لىنزا تۈزىتىش…
+	Merge to HDR Pro…	HDR Pro غا بىرلەشتۈرۈش…
+	Photomerge…	سۈرەت بىرىكتۈرۈش…
+	Scripts	قوليازما پروگراممىلار
+	Image Processor…	تەسۋىر بىر تەرەپ قىلغۇچ…
+	Delete All Empty Layers	بارلىق قۇرۇق قەۋەتلەرنى ئۆچۈرۈش
+	Flatten All Layer Effects	بارلىق قەۋەت ئۈنۈملىرىنى تەكشى قىلىش
+	Flatten All Masks	بارلىق نىقابلارنى تەكشى قىلىش
+	Script Events Manager…	قوليازما ھادىسە باشقۇرغۇچ…
+	Import	كىرگۈزۈش
+	Browse…	كۆرۈش…
+	Source Files	مەنبە ھۆججەتلەر
+	Use:	ئىشلىتىش:
+	Files	ھۆججەتلەر
+	Add Open Files	ئوچۇق ھۆججەتلەرنى قوشۇش
+	Sort By Name	نامى بويىچە رەتلەش
+	Attempt to Automatically Align Source Images	مەنبە رەسىملەرنى ئاپتوماتىك توغرىلاشقا ئۇرۇنۇش
+	Create Smart Object after Loading Layers	قەۋەتلارنى يۈكلىگەندىن كېيىن ئەقلىي ئوبيېكت قۇرۇڭ
+	Reveal in Finder	Finder دا ئاشكارىلاش
+	Show in Explorer	ھۆججەت باشقۇرغۇچتا كۆرسىتىش
+	Reveal in Explorer	ھۆججەت باشقۇرغۇچتا كۆرسىتىش
+	Show in Folder	قىسقۇچتا كۆرسىتىش
+	File Info…	ھۆججەت ئۇچۇرى…
+	Print…	بېسىپ چىقىرىش…
+	Print One Copy	بىر نۇسخا بېسىپ چىقىرىش
+	Exit	چېكىنىش
+	Undo	يېنىۋېلىش
+	Redo	قايتىلاش
+	Toggle Last State	ئاخىرقى ھالەتكە ئالماشتۇرۇش
+	Fade…	سۇسلاشتۇرۇش…
+	Cut	كېسىۋېلىش
+	Copy	كۆچۈرۈش
+	Copy Merged	بىرلەشتۈرۈپ كۆچۈرۈش
+	Paste	چاپلاش
+	Paste Special	ئالاھىدە چاپلاش
+	Paste in Place	ئەسلى ئورنىغا چاپلاش
+	Paste Into	ئىچىگە چاپلاش
+	Paste Outside	سىرتىغا چاپلاش
+	Paste Lorem Ipsum	Lorem Ipsum نى چاپلاڭ
+	Clear	تازىلاش
+	Search…	ئىزدەش…
+	Check Spelling…	ئىملا تەكشۈرۈش…
+	Find and Replace Text…	تېكىستنى ئىزدەش ۋە ئالماشتۇرۇش…
+	Add to Dictionary	لۇغەتكە قوشۇڭ
+	No Spelling Suggestions	ئىملا تەكلىپلىرى يوق
+	Fill…	تولدۇرۇش…
+	Stroke…	گىرۋەك سىزىقى…
+	Content-Aware Fill…	مەزمۇنغا سەزگۈر تولدۇرۇش…
+	Delete and Fill Selection	تاللىشى ئۆچۈرۈش ۋە تولدۇرۇش
+	Content-Aware Scale	مەزمۇنغا سەزگۈر چوڭايتىپ-كىچىكلىتىش
+	Puppet Warp	قورچاق ئۇرۇش
+	Perspective Warp	پېرسپېكتىۋىلىق ئەگمە قىلىش
+	Free Transform	ئەركىن ئۆزگەرتىش
+	Free Transform a Copy	كۆچۈرمىسىنى ئەركىن ئۆزگەرتىش
+	Transform	ئۆزگەرتىش
+	Again	قايتا
+	Transform Again on a Copy	كۆپەيتىلگەن نۇسخىدا قايتا ئۆزگەرتىش
+	Scale	كۆلەملەشتۈرۈش
+	Rotate	چۆرگىلىتىش
+	Set horizontal skew	گورىزونتال ئېغىزىنى تەڭشەڭ
+	Set vertical skew	تىك يانتۇ بەلگىلەڭ
+	Skew	يانتۇ قىلىش
+	Distort	ئېگىش-بۇرمىلاش
+	Perspective	پېرسپېكتىۋا
+	Warp	ئەگمە قىلىش
+	Flip Horizontal	توغرىسىغا ئۆرۈش
+	Flip Vertical	بويىغا ئۆرۈش
+	Rotate 180°	180° ئايلاندۇرۇش
+	Rotate 90° Clockwise	سائەت يۆنىلىشىدە 90° ئايلاندۇرۇش
+	Rotate 90° Counter Clockwise	سائەت يۆنىلىشىگە قارشى 90° ئايلاندۇرۇش
+	180°	180°
+	90° Clockwise	سائەت يۆنىلىشىدە 90°
+	90° Counter Clockwise	سائەت يۆنىلىشىگە قارشى 90°
+	Arbitrary…	خالىغانچە…
+	Auto-Align Layers…	قەۋەتلەرنى ئاپتوماتىك توغرىلاش…
+	Auto-Blend Layers…	قەۋەتلەرنى ئاپتوماتىك ئارىلاشتۇرۇش…
+	Define Brush Preset…	چوتكا ئەندىزىسىنى بېكىتىش…
+	Define Pattern…	نەقىشنى بېكىتىش…
+	Define Custom Shape…	ئىختىيارىي شەكىلنى بېكىتىش…
+	Purge	تازىلاش
+	Clipboard	چاپلاش تاختىسى
+	Histories	تارىخ
+	Video Cache	سىن كېشى
+	All	ھەممىسىنى تاللاش
+	Presets	ئالدىنقى تەڭشەكلەر
+	Preset Manager…	ئەندىزە باشقۇرغۇچ…
+	Migrate Presets	ئالدىن تەڭشەكلەرنى يۆتكەش
+	Export/Import Presets…	ئالدىن تەڭشەكلەرنى چىقىرىش/كىرگۈزۈش…
+	Color Settings…	رەڭ تەڭشەكلىرى…
+	Assign Profile…	سەپلىمە تەقسىملەش…
+	Convert to Profile…	سەپلىمىگە ئايلاندۇرۇش…
+	Keyboard Shortcuts…	كۇنۇپكا قىسقا يوللىرى…
+	Menus…	تىزىملىكلەر…
+	Toolbar…	قورال بالدىقى…
+	Preferences	مايىللىقلار
+	General…	ئادەتتىكى…
+	Interface…	كۆرۈنمە يۈز…
+	Workspace…	خىزمەت بوشلۇقى…
+	Tools…	قوراللار…
+	History Log…	تارىخ خاتىرىسى…
+	File Handling…	ھۆججەت بىر تەرەپ قىلىش…
+	Export…	چىقىرىش…
+	Performance…	ئىقتىدار…
+	Scratch Disks…	ۋاقىتلىق دىسكىلار…
+	Cursors…	نۇر بەلگىلىرى…
+	Transparency & Gamut…	سۈزۈكلۈك ۋە رەڭ دائىرىسى…
+	Units & Rulers…	بىرلىكلەر ۋە سىزغۇچلار…
+	Guides, Grid & Slices…	يېتەكچى سىزىقلار، تور ۋە تىلىملار…
+	Plug-ins…	قىستۇرمىلار…
+	Plugins…	قىستۇرمىلار…
+	Type…	تېكىست…
+	Enhanced Controls…	كېڭەيتىلگەن كونتروللار…
+	Camera Raw…	كامېرا راۋى…
+	Raw Defaults…	كۆڭۈلدىكى Raw قىممەتلىرى…
+	Integrations…	بىرىكتۈرمىلەر…
+	AI Integrations…	سۈنئىي ئىدراك بىرىكتۈرمىلىرى…
+	Install Plug-in…	قىستۇرما ئورنىتىش…
+	Language Options	تىل تاللانمىلىرى
+	Settings…	تەڭشەكلەر…
+	Mode	ھالەت
+	Bitmap	بىتلىق خەرىتە
+	Grayscale	كۈلرەڭ دەرىجىسى
+	Duotone	قوش رەڭ
+	Indexed Color	ئىندېكىسلەنگەن رەڭ
+	RGB Color	RGB رەڭ
+	CMYK Color	CMYK رەڭ
+	Lab Color	Lab رەڭ
+	Multichannel	كۆپ قاناللىق
+	8 Bits/Channel	8 بىت/قانال
+	8 bit	8 بىت
+	Integer	پۈتۈن سان
+	16 Bits/Channel	16 بىت/قانال
+	16 bit	16 بىت
+	32 Bits/Channel	32 بىت/قانال
+	32 bit (float)	32 بىت (لەيلىمە نۇقتا)
+	Floating point	لەيلىمە نۇقتا
+	Color Table…	رەڭ جەدۋىلى…
+	Bitmap…	بىتلىق خەرىتە…
+	Duotone…	قوش رەڭ…
+	Indexed Color…	ئىندېكىسلەنگەن رەڭ…
+	Adjustments	تەڭشەشلەر
+	Brightness/Contrast…	يورۇقلۇق / سېلىشتۇرما…
+	Levels…	دەرىجىلەر…
+	Curves…	ئەگرى سىزىقلار…
+	Exposure…	نۇر مىقدارى…
+	Vibrance…	ھاياتىيلىق…
+	Hue/Saturation…	رەڭ تۈسى / تويۇنۇشى…
+	Color Balance…	رەڭ تەڭپۇڭلۇقى…
+	Black & White…	ئاق-قارا…
+	Photo Filter…	سۈرەت سۈزگۈچى…
+	Channel Mixer…	قانال ئارىلاشتۇرغۇچ…
+	Color Lookup…	رەڭ ئىزدەش…
+	Invert	ئەكسىلەندۈرۈش
+	Posterize…	رەڭ دەرىجىسىنى ئازايتىش…
+	Threshold…	چەك قىممىتى…
+	Gradient Map…	تەدرىجىي رەڭ خەرىتىسى…
+	Selective Color…	تاللانما رەڭ…
+	Shadows/Highlights…	سايە / يورۇق رايونلار…
+	HDR Toning…	HDR رەڭ بېرىش…
+	Desaturate	تويۇنۇشنى يوقىتىش
+	Match Color…	رەڭ ماسلاشتۇرۇش…
+	Replace Color…	رەڭ ئالماشتۇرۇش…
+	Equalize	تەڭپۇڭلاشتۇرۇش
+	Equalize Selected Area Only	پەقەت تاللانغان رايوننى تەڭلەشتۈرۈڭ
+	Equalize Entire Image Based On Selected Area	تاللانغان رايونغا ئاساسەن پۈتۈن رەسىمنى تەڭلەشتۈرۈڭ
+	Auto Tone	ئاپتوماتىك رەڭ تۈسى
+	Auto Contrast	ئاپتوماتىك سېلىشتۇرما
+	Auto Color	ئاپتوماتىك رەڭ
+	Image Size…	تەسۋىر چوڭلۇقى…
+	Canvas Size…	كانۋا چوڭلۇقى…
+	Image Rotation	تەسۋىرنى ئايلاندۇرۇش
+	Flip Canvas Horizontal	كانۋانى توغرىسىغا ئۆرۈش
+	Flip Canvas Vertical	كانۋانى بويىغا ئۆرۈش
+	Crop	كېسىش
+	Trim…	قىرقىش…
+	Reveal All	ھەممىنى كۆرسىتىش
+	Duplicate…	كۆپەيتىش…
+	Apply Image…	تەسۋىرنى تەتبىقلاش…
+	Calculations…	ھېسابلاشلار…
+	Variables	ئۆزگەرگۈچى مىقدارلار
+	Define…	بېكىتىش…
+	Data Sets…	سانلىق مەلۇمات توپلاملىرى…
+	Apply Data Set…	سانلىق مەلۇمات توپلىمىنى تەتبىقلاش…
+	Variable Data Sets…	ئۆزگىرىشچان سانلىق مەلۇماتلار…
+	Trap…	تۇزاق…
+	Analysis	تەھلىل
+	Set Measurement Scale…	ئۆلچەم كۆلىمىنى تەڭشەش…
+	Select Data Points…	سانلىق مەلۇمات نۇقتىلىرىنى تاللاش…
+	Record Measurements	ئۆلچەملەرنى خاتىرىلەش
+	Ruler Tool	سىزغۇچ قورالى
+	Count Tool	ساناش قورالى
+	Place Scale Marker…	كۆلەم بەلگىسىنى قويۇش…
+	Custom…	خاس…
+	New	يېڭى
+	Layer…	قەۋەت…
+	Group…	گۇرۇپپا…
+	Group from Layers…	قەۋەتلەردىن گۇرۇپپا قۇرۇش…
+	Artboard…	لايىھە تاختىسى…
+	Artboard from Group…	گۇرۇپپىدىن لايىھە تاختىسى قۇرۇش…
+	Artboard from Layers…	قەۋەتلەردىن لايىھە تاختىسى قۇرۇش…
+	Layer via Copy	كۆچۈرۈش ئارقىلىق قەۋەت قۇرۇش
+	Layer via Cut	كېسىش ئارقىلىق قەۋەت قۇرۇش
+	Layer From Background…	ئارقا سەھنىدىن قەۋەت…
+	Layer from Background…	ئارقا سەھنىدىن قەۋەت…
+	Background From Layer	قەۋەتدىن ئارقا كۆرۈنۈش
+	New Shape Layer	يېڭى شەكىل قەۋىتى
+	New Type Layer	يېڭى تېكىست قەۋىتى
+	New Fill Layer	يېڭى تولدۇرۇش قەۋىتى
+	New Adjustment Layer	يېڭى تەڭشەش قەۋىتى
+	New Layer Based Slice	قەۋەت ئاساسىدىكى يېڭى بۆلەك
+	New Smart Object via Copy	كۆچۈرۈش ئارقىلىق يېڭى ئەقلىي ئوبيېكت قۇرۇش
+	New Blank Video Layer	يېڭى ئوچۇق سىن قەۋىتى
+	New Video Layer from File…	ھۆججەتتىن يېڭى سىن قەۋىتى…
+	Duplicate Layer…	قەۋەتنى كۆپەيتىش…
+	Delete Layer	قەۋەتنى ئۆچۈرۈش
+	Delete	ئۆچۈرۈش
+	Rename Layer	قەۋىتى نامىنى ئۆزگەرتىش
+	Create Layer	قەۋەت قۇرۇش
+	Layer Style	قەۋەت ئۇسلۇبى
+	Blending Options…	ئارىلاشتۇرۇش تاللانمىلىرى…
+	Bevel & Emboss…	يانتۇ گىرۋەك ۋە كۆپتۈرمە…
+	Use Global Light	يەرشارى نۇرىنى ئىشلىتىڭ
+	Overprint	ئۈستىگە بېسىش
+	Inner Shadow…	ئىچكى سايە…
+	Inner Glow…	ئىچكى يورۇقلۇق…
+	Satin…	يىپەك جۇلا…
+	Color Overlay…	رەڭ قاپلاش…
+	Gradient Overlay…	تەدرىجىي رەڭ قاپلاش…
+	Pattern Overlay…	ئەندىزە قاپلاش…
+	Outer Glow…	تاشقى يورۇقلۇق…
+	Drop Shadow…	تاشقى سايە…
+	Copy Layer Style	قەۋەت ئۇسلۇبىنى كۆچۈرۈش
+	Paste Layer Style	قەۋەت ئۇسلۇبىنى چاپلاش
+	Clear Layer Style	قەۋەت ئۇسلۇبىنى تازىلاش
+	Global Light…	ئومۇمىي يورۇقلۇق…
+	Hide All Effects	بارلىق ئۈنۈملەرنى يوشۇرۇش
+	Scale Effects…	كۆلەم ئۈنۈمى…
+	Smart Filter	ئەقلىي سۈزگۈچ
+	Convert for Smart Filters	ئەقلىي سۈزگۈچلەر ئۈچۈن ئۆزگەرتىش
+	Clear Smart Filters	ئەقلىي سۈزگۈچنى تازىلاش
+	Disable Smart Filters	ئەقلىي سۈزگۈچنى چەكلەڭ
+	Delete Filter Mask	ئۆچۈرۈش سۈزگۈچ نىقاپ
+	Disable Filter Mask	سۈزگۈچ نىقابىنى چەكلەڭ
+	Solid Color…	ساپ رەڭ…
+	Gradient…	تەدرىجىي رەڭ…
+	Pattern…	ئەندىزە…
+	Layer Mask	قەۋەت نىقابى
+	Vector Mask	ۋېكتورلۇق نىقاب
+	Reveal Selection	تاللانمىنى كۆرسىتىش
+	Hide Selection	تاللانمىنى يوشۇرۇش
+	Hide All	ھەممىنى يوشۇرۇش
+	From Transparency	سۈزۈكلۈكتىن نىقاپ قۇرۇش
+	Delete Vector Mask	ۋېكتورلۇق نىقاپنى ئۆچۈرۈش
+	Enable Layer Mask	قەۋەت نىقابىنى قوزغىتىش
+	Disable Layer Mask	قەۋەت نىقابىنى چەكلەش
+	Enable Vector Mask	ۋېكتورلۇق نىقاپنى قوزغىتىش
+	Link Layer Mask	قەۋەت نىقابىنى ئۇلاش
+	Unlink Layer Mask	قەۋەت نىقابى ئۇلىنىشىنى بىكار قىلىش
+	Link Vector Mask	ئۇلىنىش ۋېكتور نىقابى
+	Add Vector Mask	ۋېكتورلۇق نىقاپ قوشۇش
+	Vector Mask from Current Path	نۆۋەتتىكى يولدىن ۋېكتورلۇق نىقاپ قۇرۇش
+	Create Clipping Mask	قىرقىش نىقابى قۇرۇش
+	Release Clipping Mask	قىرقىش نىقابىنى قويۇپ بېرىش
+	Smart Objects	ئەقلىي ئوبيېكتلار
+	Smart Object	ئەقلىي ئوبيېكت
+	Convert to Smart Object	ئەقلىي ئوبيېكتقا ئايلاندۇرۇش
+	Convert to Embedded	قىستۇرما ھالەتكە ئۆزگەرتىش
+	Embed Linked	ئۇلانغان
+	Embed All Linked	بارلىق ئۇلانغان
+	Convert to Layers	قەۋەتلەرگە ئايلاندۇرۇش
+	Convert to Linked…	ئۇلانمىغا ئايلاندۇرۇش…
+	Edit Contents	مەزمۇننى تەھرىرلەش
+	Replace Contents…	مەزمۇننى ئالماشتۇرۇش…
+	Relink to File…	ھۆججەتكە قايتا ئۇلاش…
+	Export Contents…	مەزمۇننى چىقىرىش…
+	Update Modified Content	ئۆزگەرتىلگەن مەزمۇننى يېڭىلاش
+	Update All Modified Content	بارلىق ئۆزگەرتىلگەن مەزمۇنلارنى يېڭىلاڭ
+	Stack Mode	تۇتام ھالىتى
+	Choose Stack Mode:	تۇتام ھالىتىنى تاللاڭ:
+	Entropy	ئېنتروپىيە
+	Kurtosis	كۇرتوزىس
+	Maximum	ئەڭ چوڭ قىممەت
+	Mean	ئوتتۇرىچە قىممەت
+	Median	ئوتتۇرا قىممەت
+	Minimum	ئەڭ كىچىك قىممەت
+	Range	دائىرە
+	Skewness	يانتۇلۇق
+	Standard Deviation	ئۆلچەملىك چەتنەش
+	Summation	خۇلاسە
+	Variance	ۋارىئانس
+	Video Layers	سىن قەۋەتلىرى
+	Interpret Footage…	چۈشەندۈرۈش چۈشەندۈرۈشى…
+	Replace Footage…	كۆرۈنۈشلەرنى ئالماشتۇرۇڭ…
+	Reload Frame	رامكىنى قايتا يۈكلەڭ
+	Show Altered Video	ئۆزگەرتىلگەن سىننى كۆرسىتىش
+	Restore Frame	رامكىنى ئەسلىگە كەلتۈرۈش
+	Restore All Frames	بارلىق رامكىلارنى ئەسلىگە كەلتۈرۈڭ
+	Insert Blank Frame	ئوچۇق رامكا قىستۇرۇش
+	Delete Frame	رامكىنى ئۆچۈرۈڭ
+	Duplicate Frame	كۆپەيتىلگەن رامكا
+	Frame from Layers	قەۋەتدىن رامكا
+	Video Frames to Layers…	قەۋەتكە سىن رامكىسى…
+	Rasterize	رەسىمگە ئايلاندۇرۇش
+	Rasterize Type	تېكىستنى رەسىمگە ئايلاندۇرۇش
+	Rasterize Type Layer	رەسىمگە ئايلاندۇرۇش تېكىست قەۋەت
+	Rasterize Shape	شەكىلنى رەسىمگە ئايلاندۇرۇش
+	New Guide Layout…	يېڭى يېتەكچى سىزىق ئورۇنلاشتۇرۇشى…
+	New Guides From Shape	شەكىلدىكى يېڭى كۆرسەتمىلەر
+	Lock Layers…	قەۋەتلەرنى قۇلۇپلاش…
+	Link Layers	قەۋەتلەرنى ئۇلاش
+	Select Linked Layers	ئۇلانغان قەۋەتلەرنى تاللاش
+	Merge Layers	قەۋەتلەرنى بىرلەشتۈرۈش
+	Merge Down	بىرلەشتۈرۈش
+	Merge Visible	كۆرۈنۈپ تۇرغانلارنى بىرلەشتۈرۈش
+	Stamp Visible	Stamp كۆرۈنگەن
+	Select Layer Above	ئۈستىدىكى قەۋەتنى تاللاڭ
+	Select Layer Below	تۆۋەندىكى قەۋەتنى تاللاڭ
+	Select Top Layer	ئەڭ يۇقىرى قەۋەتنى تاللاڭ
+	Select Bottom Layer	Alt قەۋىتى تاللاش
+	Add Layer Above to Selection	تاللاشقا ئۈستىدىكى قەۋەتنى قوشۇڭ
+	Add Layer Below to Selection	تاللاشنىڭ ئاستىغا قەۋەت قوشۇڭ
+	Stamp Down	Stamp Down
+	Flatten Image	تەسۋىرنى تۈزلەش
+	Matting	گىرۋەك بىر تەرەپ قىلىش
+	Color Decontaminate…	رەڭنى بۇلغىما…
+	Remove Black Matte	قارا تۇتۇق يۈزنى چىقىرىۋېتىش
+	Remove White Matte	ئاق تۇتۇق يۈزنى چىقىرىۋېتىش
+	Defringe…	گىرۋەك چاچرىمىسىنى يوقىتىش…
+	Group Layers	قەۋەتلەرنى گۇرۇپپىلاش
+	Ungroup Layers	قەۋەتلەر گۇرۇپپىسىنى يېشىش
+	Hide Layers	قەۋەتلەرنى يوشۇرۇش
+	Arrange	تەرتىپلەش
+	Bring to Front	ئەڭ ئالدىغا ئېلىپ كېلىش
+	Bring Forward	بىر قەدەم ئالدىغا ئېلىپ كېلىش
+	Send Backward	بىر قەدەم ئارقىغا يۆتكەش
+	Send to Back	ئەڭ كەينىگە يۆتكەش
+	Reverse	تەتۈر
+	Combine Shapes	شەكىللەرنى بىرلەشتۈرۈش
+	Unite Shapes	شەكىللەرنى قوشۇش
+	Subtract Front Shape	ئالدىنقى شەكىلنى ئېلىپ تاشلاش
+	Intersect Shape Areas	كېسىشكەن قىسمىنى ساقلاپ قېلىش
+	Unite Shapes at Overlap	شەكىللەرنى بىر-بىرىگە باغلاڭ
+	Exclude Overlapping Shapes	قاپلاشقان قىسمىنى چىقىرىۋېتىش
+	Subtract Shapes at Overlap	قاپلاپ كەتكەن شەكىللەرنى چىقىرىڭ
+	Merge Shape Components	شەكىل تەركىبلىرىنى بىرلەشتۈرۈش
+	Path operations	يول مەشغۇلاتى
+	Align	تەكشىلەش
+	Top Edges	ئۈستۈنكى گىرۋەك
+	Vertical Centers	بويىچە ئوتتۇرىغا تەكشىلەش
+	Bottom Edges	ئاستىنقى گىرۋەك
+	Left Edges	سول گىرۋەك
+	Horizontal Centers	توغرىسىغا ئوتتۇرىغا تەكشىلەش
+	Right Edges	ئوڭ گىرۋەك
+	Distribute	تەكشى تارقىتىش
+	Vertically	ۋېرتىكال
+	Horizontally	توغرىسىغا
+	Layer Edges	قەۋەت Edges
+	Isolate Layers	قەۋەتلارنى ئايرىۋېتىڭ
+	Layer Content Options…	قەۋەت مەزمۇنى تاللانمىلىرى…
+	Fill Content	مەزمۇننى تولدۇرۇڭ
+	Deselect Layers	قەۋەتلەرنى تاللاشنى بىكار قىلىش
+	Find Layers	قەۋەتلەرنى ئىزدەش
+	Layer Comps	قەۋەت بىرىكمىلىرى
+	Layers	قەۋەتلەر
+	All Layers	بارلىق قەۋەتلەر
+	Hidden Layers	يوشۇرۇن قەۋەتلەر
+	Mask All Objects	بارلىق جىسىملارنى نىقاپلاش
+	Subject	ئاساسىي گەۋدە
+	Sky	Sky
+	Panels	تاختىلار
+	Character Panel	ھەرپ تاختىسى
+	Paragraph Panel	ئابزاس تاختىسى
+	Character Styles Panel	ھەرپ ئۇسلۇبى تاختىسى
+	Paragraph Styles Panel	ئابزاس ئۇسلۇب تاختىسى
+	Glyphs Panel	Glyphs تاختا
+	Anti-Alias	Alias
+	Sharp	ئۆتكۈر
+	Crisp	Crisp
+	Strong	كۈچلۈك
+	Smooth	سىلىق
+	Windows LCD	كۆزنەكلەر LCD
+	Windows	كۆزنەكلەر
+	Orientation	يۆنىلىش
+	Horizontal	توغرىسىغا
+	Vertical	بويىغا
+	OpenType	OpenType
+	Standard Ligatures	Standard Ligatures
+	Contextual Alternates	Contextual Alternates
+	Discretionary Ligatures	Discretionary Ligatures
+	Swash	Swash
+	Oldstyle	Oldstyle
+	Stylistic Alternates	Stylistic Alternates
+	Titling Alternates	Titling Alternates
+	Ornaments	زىننەت بۇيۇملىرى
+	Ordinals	Ordinals
+	Fractions	بۆلەكلەر
+	Create Work Path	خىزمەت يولىنى قۇرۇش
+	Convert to Shape	شەكىلگە ئايلاندۇرۇش
+	Warp Text…	ئەگمە قىلىش Text…
+	Convert to Point Text	نۇقتا تېكىستىگە ئايلاندۇرۇش
+	Convert to Paragraph Text	ئابزاس تېكىستىگە ئۆزگەرتىش
+	Default Features	كۆڭۈلدىكى خاسلىقلار
+	East Asian Features	شەرقىي ئاسىيا ئالاھىدىلىكى
+	Middle Eastern Features	ئوتتۇرا شەرق ئالاھىدىلىكى
+	Middle Eastern & South Asian Composer	ئوتتۇرا شەرق ۋە جەنۇبىي ئاسىيا كومپوزىتورى
+	Update All Text Layers	بارلىق تېكىست قاتلىمىنى يېڭىلاڭ
+	Replace All Missing Fonts	بارلىق يوقاپ كەتكەن خەتلەرنى ئالماشتۇرۇڭ
+	Resolve Missing Fonts…	يوقاپ كەتكەن خەت نۇسخىسىنى ھەل قىلىڭ…
+	Font Preview Size	خەت نۇسخىسىنىڭ چوڭلۇقى
+	None	ياق
+	Small	كىچىك
+	Medium	ئوتتۇرا
+	Large	چوڭ
+	Extra Large	قوشۇمچە چوڭ
+	Huge	Huge
+	Load Default Type Styles	كۆڭۈلدىكى تىپىدىكى ئۇسلۇبلارنى يۈكلەڭ
+	Save Default Type Styles	كۆڭۈلدىكى تىپلارنى ساقلاش
+	Deselect	تاللاشنى بىكار قىلىش
+	Reselect	قايتا تاللاش
+	Inverse	تەتۈرىنى تاللاش
+	Similar	ئوخشاشلارنى تاللاش
+	Color Range…	رەڭ دائىرىسى…
+	Focus Area…	فوكۇس دائىرىسى…
+	Select and Mask…	تاللاش ۋە نىقاپلاش…
+	Smart Radius	ئەقلىي رادىئۇس
+	Shift Edge	Shift Edge
+	Decontaminate	بۇلغىما
+	Refine Edge	Edge Edge
+	Modify	ئۆزگەرتىش
+	Border…	گىرۋەك…
+	Smooth…	سىلىقلاش…
+	Expand…	كېڭەيتىش…
+	Contract…	قىسقارتىش…
+	Feather…	پەيسىمان يۇمشىتىش…
+	Grow	كېڭەيتىپ تاللاش
+	Transform Selection	تاللانمىنى ئۆزگەرتىش
+	Edit in Quick Mask Mode	تېز نىقاب ھالىتىدە تەھرىرلەش
+	Load Selection…	تاللانمىنى يۈكلەش…
+	Save Selection…	تاللانمىنى ساقلاش…
+	Match All	Match بارلىق
+	Last Filter	ئەڭ يېقىنقى سۈزگۈچ
+	Filter Gallery…	سۈزگۈچ كۆرگەزمىخانىسى…
+	Adaptive Wide Angle…	ماسلىشىشچان كەڭ بۇلۇڭ…
+	Camera Raw Filter…	Camera Raw سۈزگۈچى…
+	Liquify…	سۇيۇقلاندۇرۇش…
+	Vanishing Point…	ئۇپۇق نۇقتىسى…
+	Blur	غۇۋالىق
+	Blur Gallery	غۇۋالاشتۇرۇش كۆرگەزمىخانىسى
+	Field Blur…	دائىرە غۇۋالىقى…
+	No pin selected	تاللانما تاللانمىدى
+	Click the image to add a pin; drag a pin to move it, or its ring to change its blur. Delete removes the selected pin.	رەسىمنى چېكىپ پىنيىن قوشۇڭ. ئۇنى يۆتكەش ئۈچۈن بىر مىخ سۆرەپ ياكى ئۇنىڭ ھالقىسىنى ئۆزگەرتىدۇ. ئۆچۈرۈش تاللانغان پىننى ئۆچۈرۈۋېتىدۇ.
+	Drag the handles on the outline to resize and turn it, the square to round its corners, and the dots inside to set where the blur starts.	چوڭلۇقتىكى تۇتقۇچنى چوڭ-كىچىك قىلىپ سۆرەپ ئۇنى ئايلاندۇرىمىز ، مەيداننى بۇلۇڭ-پۇچقاققا ئايلاندۇرىمىز ھەمدە ئىچىدىكى چېكىتلەر تۇتۇقنىڭ باشلىنىشىنى بەلگىلەڭ.
+	Drag the pin to move the band, or its ring to change its blur. Drag the solid lines to widen the sharp band, the dashed lines to set the transition, and the dots to turn it.	بەلۋاغنى يۆتكەش ياكى ھالقىلارنى يۆتكەش ئۈچۈن مىخنى سۆرەپ تاشلاڭ. ئۆتكۈر بەلۋاغنى كېڭەيتىش ئۈچۈن قاتتىق سىزىقلارنى سۆرەپ ، ئۆتكەلنى سىزىش ئۈچۈن سىزىقچىلار ۋە ئۇنى بۇراش ئۈچۈن چېكىتلەر.
+	Drag the handles on the outline to resize and turn it; the ring sets the blur angle.	تۇتقۇچنى چوڭلۇقتىكى سىزىققا سۆرەپ چوڭ-كىچىك قىلىپ ئۆزگەرتىڭ. ئۈزۈك تۇتۇق بۇلۇڭنى بەلگىلەيدۇ.
+	Iris Blur…	كۆز پەردىسى غۇۋالىقى…
+	Tilt-Shift…	يانتۇ يۆتكەش…
+	Path Blur…	يول بويىچە غۇۋالاشتۇرۇش…
+	Spin Blur…	ئايلانما غۇۋالاشتۇرۇش…
+	Blur More	تېخىمۇ غۇۋالاشتۇرۇش
+	Box Blur…	كاتەكچە غۇۋالىق…
+	Gaussian Blur…	گاۋسس غۇۋالىقى…
+	Lens Blur…	لىنزا غۇۋالىقى…
+	Motion Blur…	ھەرىكەتچان غۇۋالىق…
+	Radial Blur…	رادىئال غۇۋالىق…
+	Shape Blur…	شەكىللىك غۇۋالىق…
+	Smart Blur…	ئەقلىي غۇۋالىق…
+	Surface Blur…	يۈزەكى غۇۋالىق…
+	Average	ئوتتۇرىچە
+	Displace…	ئورۇن ئالماشتۇرۇش…
+	Pinch…	قىسىش…
+	Polar Coordinates…	قۇتۇپ كوئوردېناتى…
+	Ripple…	دولقۇنسىمان تەۋرىنىش…
+	Shear…	قىرقىش…
+	Spherize…	شارسىمانلاشتۇرۇش…
+	Twirl…	پىروانە ئايلاندۇرۇش…
+	Wave…	دولقۇن…
+	ZigZag…	پەلەمپەيسىمان دولقۇن…
+	Noise	شاۋقۇن
+	Add Noise…	شاۋقۇن قوشۇش…
+	Despeckle	داغ يوقىتىش
+	Dust & Scratches…	چاڭ-توزان ۋە سىزىقلار…
+	Median…	ئوتتۇرا قىممەت…
+	Reduce Noise…	شاۋقۇننى ئازايتىش…
+	Pixelate	پېكسىللاشتۇرۇش
+	Color Halftone…	رەڭلىك يېرىم تۇن…
+	Crystallize…	كىرىستاللاشتۇرۇش…
+	Facet	قىرلىق تاشقى كۆرۈنۈش
+	Fragment	پارچىلاش
+	Mezzotint…	ميزوتينت…
+	Mosaic…	موزايكا…
+	Pointillize…	نۇقتىلىق سىزىش…
+	Render	سۈرەتلەش
+	Clouds	بۇلۇت
+	Difference Clouds	سېلىشتۇرما بۇلۇت
+	Fibers…	تالا سىزىقلىرى…
+	Flame…	يالقۇن…
+	Lens Flare…	لىنزا چاقنىشى…
+	Lighting Effects…	يورۇتۇش ئۈنۈمى…
+	Relight…	Relight…
+	Picture Frame…	رەسىم رامكىسى…
+	Tree…	Tree…
+	Sharpen	ئېنىقلاشتۇرۇش
+	Sharpen Edges	گىرۋەكلەرنى ئېنىقلاشتۇرۇش
+	Sharpen More	تېخىمۇ ئېنىقلاشتۇرۇش
+	Smart Sharpen…	ئەقلىي ئېنىقلاشتۇرۇش…
+	Unsharp Mask…	نىقاپسىز ئېنىقلاشتۇرۇش…
+	High Pass…	يۇقىرى چاستوتىلىق ئۆتكۈزگۈچ…
+	Stylize	ئۇسلۇبلاشتۇرۇش
+	Diffuse…	تارقىتىش…
+	Emboss…	قاپارتما…
+	Extrude…	سوزۇپ چىقىرىش…
+	Find Edges	گىرۋەكنى تېپىش
+	Oil Paint…	ماي بوياق…
+	Solarize	قۇياش نۇرى ئۈنۈمى
+	Tiles…	كاھىش…
+	Trace Contour…	قىياپەت ئىزى…
+	Wind…	شامال…
+	Video	فيديو
+	De-Interlace…	De-Interlace…
+	NTSC Colors	NTSC رەڭلىرى
+	Other	باشقىلار
+	Maximum…	ئەڭ چوڭ قىممەت…
+	Minimum…	الحد الأدنى…
+	Offset…	ئېغىش…
+	Plug-ins	قىستۇرمىلار
+	Plugins	قىستۇرمىلار
+	Proof Setup	Proof Setup
+	Proof Colors	ئىسپاتلاش رەڭلىرى
+	Gamut Warning	Gamut Warning
+	Working CMYK	ئىشلەۋاتقان CMYK
+	Working Cyan Plate	ئىشلەيدىغان زەڭگەر Plate
+	Working Magenta Plate	ئىشلەۋاتقان سۆسۈن قىزىل Plate
+	Working Yellow Plate	ئىشلەۋاتقان سېرىق تەخسە
+	Working Black Plate	ئىشلەۋاتقان قارا تەخسە
+	Working CMY Plates	ئىشلەۋاتقان CMY تەخسىلىرى
+	Legacy Macintosh RGB (Gamma 1.8)	مىراس Macintosh RGB (Gamma 1.8)
+	Internet Standard RGB (sRGB)	ئىنتېرنېت ئۆلچىمى RGB (sRGB)
+	Monitor RGB	RGB نى نازارەت قىلىڭ
+	Color Blindness - Protanopia-type	رەڭ قارىغۇسى - پروتانوپىيە تىپى
+	Color Blindness - Deuteranopia-type	رەڭ قارىغۇسى - Deuteranopia تىپى
+	Zoom In	چوڭايتىش
+	Zoom Out	كىچىكلىتىش
+	Fit on Screen	ئېكرانغا سىغدۇرۇش
+	Fit Layer(s) on Screen	ئېكرانغا ماس كېلىدىغان قەۋەت
+	Fit Artboard on Screen	ئېكرانغا ماس كېلىدىغان خىزمەت تاختىسى
+	100%	100%
+	105%	105%
+	110%	110%
+	115%	115%
+	120%	120%
+	200%	200%
+	Print Size	بېسىپ چىقىرىش چوڭلۇقى
+	Pixel Aspect Ratio	پېكسىل Aspect Ratio
+	Pixel Aspect Ratio Correction	پېكسىل Aspect Ratio Correction
+	Custom Pixel Aspect Ratio…	ئىختىيارىي پېكسىل Aspect Ratio…
+	Square	مەيدان
+	D1/DV NTSC (0.91)	D1 / DV NTSC (0.91)
+	D1/DV NTSC Widescreen (1.21)	D1 / DV NTSC كەڭ ئېكران (1.21)
+	D1/DV PAL (1.09)	D1 / DV PAL (1.09)
+	D1/DV PAL Widescreen (1.46)	D1 / DV PAL كەڭ ئېكران (1.46)
+	Anamorphic 2:1 (2)	Anamorphic 2: 1 (2)
+	HDV 1080/DVCPRO HD 720 (1.33)	HDV 1080/DVCPRO HD 720 (1,33)
+	DVCPRO HD 1080/HDV 1080 (1.5)	DVCPRO HD 1080/HDV 1080 (1,5)
+	32-bit Preview Options…	32-بىت ئالدىن كۆرۈش تاللانمىلىرى…
+	Screen Mode	ئېكران ھالىتى
+	Standard Screen Mode	ئۆلچەملىك ئېكران ھالىتى
+	Full Screen Mode With Menu Bar	تىزىملىك بالدىقى بىلەن تولۇق ئېكران ھالىتى
+	Full Screen Mode	تولۇق ئېكران ھالىتى
+	Cycle Screen Mode	دەۋرىيلىك ئېكران ھالىتى
+	Show	كۆرسىتىش
+	Extras	قوشۇمچە
+	Selection Edges	تاللاش قىرلىرى
+	Target Path	نىشان يولى
+	Current Path	نۆۋەتتىكى يول
+	Grid	كاتەكچە تور
+	Guides	يېتەكچى سىزىقلار
+	Canvas Guides	كانۋا يېتەكچى سىزىقلار
+	Artboard Guides	خىزمەت تاختىسى يېتەكچى سىزىقلار
+	Count	ساناپ بېقىڭ
+	Smart Guides	ئەقلىي يېتەكچى سىزىقلار
+	Slices	تىلىملار
+	Notes	ئىزاھات
+	Pixel Grid	پېكسىل تور سىزىقى
+	Pixel Art	پېكسىل Art
+	Pixel Art Preview	پېكسىل Art ئالدىن كۆرۈش
+	Pattern Preview	ئەندىزە ئالدىن كۆرۈش
+	Brush Preview	چوتكا ئالدىن كۆرۈش
+	Mesh	Mesh
+	Edit Pins	Pins نى تەھرىرلەڭ
+	Document Bounds	ھۆججەت چەكلىمىسى
+	Show Extras Options…	قوشۇمچە تاللانمىلارنى كۆرسىتىش…
+	Rulers	سىزغۇچلار
+	Snap	ئېلىشىش
+	Snap To	ئېلىشىش ئوبيېكتى
+	Lock Guides	يېتەكچى سىزىقلارنى قۇلۇپلاش
+	Clear Guides	يېتەكچى سىزىقلارنى تازىلاش
+	Clear Selected Artboard Guides	تاللانغان سەنئەت تاختىسى قوللانمىسىنى تازىلاش
+	Clear Canvas Guides	كانۋا كۆرسەتمىسىنى تازىلاش
+	New Guide…	يېڭى يېتەكچى سىزىق…
+	Lock Slices	تىلىملارنى قۇلۇپلاش
+	Clear Slices	تىلىملار
+	Match Zoom	ماسلاشتۇرۇش
+	Match Location	ماس كېلىدىغان ئورۇن
+	Match Rotation	Match Rotation
+	Cascade	Cascade
+	Tile	Tile
+	Tile All Horizontally	Tile بارلىق Horizontally
+	Tile All Vertically	Tile بارلىق Vertically
+	2-up Horizontal	2-up Horizontal
+	2-up Vertical	2-up Vertical
+	3-up Horizontal	3-up Horizontal
+	3-up Stacked	3-up Stacked
+	3-up Vertical	3-up Vertical
+	4-up	4-up
+	6-up	6-up
+	Consolidate All to Tabs	بارلىق بەتكۈچلەرنى بىرلەشتۈرۈڭ
+	Float in Window	كۆزنەكتە لەيلەڭ
+	Float All in Windows	كۆزنەكلەر دىكى Float بارلىق
+	Workspace	خىزمەت بوشلۇقى
+	Essentials	ئاساسىيلار
+	Graphic and Web	گرافىك ۋە تور
+	Painting	Painting
+	Photography	فوتوگراف
+	New Workspace…	يېڭى خىزمەت بوشلۇقى…
+	Delete Workspace…	ئۆچۈرۈش خىزمەت بوشلۇقى
+	Reset Workspace	ئەسلىگە كەلتۈرۈش خىزمەت بوشلۇقى
+	Reset Tool	قورالى ئەسلىگە قايتۇرۇش
+	Reset All Tools	بارلىق قوراللارنى ئەسلىگە كەلتۈرۈڭ
+	Reset all tools to their default settings?	بارلىق قوراللارنى كۆڭۈلدىكى تەڭشىكىگە ئەسلىگە كەلتۈرەمسىز؟
+	Lock Workspace	قۇلۇپلاش خىزمەت بوشلۇقى
+	Theme	باشتېما
+	Pro Theme	Pro Theme
+	Pro Medium Gray Theme	Pro ئوتتۇراھال كۈلرەڭ تېما
+	Pro Light Gray Theme	Pro يورۇقلۇق Grey Theme
+	Pro Light Theme	Pro يورۇقلۇق Theme
+	Studio Theme	Studio Theme
+	Studio Light Theme	Studio يورۇقلۇق Theme
+	Classic Theme	كىلاسسىك تېما
+	Solarized dark	قۇياش نۇرى قاراڭغۇ
+	Solarized Dark Theme	Solarized قاراڭغۇ Theme
+	Breeze dark	شامال قاراڭغۇ
+	Breeze Dark Theme	قاراڭغۇ تېما
+	Breeze light	شامال نۇرى
+	Breeze Light Theme	شامال تېمىسى
+	Soft dark	يۇمشاق قاراڭغۇ
+	Soft light	يۇمشاق نۇر
+	Soft Dark Theme	يۇمىلاق قاراڭغۇ تېما
+	Soft Light Theme	يۇمشاق نۇر تېمىسى
+	Adwaita Light Theme	Adwaita يورۇقلۇق Theme
+	Adwaita Dark Theme	Adwaita قاراڭغۇ Theme
+	Adwaita	Adwaita
+	Adwaita dark	Adwaita قاراڭغۇ
+	Next Theme	كېيىنكى تېما
+	Actions	ھەرىكەتلەر
+	Brush Settings	چوتكا تەڭشەكلىرى
+	Brushes	چوتكىلار
+	Channels	قاناللار
+	Character	ھەرپ-بەلگە
+	Character Styles	خاراكتېر ئۇسلۇبى
+	Clone Source	نۇسخىلاش مەنبەسى
+	Color	رەڭ
+	Glyphs	Glyphs
+	Gradients	گىرادىيېنتلار
+	Histogram	گىستوگرامما
+	History	تارىخ
+	Allow Non-Linear History	سىزىقسىز تارىخقا يول قويۇڭ
+	Make Layer Visibility Changes Undoable	قەۋەتنىڭ كۆرۈنۈشچانلىقىنى ئۆزگەرتكىلى بولمايدۇ
+	Info	ئۇچۇر
+	Measurement Log	ئۆلچەش خاتىرىسى
+	Modifier Keys	Modifier Keys
+	Navigator	يول باشلىغۇچ
+	Options	تاللانمىلار
+	Paragraph	ئابزاس
+	Paragraph Styles	ئابزاس ئۇسلۇبى
+	Paths	يوللار
+	Patterns	نەقىشلەر
+	Properties	خاسلىقلار
+	Shapes	شەكىللەر
+	Styles	ئۇسلۇب
+	Swatches	ئەۋرىشكىلەر
+	Timeline	ۋاقىت جەدۋىلى
+	Tool Presets	قورال ئالدىنقى تەڭشەكلىرى
+	Tools	قوراللار
+	Contextual Task Bar	مەزمۇن ۋەزىپە بالدىقى
+	Hide bar	بالداقنى يوشۇرۇش
+	Reset bar position	بالداق ئورنىنى ئەسلىگە كەلتۈرۈش
+	Pin bar position	Pin bar position
+	Move bar	بالداقنى يۆتكەڭ
+	More options	تېخىمۇ كۆپ تاللاشلار
+	About Photo Editor	Photo Editor ھەققىدە
+	Photo Editor Website	Photo Editor تور بېكەت
+	Photo Editor on GitHub	GitHub دىكى Photo Editor
+	ArtCraft Website	ArtCraft تور بېكەت
+	Join the ArtCraft Discord…	ArtCraft Discord غا قوشۇلۇڭ…
+	Report an Issue…	مەلۇم بىر مەسىلىنى دوكلات قىلىڭ…
+	WIA Support…	WIA قوللاش…
+	Apply	قوللىنىش
+	HSB/HSL	HSB / HSL
+	Invert…	ئەكسىلەندۈرۈش…
+	Load Files into Stack…	ھۆججەتلەرنى يۈكلەڭ…
+	Motion	ھەرىكەت
+	Notes…	ئىزاھات…
+	Other…	باشقىلار…
+	Remove Warp Split	ئەگمە قىلىش Split نى ئېلىۋېتىڭ
+	Shape	شەكىل
+	Split Warp Crosswise	ئەگمە قىلىش Crosswise نى پارچىلاش
+	Split Warp Horizontally	ئۇپۇق سىزىقىنى توغرىلاڭ
+	Split Warp Vertically	ئەگمە قىلىش نى تىك بۆلۈڭ
+	Statistics…	ستاتىستىكا…
+	Refine Strokes	زەربە بېرىش
+	Edits	Edits
+@plural	{n} item|{n} items	{n} تۈر
+	Auto	ئاپتوماتىك
+	(print to the printer)	(پرىنتېرغا بېسىڭ)
+	+ Add variable	+ ئۆزگەرگۈچى مىقدار قوشۇڭ
+	30 frames @ 30 fps	30 رامكا @ 30 fps
+	3D LUT File	3D LUT ھۆججىتى
+	Absolute	مۇتلەق
+	Absolute Colorimetric	مۇتلەق رەڭدار
+	Action	ھەرىكەت
+	Adaptive	ماسلىشىشچان
+	Adaptive Wide Angle isn't open	ماسلىشىشچان كەڭ بۇلۇڭ ئېچىلمىدى
+	Add	قوشۇش
+	Add Layer Mask	قەۋەت نىقابى قوشۇش
+	Add Stop	توختىتىش
+	Add a layer style	قەۋەت ئۇسلۇبى قوشۇڭ
+	Add a mask  (from the selection; {key} inverts)	نىقاپ قوشۇڭ (تاللاشتىن; {key} inverts)
+	Add an adjustment	تەڭشەش قوشۇڭ
+	Add disk	دىسكا قوشۇڭ
+	Add space after paragraph	ئابزاستىن كېيىن بوشلۇق قوشۇڭ
+	Add space before paragraph	ئابزاستىن بۇرۇن بوشلۇق قوشۇڭ
+	Add to Sample	ئۈلگە قوشۇڭ
+	Add to selection  ({key})	تاللاشقا قوشۇڭ ({key})
+	Adjust for Zoom	چوڭايتىش
+	Adjustment visible	تەڭشەش كۆرۈندى
+	Adobe RGB (1998) compatible	Adobe RGB (1998) ماس كېلىدۇ
+	Align and Distribute	توغرىلاش ۋە تارقىتىش
+	Align and distribute	توغرىلاش ۋە تارقىتىش
+	Align horizontal centers	گورىزونتال مەركىزىنى توغرىلاڭ
+	Align left edges	سول قىرلارنى توغرىلاڭ
+	Align right edges	ئوڭ قىرلىرىنى توغرىلاڭ
+	Aligned	توغرىلاندى
+	All Caps	بارلىق Caps
+	All Slices	بارلىق تىلىملار
+	All User Slices	بارلىق ئىشلەتكۈچى تىلىملار
+	All shortcuts reset to Photo Editor defaults.	بارلىق قىسقا يوللار Photo Editor كۆڭۈلدىكى ھالىتىگە قايتىدۇ.
+	Alt	Alt
+	Always use pressure for opacity	ھەمىشە بېسىم ئۈچۈن بېسىم ئىشلىتىڭ
+	Always use pressure for size	ھەمىشە چوڭلۇقى ئۈچۈن بېسىم ئىشلىتىڭ
+	Amount	مىقدارى
+	Anchor:	لەڭگەر:
+	Angle	بۇلۇڭ
+	Angle Gradient	بۇلۇڭ تەدرىجىي رەڭ
+	Angle Jitter	بۇلۇڭ تەۋرىنىشى
+	Answer the unsaved-changes prompt first	ساقلانمىغان ئۆزگەرتىشكە ئالدى بىلەن جاۋاب بېرىڭ
+	Anti-alias	ئالياسقا قارشى تۇرۇش
+	Appearance	كۆرۈنۈش
+	Appearance (Layer Style)	تاشقى كۆرۈنۈشى (قەۋەت ئۇسلۇبى)
+	Apply Layer Mask	قەۋەت نىقابىنى تەتبىقلاش
+	Add Mask to Selection	تاللاشقا نىقاپ قوشۇڭ
+	Subtract Mask from Selection	تاللاشتىن نىقاپ ئېلىڭ
+	Intersect Mask with Selection	نىقاپ بىلەن تاللاش
+	Apply Per Tip	ھەر بىر تەكلىپنى ئىشلىتىڭ
+	Apply next selected layer comp	كېيىنكى تاللانغان قەۋەت comp نى ئىشلىتىڭ
+	Apply previous selected layer comp	ئالدىنقى تاللانغان قەۋەت comp نى ئىشلىتىڭ
+	Artboard	خىزمەت تاختىسى
+	Artboard Background Color	خىزمەت تاختىسى تەگلىك رەڭگى
+	Assign working space	خىزمەت بوشلۇقى تەقسىم قىلىڭ
+	Author:	ئاپتور:
+	Auto Hide	ئاپتوماتىك يوشۇرۇش
+	Auto-Select:	ئاپتوماتىك تاللاش:
+	Automatically level near-horizontal line segments	گورىزونتال سىزىق بۆلەكلىرىگە ئاپتوماتىك توغرىلىنىدۇ
+	Automatically straighten and level	ئاپتوماتىك توغرىلىنىدۇ ۋە تەڭلىشىدۇ
+	Automatically straighten near-vertical line segments	تىك سىزىققا يېقىن بۆلەكلەرنى ئاپتوماتىك توغرىلاڭ
+	Background	تەگلىك
+	Background Color	تەگلىك رەڭگى
+	Background Contents	ئارقا كۆرۈنۈش مەزمۇنى
+	Custom background color	تەگلىك رەڭگى
+	Balance	تەڭپۇڭلۇق
+	Baseline	Baseline
+	Baseline shift	ئاساسىي سىزىق
+	Basic	Basic
+	Before (Y)	ئىلگىرى (Y)
+	Begin recording	خاتىرىلەشنى باشلاڭ
+	Bend:	ئەگمە:
+	Bicubic	قوش كۇبلىق
+	Bicubic (smooth gradients)	Bicubic (سىلىق رېشاتكىلار)
+	Bicubic Smoother (enlargement)	Bicubic Smoother (چوڭايتىش)
+	Bicubic Sharper (reduction)	Bicubic Sharper (ئازايتىش)
+	Bilinear	قوش سىزىقلىق
+	Black	قارا
+	Black & White	قارا ۋە ئاق
+	Black Point Compensation	قارا نۇقتا تۆلەم
+	Black, White	قارا, ئاق
+	Blacks	قارىلار
+	Blending	ئارىلاشتۇرۇش
+	Blending Options	ئارىلاشتۇرۇش تاللانمىلىرى
+	Blue	كۆك
+	Blue, Red, Yellow	كۆك ، قىزىل ، سېرىق
+	Both Axes	ھەر ئىككى Axes
+	Bottom	Alt
+	Brightness	يورۇقلۇق
+	Brightness Jitter	يورۇقلۇق تەۋرىنىش
+	Brightness/Contrast	يورۇقلۇق / سېلىشتۇرما
+	Bring the selected pin forward	تاللانغان پىننى ئالدىغا ئېلىپ كېلىڭ
+	Brush Preset picker	ئالدىن تاللىغۇچنى چوتكىلاش
+	Brush Reconstruct Options	قايتا قۇرۇش تاللانمىلىرىنى چوتكىلاش
+	Brush Tool Options	چوتكا قورالى تاللانمىلىرى
+	Cache Level:	كەش دەرىجىسى:
+	Camera Raw isn't open	كامېرا راۋىسى ئېچىلمىدى
+	Cancel	بىكار قىلىش
+	Reset	ئەسلىگە كەلتۈرۈش
+	Cancel (Esc)	بىكار قىلىش (Esc)
+	Manage submitted jobs in the system print queue	سىستېما بېسىش ئۆچرەتتە يوللانغان خىزمەتلەرنى باشقۇرۇش
+	Cancel any current edits (Esc)	نۆۋەتتىكى تەھرىرلەشنى ئەمەلدىن قالدۇرۇڭ (Esc)
+	Cancel current crop operation  (Esc)	نۆۋەتتىكى زىرائەت مەشغۇلاتىنى بىكار قىلىڭ (Esc)
+	Cancel transform (Esc)	ئۆزگەرتىشنى ئەمەلدىن قالدۇرۇش (Esc)
+	Cancel warp (Esc)	ئەگمە قىلىش (Esc)
+	Canvas	كانۋاس
+	Canvas extension color:	كانۋا كېڭەيتىش رەڭگى:
+	Capture	Capture
+	Capture the visibility, position and style of every layer with + below, then switch between versions.	تۆۋەندە ھەر بىر قەۋەتنىڭ كۆرۈنۈشچانلىقى ، ئورنى ۋە ئۇسلۇبىنى تۇتۇڭ ، ئاندىن نەشرى ئارىسىدا ئالماشتۇرۇڭ.
+	Catch-up on Stroke End	سەكتە ئاخىرلىشىش
+	Center	مەركەز
+	Center Crop Marks	Center Crop Marks
+	Center text	مەركىزى تېكىست
+	Change	ئۆزگەرتىش
+	Change All	ھەممىنى ئۆزگەرتىش
+	Change Screen Mode  (F)	ئېكران ھالىتىنى ئۆزگەرتىش (F)
+	Change To:	ئۆزگەرتىش:
+	Channel Mixer	قانال Mixer
+	Channel:	قانال:
+	Check All Layers	ھەممە قەۋەتنى تەكشۈرۈڭ
+	Check Spelling	ئىملانى تەكشۈرۈڭ
+	Clarity	سۈزۈكلۈك
+	Clear All	ھەممىنى تازىلاش
+	Clear Override	قاپلاشنى تازىلاش
+	Clear Samples	ئەۋرىشكىلەرنى تازىلاش
+	Click sets foreground · right-click sets background	ئالدى تەرەپنى چېكىڭ · ئوڭ تەرەپنى چېكىڭ
+	Click the first point or press {key} to close · Esc cancels	بىرىنچى نۇقتىنى چېكىڭ ياكى تاقاش ئۈچۈن {key} نى بېسىڭ · Esc بىكار قىلىدۇ
+	Click to add a point · drag off or {key}-click or Delete to remove	نۇقتا قوشۇش ئۈچۈن چېكىڭ · سۆرەپ چىقىرىش ياكى {key}-چېكىش ياكى Delete بىلەن ئۆچۈرۈڭ
+	Click to apply, {key}-click to clear overrides, double-click for Style Options	تەتبىقلاش ئۈچۈن چېكىڭ، قاپلاشنى تازىلاش ئۈچۈن {key}-چېكىڭ، ئۇسلۇب تاللانمىلىرى ئۈچۈن قوش چېكىڭ
+	Click to edit the gradient	گرافىكنى تەھرىرلەش ئۈچۈن چېكىڭ
+	Click to restore the current color	نۆۋەتتىكى رەڭنى ئەسلىگە كەلتۈرۈش ئۈچۈن چېكىڭ
+	Click to zoom in  ·  {key}-click to zoom out  ·  drag right/left to zoom in/out	چوڭايتىش ئۈچۈن چېكىڭ  ·  كىچىكلىتىش ئۈچۈن {key}-چېكىڭ  ·  ئوڭ/سولغا سۆرەپ چوڭايتىپ-كىچىكلىتىڭ
+	Click with the Note tool to add a note.	خاتىرە قورالى بىلەن چېكىڭ.
+	Click: corner · Drag: smooth · Click first point: close · {key} finish · Esc cancel	چېكىش: بۇلۇڭ · سۆرەش: سىلىق · بىرىنچى نۇقتىنى چېكىش: تاقاش · {key} تاماملاش · Esc بىكار قىلىش
+	Click: corner · Drag: smooth · {alt}-drag: break handle · Click or drag first point: close · {key} finish · Esc cancel	چېكىش: بۇلۇڭ · سۆرەش: سىلىق · {alt}-سۆرەش: تۇتقۇچنى ئۈزۈش · بىرىنچى نۇقتىنى چېكىش ياكى سۆرەش: تاقاش · {key} تاماملاش · Esc بىكار قىلىش
+	Clip to layer below	تۆۋەندىكى قەۋەتكە چاپلاڭ
+	Clipped	كېسىلگەن
+	Close Style Options	ئۇسلۇب تاللانمىلىرىنى تاقاڭ
+	Cmd	Cmd
+	Coated CMYK	قاپلانغان CMYK
+	Color & Swatches	رەڭ & ئەۋرىشكىلەر
+	Color Balance	رەڭ تەڭپۇڭلۇقى
+	Color Detail	رەڭ تەپسىلاتى
+	Color Grading	رەڭ تەڭشەش
+	Color Lookup	رەڭ ئىزدەش
+	Color Management	رەڭ باشقۇرۇش
+	Color Mixer	رەڭ ئارىلاشتۇرغۇچ
+	Color Mode	رەڭ ھالىتى
+	Color Priority	رەڭ ئەۋزەللىكى
+	Color Range preview	رەڭ دائىرىسىنى ئالدىن كۆرۈش
+	Color:	رەڭ:
+	Colorize	رەڭگى
+	Colors	رەڭلەر
+	Commit Perspective Warp ({key})	ئىستىقباللىق ئۇرۇش ({key})
+	Commit Puppet Warp ({key})	قورچاق ئۇرۇش ({key}) نى ۋەدە قىلىڭ
+	Commit any current edits ({key})	نۆۋەتتىكى تەھرىرلەشلەرنى قىلىڭ ({key})
+	Commit current crop operation  ({key})	نۆۋەتتىكى زىرائەت مەشغۇلاتىنى قىلىڭ ({key})
+	Commit transform ({key})	ئۆزگەرتىش ئۆزگەرتىش ({key})
+	Commit warp ({key})	ئەگمە قىلىش ({key})
+	Constant	Constant
+	Constrain proportions	نىسبەتنى چەكلەش
+	Contact Sheet II	ئالاقىلىشىش جەدۋىلى II
+	Content-Aware	Content-Aware
+	Contiguous	تۇتاشقان
+	Contrast	سېلىشتۇرما
+	Control:	كونترول:
+	Convert to sRGB	SRGB غا ئايلاندۇرۇڭ
+	Copies	كۆپەيتىلگەن نۇسخىسى
+	Copper	مىس
+	Copyright	نەشر ھوقۇقى
+	Copyright and Contact Info	نەشر ھوقۇقى ۋە ئالاقىلىشىش ئۇچۇرلىرى
+	Corner Crop Marks	بۇلۇڭ زىرائەتلىرى
+	Corner radius	بۇلۇڭ رادىئوسى
+	Correction	تۈزىتىش
+	Count Jitter	سان تەۋرىنىشى
+	Create	قۇر
+	Create Droplet	Droplet قۇر
+	Create Texture	تېكىست قۇر
+	Create Video Timeline	سىن ۋاقىت جەدۋىلى قۇرۇش
+	Create a new count group	يېڭى سان گۇرۇپپىسى قۇرۇڭ
+	Create a new document or open an existing file.	يېڭى ھۆججەت قۇرۇڭ ياكى مەۋجۇت ھۆججەتنى ئېچىڭ.
+	Create a new group	يېڭى گۇرۇپپا قۇرۇڭ
+	Create a new layer	يېڭى بىر قەۋەت قۇر
+	Create new action	يېڭى ھەرىكەت قۇر
+	Create new channel	يېڭى قانال قۇر
+	Create new document from current state	ھازىرقى ھالەتتىن يېڭى ھۆججەت قۇر
+	Create new fill or adjustment layer	يېڭى تولدۇرۇش ياكى تەڭشەش قەۋىتى قۇرۇش
+	Create new gradient	يېڭى گرافىك قۇر
+	Create new group	يېڭى گۇرۇپپا قۇر
+	Create new layer comp	يېڭى قەۋەت comp قۇر
+	Create new pattern from the selection	تاللاشتىن يېڭى ئەندىزە ھاسىل قىلىڭ
+	Create new shape from the current path	ھازىرقى يولدىن يېڭى شەكىل ھاسىل قىلىڭ
+	Create new snapshot	يېڭى رەسىم ھاسىل قىلىڭ
+	Create new style (from the selected type)	يېڭى ئۇسلۇب قۇر (تاللانغان تىپتىن)
+	Create new style from the selected layer	تاللانغان قەۋەتتىن يېڭى ئۇسلۇب يارىتىڭ
+	Create new tool preset	يېڭى قورال ئالدىن بەلگىلەش
+	Crop Factor	زىرائەت ئامىلى
+	Ctrl	Ctrl
+	Current & Below	نۆۋەتتىكى ۋە ئاستىدىكىلەر
+	Current Layer	نۆۋەتتىكى قەۋەت
+	Current Size	نۆۋەتتىكى چوڭلۇقى
+	Current Tool Only	نۆۋەتتىكى قورال
+	Curve	ئەگرى سىزىق
+	Curves	ئەگرى سىزىقلار
+	Custom	خاس
+	Custom Shapes	ئىختىيارىي شەكىللەر
+	Cyan	زەڭگەر
+	Cyan  ·  Red	زەڭگەر · قىزىل
+	Darken	قاراڭغۇلاشتۇرۇش
+	Darks	قاراڭغۇ رايونلار
+	Data Sets	Data Sets
+	Default	كۆڭۈلدىكى
+	Default Foreground and Background Colors (D)	كۆڭۈلدىكى ئالدى ۋە تەگلىك رەڭلىرى (D)
+	Default printer	كۆڭۈلدىكى پرىنتېر
+	Default restored.	سۈكۈت ئەسلىگە كەلتۈرۈلدى.
+	Define	ئېنىقلىما
+	Define at least one variable first.	ئالدى بىلەن كەم دېگەندە بىر ئۆزگەرگۈچى مىقدارغا ئېنىقلىما بېرىڭ.
+	Dehaze	تۇماننى يوقىتىش
+	Delete Cropped Pixels	كېسىلگەن پىكسېلنى ئۆچۈرۈڭ
+	Delete Group	گۇرۇپپىنى ئۆچۈرۈش
+	Delete Layer Mask	قەۋەت نىقابىنى ئۆچۈرۈش
+	Delete Layers	قەۋەتلىرى ئۆچۈرۈش
+	Delete Shortcut	قىسقا يول ئۆچۈرۈش
+	Add Shortcut	قىسقا يول قوشۇڭ
+	Delete Timeline	ۋاقىت جەدۋىلىنى ئۆچۈرۈڭ
+	Delete Tool Preset	قورالنى ئالدىن بەلگىلەشنى ئۆچۈرۈڭ
+	Delete count group	سان گۇرۇپپىسىنى ئۆچۈرۈڭ
+	Delete current channel	نۆۋەتتىكى قانالنى ئۆچۈرۈڭ
+	Delete current state	نۆۋەتتىكى ھالەتنى ئۆچۈرۈڭ
+	Delete effect layer	ئۈنۈم قەۋىتىنى ئۆچۈرۈڭ
+	Delete layer ‘{name}’?	ئۆچۈرۈش قەۋەت ‘{name}’?
+	Delete {count} layers? {names}	ئۆچۈرۈش {count} قەۋەتلەر {names}
+	Delete layer?	ئۆچۈرۈش قەۋەت
+	The document is closed	ھۆججەت تاقالدى
+	The document or selected layers changed. Please request deletion again.	ھۆججەت ياكى تاللانغان قەۋەتلەر ئۆزگەرتىلدى. قايتا ئۆچۈرۈۋېتىشنى تەلەپ قىلىڭ.
+	Missing delete command	ئۆچۈرۈش بۇيرۇقى يوق
+	Invalid delete command	ئۆچۈرۈش بۇيرۇقى ئىناۋەتسىز
+	Layer deleted, but confirmation preference could not be saved: {error}	قەۋەت ئۆچۈرۈلدى، ئەمما جەزملەشتۈرۈش مايىللىقىنى ساقلىغىلى بولمىدى: {error}
+	Delete layer	قەۋىتى ئۆچۈرۈش
+	Delete layer comp	قەۋەت كومپيۇتېرنى ئۆچۈرۈڭ
+	Delete note	ئۆچۈرۈش
+	Delete selected measurements	تاللانغان ئۆلچەمنى ئۆچۈرۈڭ
+	Delete style	ئۇسلۇبنى ئۆچۈرۈڭ
+	Delete tool preset	قورال ئالدىن بەلگىلەشنى ئۆچۈرۈڭ
+	Density	زىچلىقى
+	Density:	زىچلىقى:
+	Depth	چوڭقۇرلۇق
+	Depth Jitter	Depth تەۋرىنىش
+	Description	چۈشەندۈرۈش
+	Deselect All	ھەممىنى تاللاڭ
+	Detail	Detail
+	Diamond Gradient	Diamond تەدرىجىي رەڭ
+	Difference	پەرق
+	Diffusion	Diffusion
+	Discard the embedded profile (don't color manage)	قىستۇرۇلغان ئارخىپنى تاشلاڭ (رەڭ باشقۇرماڭ)
+	Discontiguous	ماس كەلمەيدۇ
+	Discord	Discord
+	Dismiss	تاقاش
+	Display P3	P3 نى كۆرسىتىش
+	Display Text	تېكىستنى كۆرسىتىش
+	Dither	Dither
+	Divide…	بۆلۈش
+	Document	پۈتۈك
+	Don't Save	ساقلىماڭ
+	No	ياق
+	Yes	ھەئە
+	Done	تامام
+	Dots	چېكىت
+	Drag a rectangle around the object	جىسىمنىڭ ئەتراپىغا تىك تۆت بۇلۇڭ سۆرەپ كىرىڭ
+	Drag on the image to add a constraint; Shift for horizontal/vertical; right-click to delete.	چەكلىمىنى قوشۇش ئۈچۈن رەسىمگە سۆرەپ كىرىڭ. گورىزونتال / تىك يۆنىلىشلىك يۆتكىلىش ئۆچۈرۈش ئۈچۈن ئوڭ تەرەپنى چېكىڭ.
+	Drag on the image to add a constraint; Shift for horizontal/vertical; right-click a constraint to change or delete it.	چەكلىمىنى قوشۇش ئۈچۈن رەسىمگە سۆرەپ كىرىڭ. گورىزونتال / تىك يۆنىلىشلىك يۆتكىلىش ئۇنى ئۆزگەرتىش ياكى ئۆچۈرۈش ئۈچۈن چەكلىمىنى ئوڭ چېكىڭ.
+	Drag to move the active shape's path or the Work Path	ئاكتىپ شەكىلنىڭ يولىنى ياكى خىزمەت يولىنى يۆتكەڭ
+	Click: select anchor · Drag: move anchor, handle or segment · {shift}-click: add · {alt}-click: whole subpath	چېكىش: تۈگۈن تاللاش · سۆرەش: تۈگۈن، تۇتقۇچ ياكى بۆلەكنى يۆتكەش · {shift}-چېكىش: قوشۇش · {alt}-چېكىش: پۈتۈن تارماق يول
+	Draw with the Pen tool (P) or make a work path from a selection.	قەلەم قورالى (P) بىلەن سىزىڭ ياكى تاللاشتىن خىزمەت يولىنى قىلىڭ.
+	Drop an image or PSD anywhere to open it.	ئېچىش ئۈچۈن رەسىم ياكى PSD ھۆججىتىنى مۇشۇ يەرگە تاشلاڭ.
+	Native file drag-and-drop is unavailable	يەرلىك ھۆججەتلەرنى سۆرەپ تاشلاش مۇمكىن ئەمەس
+	Native file drag-and-drop is not supported on Wayland yet. Use File › Open, or copy the image in your file manager and paste it with {paste}.	Wayland دا يەرلىك ھۆججەت سۆرەپ تاشلاش تېخى قوللانمايدۇ. ھۆججەت › ئېچىشنى ئىشلىتىڭ ياكى ھۆججەت باشقۇرغۇچتىكى تەسۋىرنى كۆچۈرۈپ {paste} بىلەن چاپلاڭ.
+	To drop files, start Photo Editor under XWayland: `{command}`	ھۆججەتلەرنى تاشلاش ئۈچۈن Photo Editor نى XWayland ئاستىدا قوزغىتىڭ: `{command}`
+	Or set Preferences › Performance › Linux display server to X11: Photo Editor then always starts under XWayland.	ياكى مايىللىق ›ئىقتىدار› لىنۇكىس كۆرسىتىش مۇلازىمېتىرىنى X11 غا تەڭشەڭ: Photo Editor ئاندىن ھەمىشە XWayland نىڭ ئاستىدا باشلىنىدۇ.
+	Edit › Paste	تەھرىرلەش › چاپلاش
+	Duplicate Layers…	قەۋەتلىرى كۆپەيتىش…
+	Duplicate style	تەكرار ئۇسلۇب
+	Edit Toolbar…	قورالبالدىقىنى تەھرىرلەش…
+	Use File › Open, or paste a copied image with {paste}.	ھۆججەت › ئېچىشنى ئىشلىتىڭ ياكى كۆچۈرۈلگەن تەسۋىرنى {paste} بىلەن چاپلاڭ.
+	Edit in Quick Mask Mode  (Q)	تېز نىقاپ ھالىتى (Q) دا تەھرىرلەڭ
+	Edit in Standard Mode  (Q)	ئۆلچەملىك ھالەتتە تەھرىرلەش (Q)
+	Effects	ئۈنۈم
+	Embed Color Profile	قىستۇرما رەڭ ئارخىپى
+	Embedded Profile Mismatch	قىستۇرما ئارخىپ ماسلاشماسلىق
+	Enable airbrush-style build-up effects	ھاۋا چوتكىسى ئۇسلۇبىدىكى قۇرۇش ئۈنۈمىنى قوزغىتىڭ
+	Enhance Edge	Edgece Edge
+	Entire Font	پۈتۈن خەت نۇسخىسى
+	Exact	ئېنىق
+	Expansion:	كېڭەيتىش:
+	Export Presets	ئالدىنقى تەڭشەكلىرى چىقىرىش
+	Export selected measurements (CSV)	تاللانغان ئۆلچەمنى چىقىرىش (CSV)
+	Exposure	نۇر مىقدارى
+	Exposure and Gamma	ئاشكارىلاش ۋە گامما
+	Exposure:	ئاشكارلىنىش:
+	Eyedropper	تېمىتقۇچ
+	Factor:	ئامىل:
+	Faux Bold	Faux Bold
+	Faux Italic	Faux Italic
+	Feather	پەي
+	Fewer Points	ئاز نومۇر
+	File Settings	ھۆججەت تەڭشەكلىرى
+	Fill	تولدۇرۇش
+	Fill:	تولدۇرۇش:
+	Filter for adjustment layers	تەڭشەش قەۋىتىنى سۈزۈڭ
+	Filter for pixel layers	پىكسېل قەۋەتلىرى ئۈچۈن سۈزگۈچ
+	Filter for shape layers	شەكىل قەۋەتلىرى ئۈچۈن سۈزگۈچ
+	Filter for smart objects	ئەقلىي جىسىملارنى سۈزۈڭ
+	Filter for type layers	تېكىست قەۋەتلىرى ئۈچۈن سۈزگۈچ
+	Filter:	سۈزگۈچ:
+	Finger Painting	بارماق رەسىمى
+	Fisheye	Fisheye
+	Fit	Fit
+	Fit Screen	ئېكرانغا سىغدۇرۇش
+	Fill Screen	ئېكراننى تولدۇرۇڭ
+	Fit in View	كۆرۈشكە ماس كېلىدۇ
+	Fixed	Fixed
+	Fixed Ratio	مۇقىم نىسبىتى
+	Fixed Size	مۇقىم چوڭلۇقى
+	Flip	ئۆرۈش
+	Flip X	ئۆرۈش X.
+	Flip X Jitter	ئۆرۈش X تەۋرىنىش
+	Flip Y	ئۆرۈش Y.
+	Flip Y Jitter	ئۆرۈش Y تەۋرىنىش
+	Flow	ئېقىم
+	Flow Jitter	ئېقىم تەۋرىنىشى
+	Focal Length	فوكۇس ئارىلىقى
+	Font	خەت نۇسخىسى
+	Font Size:	خەت نۇسخىسى چوڭلۇقى
+	Font size	خەت نۇسخىسى چوڭلۇقى
+	Foreground	ئالدى تەرەپ
+	Foreground to Background	ئارقا كۆرۈنۈش
+	Foreground/Background Jitter	ئالدى تەرەپ / تەگلىك تەۋرىنىش
+	Format	پىچىمى
+	Frame from Layers…	قەۋەتلەردىن كاندۇك قۇرۇش…
+	Free	ھەقسىز
+	Full Spherical	Full Spherical
+	Fuzziness:	غۇۋالىق:
+	GPU	GPU
+	Gamma Correction	گامما تۈزىتىش
+	Gamma:	گامما:
+	Global	ئادەتتىكى
+	Glow Color	پارقىراق رەڭ
+	Gradient Map	تەدرىجىي رەڭ Map
+	Grain	دان
+	Gray	كۈلرەڭ
+	Gray Gamma 2.2	كۈلرەڭ گامما 2.2
+	Green	يېشىل
+	Group	گۇرۇپپا
+	Hardness	قاتتىقلىق
+	Heart	يۈرەك
+	Height	ئېگىزلىك
+	Height:	ئېگىزلىك:
+	Hide Auto Slices	ئاپتوماتىك پارچىلارنى يوشۇرۇش
+	Hide Properties	خاسلىقلىرى يوشۇرۇش
+	Highlight Compression	پىرىسلاشنى گەۋدىلەندۈرۈڭ
+	Highlight Priority	مۇھىم نۇقتىنى گەۋدىلەندۈرۈش
+	Highlights	يورۇقلار
+	Home	باش بەت
+	Horizontal scale	توغرىسىغا كۆلەم
+	Hue	رەڭ تۈسى
+	Hue Jitter	رەڭ تۈسى تەۋرىنىش
+	Hue/Saturation	رەڭ تۈسى/تويۇنۇش
+	Hyphenate	Hyphenate
+	Ignore	پەرۋا قىلماڭ
+	Ignore All	ھەممىگە پەرۋا قىلماڭ
+	Image Size	تەسۋىر چوڭلۇقى
+	Import Brushes…	كىرگۈزۈش چوتكىلار
+	Import brushes (.abr)	چوتكا ئەكىرىش (.abr)
+	Import Presets	ئالدىنقى تەڭشەكلىرى كىرگۈزۈش
+	Imported	ئىمپورت قىلىندى
+	Indent First	Indent First
+	Indent Left	Indent Left
+	Indent Right	Indent Right
+	Indent first line	بىرىنچى قۇر
+	Indent left margin	سول تەرەپ گىرۋىكى
+	Indent right margin	ئوڭ تەرەپ پەرقى
+	Input:	كىرگۈزۈش:
+	Inside	ئىچىدە
+	Interlaced	ئۆز-ئارا مۇناسىۋەتلىك
+	Interpolation:	Interpolation:
+	Intersect with selection  ({key})	تاللاش بىلەن كېسىش ({key})
+	Invert All	ھەممىنى ئۆزگەرتىش
+	Invert has no settings.	ئەكسىلەندۈرۈش نىڭ تەڭشەكلىرى يوق.
+	Italic	ئىتالىيان
+	Join us on Discord	Discord دا بىزگە قوشۇلۇڭ
+	Justify all	ھەممىنى ئاقلاڭ
+	Justify last centered	ئاخىرقى مەركەزنى ئاقلاڭ
+	Justify last left	ئاخىرقى سول تەرەپنى ئاقلاڭ
+	Justify last right	ئاخىرقى ھوقۇقنى ئاقلاڭ
+	Kerning	ھەرپ ئارىلىقى
+	Keyboard Shortcuts	كۇنۇپكا تاختىسى تېزلەتمىسى
+	Keyboard Shortcuts and Menus	كۇنۇپكا تاختىسى تېزلەتمىسى ۋە تىزىملىك
+	Kind	Kind
+	Label Size	بەلگە چوڭلۇقى
+	Labels	Labels
+	Lanczos (sharp)	Lanczos (ئۆتكۈر)
+	Landscape	توغرىسىغا
+	Last Document State	ئاخىرقى ھۆججەت ھالىتى
+	Layout	تەھرىر
+	Leading	قۇر ئارىلىقى
+	Leading (set to the font size × auto-leading when Auto)	باشلامچى (ئاپتوماتىك چوڭ بولغاندا خەت چوڭلۇقى × ئاپتوماتىك يېتەكلەش)
+	Leave as is (don't color manage)	دېگەندەك قويۇپ قويۇڭ (رەڭ باشقۇرماڭ)
+	Left align text	سولغا توغرىلانغان تېكىست
+	Length:	ئۇزۇنلۇقى:
+	Level	دەرىجە
+	Levels	دەرىجىلەر
+	Lighten	يورۇتۇش
+	Lightness	يىنىك
+	Lights	يورۇق رايونلار
+	Limits:	چەكلىمىسى:
+	Linear Gradient	Linear تەدرىجىي رەڭ
+	Link layers	قەۋەتلىرى باغلاش
+	Link width and height	كەڭلىكى ۋە ئېگىزلىكى
+	Liquify is not open	Liquify ئېچىلمىدى
+	Load	يۈكلەش
+	Load 3D LUT…	3D LUT نى يۈكلەڭ…
+	Load channel as selection	قانالنى تاللاش سۈپىتىدە يۈكلەڭ
+	Load…	يۈكلەش…
+	Localized Color Clusters	يەرلىكلەشتۈرۈلگەن رەڭ توپى
+	Lock	قۇلۇپلاش
+	Lock all	ھەممىنى قۇلۇپلاڭ
+	Lock image pixels	قۇلۇپلاش تەسۋىر پىكسېل
+	Lock layer	قەۋىتى قۇلۇپلاش
+	Lock position	قۇلۇپ ئورنى
+	Lock transparent pixels	سۈزۈك پېكسىلنى قۇلۇپلاڭ
+	Lock:	قۇلۇپلاش
+	Logical Length:	لوگىكىلىق ئۇزۇنلۇق:
+	Logical Units:	لوگىكىلىق بىرلىك:
+	Luminance	يورۇقلۇق دەرىجىسى
+	Luminance Detail	يورۇقلۇق تەپسىلاتى
+	Magenta	سۆسۈن قىزىل
+	Magenta  ·  Green	سۆسۈن قىزىل · يېشىل
+	Maintain aspect ratio	تەرەپ نىسبىتىنى ساقلاڭ
+	Marker Size	Marker چوڭلۇق
+	Mask All	نىقاپ بارلىق
+	Mask Options	نىقاب تاللانمىلىرى
+	Masking	نىقاپلاش
+	Master	ئۇستاز
+	Matte	تۇتۇق يۈز
+	Median:	Median:
+	Menus	تىزىملىكلەر
+	Mesh Size	Mesh چوڭلۇق
+	Metadata	Metadata
+	Metrics	Metrics
+	Midpoint	ئوتتۇرا نۇقتا
+	Midtones	ئوتتۇرا رەڭ تۈسلىرى
+	Midtones from:	ئوتتۇرا رەڭ تۈسلىرى from:
+	Midtones to:	ئوتتۇرا رەڭ تۈسلىرى to:
+	Minimum Depth	ئەڭ تۆۋەن چوڭقۇرلۇق
+	Minimum Diameter	ئەڭ تۆۋەن دىئامېتىرى
+	Minimum Roundness	ئەڭ تۆۋەن يۇمىلاق ئۈستەل
+	Mode:	ھالەت
+	Monochrome	Monochrome
+	More Points	تېخىمۇ كۆپ نۇقتىلار
+	Move effect layer down	ئۈنۈم قەۋىتىنى ئاستىغا يۆتكەڭ
+	Move effect layer up	ئۈنۈم قەۋىتىنى يۆتكەڭ
+	Move to	يۆتكەڭ
+	Name	نامى
+	Name:	نامى:
+	Nearest Neighbor	ئەڭ يېقىن قوشنا
+	Nearest Neighbor (hard edges)	ئەڭ يېقىن قوشنا (قاتتىق قىر)
+	New Size	يېڭى چوڭلۇقى
+	New document…	يېڭى ھۆججەت…
+	New effect layer	يېڭى ئۈنۈم قەۋىتى
+	New selection	يېڭى تاللاش
+	Next frame	كېيىنكى رامكا
+	Next note	كېيىنكى ئىزاھات
+	No Color	ياق رەڭ
+	No Color Management	رەڭ باشقۇرۇش يوق
+	No Dither	ياق
+	No author	ئاپتور يوق
+	No character style	ھەرپ ئۇسلۇبى يوق
+	No document	ھۆججەت يوق
+	No matching commands	ماس كېلىدىغان بۇيرۇق يوق
+	No presets for the current tool.	نۆۋەتتىكى قورال ئۈچۈن ئالدىن بەلگىلىمە يوق.
+	No presets of this type.	بۇ تۈردىكى ئالدىن بەلگىلىمە يوق.
+	No properties	ياق خاسلىقلار
+	No tool presets.	ھېچقانداق قورال ئالدىن بەلگىلىمەيدۇ.
+	Noise Reduction	شاۋقۇننى ئازايتىش
+	Normal	نورمال
+	Not in Dictionary:	لۇغەتتە ئەمەس:
+	OK	جەزملەش
+	Offset	Offset
+	Only Web Colors	پەقەت تور رەڭلىرى
+	Opacity	تۇتۇقلۇق
+	Opacity Jitter	تۇتۇقلۇق تەۋرىنىشى
+	Opacity:	سۈزۈكلۈك:
+	Open a document to define variables.	ئۆزگەرگۈچى مىقدارغا ئېنىقلىما بېرىدىغان ھۆججەتنى ئېچىڭ.
+	Open a document to select a color range.	رەڭ دائىرىسىنى تاللاش ئۈچۈن ھۆججەت ئېچىڭ.
+	Open a document to use the timeline.	ۋاقىت جەدۋىلىنى ئىشلىتىش ئۈچۈن ھۆججەت ئېچىڭ.
+	Optical	ئوپتىكىلىق
+	Optimized	ئەلالاشتۇرۇلغان
+	Option-click to define a source point to clone from	تاللاش كۇنۇپكىسىنى چېكىپ ، كلوننىڭ مەنبەسىنى ئېنىقلاڭ
+	Original	ئەسلى
+	Output Channel:	چىقىرىش قانىلى:
+	Output Levels:	چىقىرىش دەرىجىسى:
+	Output:	چېكىنىش:
+	Outside	سىرتتا
+	Overlay Color	قاپلاش رەڭ
+	Overlay Opacity	قاپلاش تۇتۇقلۇق
+	Overlay: Rule of Thirds	قاپلاش: ئۈچتىن بىرىنىڭ قائىدىسى
+	Override Pressure	بېسىمنى بېسىپ ئۆتۈش
+	Override Rotation	ئايلىنىشنى قاپلاش
+	Override Tilt	يانتۇ يانتۇ
+	PRESET DETAILS	ئالدىن تەڭشەك DETAILS
+	Override Tilt X	Tilt X نى قاپلىۋېتىڭ
+	Override Tilt Y	Tilt Y نى قاپلىۋېتىڭ
+	PSD	PSD
+	Paint Overlay	Paint قاپلاش
+	Panel locations are saved in the workspace. Keyboard shortcuts, menus and toolbar are optional.	تاختاي ئورنى خىزمەت ئورنىدا ساقلىنىدۇ. كۇنۇپكا تاختىسىنىڭ تېزلەتمىسى ، تىزىملىك ​​ۋە قورال ستونى ئىختىيارى بولىدۇ.
+	Paper	قەغەز
+	Path	يول
+	Pattern	نەقىش
+	Pattern Size	نەقىش چوڭلۇق
+	Pause	Pause
+	Percent	پىرسەنت
+	Perceptual	ئىدراك
+	Perspective Warp is not active	ئىستىقباللىق ئەگمە قىلىش ئاكتىپ ئەمەس
+	Perspective Warp: draw planes along the image's perspective, then switch to Warp	ئىستىقباللىق ئۇرۇش: رەسىمنىڭ نۇقتىسىنى بويلاپ ئايروپىلان سىزىڭ ، ئاندىن ئەگمە قىلىش غا ئالماشتۇرۇڭ
+	Photo Filter	رەسىم سۈزگۈچ
+	Photo Editor	Photo Editor
+	Photo Editor Manages Colors	Photo Editor رەڭلەرنى باشقۇرىدۇ
+	Photo Editor — an open-source, native image editor written in Rust.	Photo Editor - رۇستە يېزىلغان ئوچۇق كودلۇق ، يەرلىك رەسىم تەھرىرلىگۈچى.
+	Pin Depth:	Pin Depth:
+	Pixel Length:	پېكسىل ئۇزۇنلۇقى:
+	Pixels/Centimeter	پېكسىللار / سانتىمېتىر
+	Pixels/Inch	پېكسىللار / Inch
+	Pixels:	پىكسېل:
+	Play	ئويناش
+	Play selection	تاللاش تاللاش
+	Portrait	بويىغا
+	Position	ئورنى
+	Position and Size	ئورنى ۋە چوڭلۇقى
+	Posterize	Posterize
+	Preserve Details	تەپسىلاتلارنى ساقلاش
+	Preserve Luminosity	يورۇقلۇقنى ساقلاڭ
+	Preset	ئالدىن تەڭشەك
+	Preset Type	ئالدىن بەلگىلەش تىپى
+	Preset:	ئالدىن بەلگىلەش:
+	Presets:	ئالدىنقى تەڭشەكلەر:
+	Press keys…	كۇنۇپكىلارنى بېسىڭ…
+	Pressure	بېسىم
+	Pressure for Opacity	ئوپتىكىلىق بېسىم
+	Pressure for Size	رازمېرى ئۈچۈن بېسىم
+	Prevent auto-nesting in and out of Artboards and Frames	خىزمەت تاختىلىرى ۋە Frames نىڭ ئىچى ۋە سىرتىدىكى ئاپتوماتىك ئۇۋىنىڭ ئالدىنى ئېلىش
+	Preview	ئالدىن كۆرۈش
+	Previous frame	ئالدىنقى رامكا
+	Previous note	ئالدىنقى ئىزاھات
+	Print	بېسىپ چىقىرىش
+	Printer	پرىنتېر
+	Printer Manages Colors	پرىنتېر رەڭلەرنى باشقۇرىدۇ
+	Printer Setup	پرىنتېر تەڭشەش
+	Printing Marks	بېسىش بەلگىسى
+	Progressive	ئىلگىرلەش
+	Promote	ئىلگىرى سۈرۈش
+	Protect Detail	تەپسىلاتنى قوغداش
+	Protect Foreground Color	ئالدى رەڭنى قوغداش
+	Protect Tones	توننى قوغداش
+	Proximity Match	يېقىنلىق مۇسابىقىسى
+	Pulled String Mode	تارتىلغان سىزىق ھالىتى
+	Puppet Warp is not active	قورچاق ئەگمە قىلىش ئاكتىپ ئەمەس
+	Purity	ساپلىق
+	Quality	سۈپەت
+	Quick Actions	تېز ھەرىكەت
+	Radial Gradient	Radial تەدرىجىي رەڭ
+	Radius	رادىئۇس
+	Radius:	رادىئۇس:
+	Range:	ئارىلىق:
+	Rate	باھا
+	Recently Used	يېقىندا ئىشلىتىلدى
+	Reconstruct	قايتا قۇرۇش
+	Record ● a sequence of edits, then play ▶ it on any document.	خاتىرىلەش ed تەھرىرلەش تەرتىپى ، ئاندىن ئۇنى خالىغان ھۆججەتتە قويۇڭ.
+	Red	قىزىل
+	Redefine style by current selection	نۆۋەتتىكى تاللاش ئارقىلىق ئۇسلۇبنى قايتىدىن بەلگىلەڭ
+	Refine	Refine
+	Reflected Gradient	ئەكىس ئەتتۈرۈلگەن تەدرىجىي رەڭ
+	Registration Marks	تىزىملىتىش بەلگىسى
+	Regular	نورمال
+	Relative	نىسپىي
+	Relative Colorimetric	نىسپىي رەڭدار
+	Remove	ئېلىۋېتىش
+	Remove All Pins	بارلىق پىنلارنى ئېلىۋېتىڭ
+	Remove Background	تەگلىكنى ئۆچۈرۈڭ
+	Remove Planes	ئايروپىلانلارنى ئېلىۋېتىڭ
+	Remove stop	توختىتىشنى ئۆچۈرۈڭ
+	Remove variable	ئۆزگەرگۈچى مىقدارنى ئۆچۈرۈڭ
+	Rename	نامىنى ئۆزگەرتىش
+	Rename Group…	گۇرۇپپا نامىنى ئۆزگەرتىش…
+	Rename Layer…	قەۋەت نامىنى ئۆزگەرتىش…
+	Rename Tool Preset…	قورال ئالدىن بەلگىلەشنىڭ نامىنى ئۆزگەرتىش…
+	Rename…	نامىنى ئۆزگەرتىش…
+	Resample	مىسال
+	Reset All to Defaults	ھەممىنى كۆڭۈلدىكى ھالەتكە قايتۇرۇڭ
+	Import Shortcuts…	قىسقا يول ئىمپورت…
+	Load a keyboard shortcut set saved as .kys	.Kys قىلىپ ساقلانغان كۇنۇپكا تاختىسىنىڭ قىسقا يول كۇنۇپكىسىنى يۈكلەڭ
+	Imported {n} shortcuts from {file}. Click OK to keep them.	{file} دىن {n} قىسقا يول كىرگۈزۈلدى. ساقلاپ قېلىش ئۈچۈن «جەزملەش» نى چېكىڭ.
+	{n} commands are not in Photo Editor.	{n} بۇيرۇقلىرى Photo Editor دا يوق.
+	Keyboard shortcuts imported	ئىمپورت قىلىنغان كۇنۇپكا تاختىسى تېزلەتمىسى
+	Your keyboard shortcut set {set} is in use here: {n} shortcuts differ from the defaults. Edit › Keyboard Shortcuts shows them; Reset All to Defaults undoes this.	كۇنۇپكا تاختىڭىزنىڭ قىسقا يول {set} بۇ يەردە ئىشلىتىلىۋاتىدۇ: {n} قىسقا يوللار كۆڭۈلدىكىگە ئوخشىمايدۇ. تەھرىرلەش ›كۇنۇپكا تاختىسى تېزلەتمىسى ئۇلارنى كۆرسىتىدۇ; ھەممىنى كۆڭۈلدىكى ھالەتكە قايتۇرۇش بۇنى ئەمەلدىن قالدۇرىدۇ.
+	Import keyboard shortcuts?	كۇنۇپكا تاختىسىنى تېزلەتەمسىز؟
+	Photo Editor found your keyboard shortcut set {set} from another image editor on this computer: {n} of its shortcuts differ from Photo Editor's. Import it?	Photo Editor بۇ كومپيۇتېردىكى باشقا تەسۋىر تەھرىرلىگۈچتىن {set} كۇنۇپكا قىسقا يول توپلىمىڭىزنى تاپتى: ئۇنىڭدىكى {n} قىسقا يول Photo Editor نىڭكىدىن پەرقلىنىدۇ. كىرگۈزەمسىز؟
+	Edit › Keyboard Shortcuts › Reset All to Defaults undoes an import.	تەھرىرلەش ›كۇنۇپكا تاختىسى تېزلەتمىسى› ھەممىنى كۆڭۈلدىكى ھالەتكە قايتۇرۇش ئىمپورتنى بىكار قىلىدۇ.
+	Don't Import	ئىمپورت قىلماڭ
+	The keyboard shortcut set was not imported: {error}	كۇنۇپكا قىسقا يول توپلىمى كىرگۈزۈلمىدى: {error}
+	Reset Section	بۆلەكنى ئەسلىگە كەلتۈرۈش
+	Reset Transform	ئەسلىگە كەلتۈرۈش ئۆزگەرتىش
+	Reset to defaults	كۆڭۈلدىكى ھالەتكە قايتىڭ
+	Resolution	ئېنىقلىق دەرىجىسى
+	Resolution:	ئېنىقلىق نىسبىتى:
+	Restore All	ھەممىنى ئەسلىگە كەلتۈرۈش
+	Restore Defaults	سۈكۈتنى ئەسلىگە كەلتۈرۈڭ
+	Restrictive (Web)	چەكلىمە (تور)
+	Right align text	تېكىستنى توغرىلاش
+	Rigid	Rigid
+	Rotate:	چۆرگىلىتىش
+	Rotation	ئايلاندۇرۇش
+	Roughness	يىرىكلىك
+	Roundness	يۇمىلاقلىق
+	Roundness Jitter	يۇمىلاقلىق تەۋرىنىشى
+	Rulers & Grids	سىزغۇچلار & تور سىزىقلىرى
+	Sample All Layers	بارلىق قەۋەتلەردىن ئەۋرىشكە ئېلىش
+	Sample:	مىسال:
+	Sampling: Background Swatch	ئەۋرىشكە ئېلىش: تەگلىك ئالماشتۇرۇش
+	Sampling: Continuous	ئەۋرىشكە ئېلىش: داۋاملاشتۇرۇش
+	Sampling: Once	ئەۋرىشكە ئېلىش: بىر قېتىم
+	Saturate	Saturate
+	Saturation	تويۇنۇش
+	Saturation Jitter	تويۇنۇش تەۋرىنىش
+	Save HTML and Images	HTML ۋە رەسىملەرنى ساقلاڭ
+	Save as PDF	PDF قىلىپ ساقلاڭ
+	Save selection as channel	تاللاشنى قانال قىلىپ ساقلاڭ
+	Save…	ساقلاش…
+	Scale to Fit Media	تاراتقۇلارغا ماس كېلىدىغان كۆلەم
+	Scatter	تارقىتىش
+	Scratch disks	سىزىلغان دىسكىلار
+	Search	ئىزدەش
+	Search commands	ئىزدەش بۇيرۇقلىرى
+	Search commands, tools and panels…	ئىزدەش بۇيرۇقلىرى ، قوراللىرى ۋە تاختىلىرى…
+	Search fonts	خەت نۇسخىسىنى ئىزدەش
+	Select All	ھەممىنى تاللاش
+	Select Subject	تېما تاللاڭ
+	Select a type layer or click into text to insert glyphs	بىر قەۋەتنى تاللاڭ ياكى تېكىستنى چېكىپ گلىف قىستۇرۇڭ
+	Select text to apply a character style	ھەرپ ئۇسلۇبىنى قوللىنىش ئۈچۈن تېكىستنى تاللاڭ
+	Select:	تاللاش:
+	Selections	تاللاش
+	Selective	تاللانما
+	Selective Color	تاللانما رەڭ
+	Send the selected pin backward	تاللانغان پىنكىنى كەينىگە ئەۋەتىڭ
+	Set additional smoothing options	قوشۇمچە راۋان تاللاشلارنى بەلگىلەڭ
+	Set background color	تەگلىك رەڭگىنى بەلگىلەڭ
+	Set foreground color	ئالدى رەڭنى بەلگىلەڭ
+	Set painting symmetry options	رەسىم سىزىش سىممېترىك تاللاشلىرىنى بەلگىلەڭ
+	Symmetry Off	Symmetry Off
+	Set shape fill type	شەكىل تولدۇرۇش تىپىنى بەلگىلەڭ
+	Set shape stroke type	شەكىل سەكتىنىڭ تىپىنى بەلگىلەڭ
+	Set the text color	تېكىست رەڭگىنى بەلگىلەڭ
+	Create warped text	خاتا تېكىست قۇر
+	Shadows	سايىلەر
+	Shape:	شەكىل:
+	Sharpening	Sharpening
+	Shift	Shift
+	Shortcut removed.	قىسقا يول ئۆچۈرۈلدى.
+	Show All Menu Items	بارلىق تىزىملىك تۈرلىرىنى كۆرسەت
+	Show Backdrop	ئارقا كۆرۈنۈشنى كۆرسىتىش
+	Show Guides	يېتەكچى سىزىقلارنى كۆرسىتىش
+	Show Mask	نىقاپ كۆرسەت
+	Show Mesh	Mesh نى كۆرسەت
+	Show Overlay	قاپلاشنى كۆرسىتىش
+	Show Transform Controls	ئۆزگەرتىش كونتروللىرىنى كۆرسەت
+	Show or hide the Notes panel	ئىزاھات تاختىسىنى كۆرسىتىش ياكى يوشۇرۇش
+	Show:	كۆرسىتىش:
+	Sides	يان تەرەپ
+	Sides:	تەرەپلىرى:
+	Size	چوڭلۇقى
+	Size Jitter	چوڭلۇق تەۋرىنىشى
+	Size:	چوڭلۇقى:
+	Slice Options…	تىلىم تاللانمىلىرى…
+	Slices From Guides	كۆرسەتمىلەر
+	Slices are locked (View › Lock Slices)	بۆلەكلەر قۇلۇپلانغان (كۆرۈنۈش ›قۇلۇپنى كۆرۈش)
+	Small Caps	Small Caps
+	Smoothing	سىلىقلاش
+	Space After	Space After
+	Space Before	Space Before
+	Spacing	ئارىلىق
+	Spell check complete.	ئىملا تەكشۈرۈش تاماملاندى.
+	Split:	Split:
+	Star ratio	يۇلتۇز نىسبىتى
+	Stop playing/recording	ئويناش / خاتىرىلەشنى توختىتىڭ
+	Straighten	تۈزلەڭ
+	Straighten Layer	قەۋەتنى تۈزلەش
+	Strength:	كۈچ:
+	Strikethrough	Strikethrough
+	Stroke	گىرۋەك
+	Stroke Catch-up	سەكتە تۇتۇش
+	Stroke:	گىرۋەك:
+	Style	ئۇسلۇب
+	Style Options	ئۇسلۇب تاللانمىلىرى
+	Style Options…	ئۇسلۇب تاللانمىلىرى…
+	Style: Normal	ئۇسلۇب: نورمال
+	Subtract from Sample	ئۈلگەدىن ئېلىش
+	Subtract from selection  ({key})	تاللاشتىن ئېلىش ({key})
+	Suggestions:	تەكلىپ:
+	Switch Foreground and Background Colors (X)	ئالدى ۋە تەگلىك رەڭلىرىنى ئالماشتۇرۇش (X)
+	Swaps height and width	ئېگىزلىكى ۋە كەڭلىكىنى ئالماشتۇرىدۇ
+	Switch between free transform and warp modes	ھەقسىز ئۆزگەرتىش ۋە ئۇرۇش ھالىتى ئارىسىدا ئالماشتۇرۇڭ
+	Switch theme	باشتېمىنى ئالماشتۇرۇش
+	Temperature	تېمپېراتۇرا
+	Tetrahedral	Tetrahedral
+	Text Position:	تېكىست ئورنى:
+	Texture	تېكىست
+	Texture Each Tip	ھەر بىر تەكلىپ
+	Threshold	چەك قىممىتى
+	Threshold Level	چەك چېكى
+	Thumbnail size (smallest: list)	كىچىك كۆرۈنۈش چوڭلۇقى (ئەڭ كىچىك: تىزىملىك)
+	Tilt X	Tilt X.
+	Tilt Y	Tilt Y.
+	Tint	رەڭ تۈسى
+	Toggle count group visibility	گۇرۇپپا كۆرۈنۈشچانلىقىنى توغرىلاڭ
+	Toggle text orientation	تېكىست يۆنىلىشىنى توغرىلاڭ
+	Tolerance	سەزگۈرلۈك
+	Tolerance:	سەزگۈرلۈكى:
+	Tone:	رەڭ تۈسى:
+	Toolbar	قورالبالدىقى
+	Top	ئۈستى
+	Total:	ئومۇمىي:
+	Tracking	ھەرپ ئارىلىقى
+	Tracking (1/1000 em)	ئىز قوغلاش (1/1000 em)
+	Transparency	Transparency
+	Transparent	سۈزۈك
+	Trilinear	Trilinear
+	Type Styles	تىپ ئۇسلۇبى
+	Type:	تىپى:
+	Underline	ئاستى سىزىق
+	Untitled	نامسىز
+	Untitled-1	Untitled-1
+	Update layer comp (visibility, position and appearance)	قەۋەت comp نى يېڭىلاش (كۆرۈنۈشچانلىقى ، ئورنى ۋە كۆرۈنۈشى)
+	Use Default	سۈكۈتنى ئىشلىتىڭ
+	Use Legacy	مىراس ئىشلىتىڭ
+	Use Measurement Scale	ئۆلچەش كۆلىمىنى ئىشلىتىڭ
+	Variables bind a layer's visibility, text or pixels to a named data slot.	ئۆزگەرگۈچى مىقدارلار بىر قەۋەتنىڭ كۆرۈنۈشچانلىقى ، تېكىست ياكى پېكسىللىرىنى مەلۇم سانلىق مەلۇمات نۇقتىسىغا باغلايدۇ.
+	Vertical scale	بويىغا كۆلەم
+	Vibrance	ھاياتىيلىق
+	View Options	كۆرۈنۈش تاللانمىلىرى
+	Vignetting	Vignetting
+	Violet, Orange	بىنەپشە ، ئاپېلسىن
+	Visibility	كۆرۈنۈشچانلىقى
+	Visible	كۆرۈنەرلىك
+	Warp:	ئەگمە قىلىش:
+	Web Snap	المحاذاة التلقائية للويب
+	Weight	ئېغىرلىقى
+	Weight:	ئېغىرلىقى:
+	White	ئاق
+	White Balance: As Shot	ئاق تەڭپۇڭلۇق: ئېتىلغاندەك
+	Whites	ئاقلار
+	Width	كەڭلىك
+	Slant	Slant
+	Width:	كەڭلىك:
+	Work Path	خىزمەت يولى
+	Yellow	سېرىق
+	Yellow  ·  Blue	سېرىق · كۆك
+	Zoom	چوڭايتىش
+	Zoom in	چوڭايتىش
+	Zoom out	كىچىكلىتىش
+	command or shortcut	بۇيرۇق ياكى قىسقا يول
+	current	نۆۋەتتىكى
+	image file path	رەسىم ھۆججىتى يولى
+	modified	ئۆزگەرتىلدى
+	name	name
+	new	يېڭى
+	{name} options	{name} تاللانمىلىرى
+	↑↓ navigate   {key} run   esc close	↑↓ navigate {key} run esc تاقاش
+	Version {version}	نەشرى {version}
+	New Document	يېڭى ھۆججەت
+	New Document With Mask	نىقاپ بىلەن يېڭى ھۆججەت
+	New Layer With Mask	نىقاپ بىلەن يېڭى قەۋەت
+	Save Preset…	ئالدىن ساقلاش…
+	Preset Name	ئالدىن بېكىتىلگەن ئىسىم
+	No saved presets yet.	ھازىرچە ساقلانما يوق.
+	Error	خاتالىق
+	Command	بۇيرۇق
+	Adjustment layers have nothing to transform	تەڭشەش قاتلىمىدا ئۆزگەرتىشكە بولىدىغان نەرسە يوق
+	Altitude	ئېگىزلىك
+	Android 1080p	Android 1080p
+	Apple Watch 45mm	Apple Watch 45mm
+	Aqua	Aqua
+	Art & Illustration	Art & Illustration
+	ArtCraft	ArtCraft
+	Background Eraser Tool	ئارقا كۆرۈنۈش ئۆچۈرگۈچ قورالى
+	Bevel & Emboss	Bevel & Emboss
+	Blend Mode	ئارىلاشما ھالەت
+	Blues	Blues
+	Blur Tool	غۇۋالىق قورالى
+	Bold	Bold
+	Brush	چوتكا
+	Block	توسۇش
+	Brush Pose	چوتكا ھالىتى
+	Brush Tip Shape	چوتكا ئۇچى شەكلى
+	Brush Tool	چوتكا قورالى
+	Build-up	توپلىنىش
+	Burn Tool	كۆيدۈرۈش قورالى
+	Centimeters	سانتىمېتىر
+	Choke	Choke
+	Classic	كلاسسىك
+	Click to add text	تېكىست قوشۇش ئۈچۈن چېكىڭ
+	Click to fill similar colors	ئوخشاش رەڭلەرنى تولدۇرۇش ئۈچۈن چېكىڭ
+	Clone Stamp Tool	تامغا كۆچۈرۈش قورالى
+	Color Burn	رەڭ كۆيدۈرۈش
+	Color Dodge	رەڭ يورۇتۇش
+	Color Dynamics	رەڭ ھەرىكەتچانلىقى
+	Color Overlay	رەڭ قاپلاش
+	Comic Book	ھەجۋىي كىتاب
+	Conform	ماسلاشتۇرۇش
+	Content-Aware Fill needs a selection on a pixel layer	مەزمۇننى بىلىش تولدۇرۇش پىكسېل قاتلىمىدا تاللاشقا موھتاج
+	Could not transform: the layer is empty	ئۆزگەرتەلمىدى: قەۋەت قۇرۇق
+	Could not use Perspective Warp: the layer is empty	پېرسپېكتىۋا ئەگمە قىلىش نى ئىشلىتەلمىدى: قەۋەت قۇرۇق
+	Could not use Puppet Warp: no opaque pixels	قورچاق ئەگمە قىلىش نى ئىشلىتەلمىدى: ئېنىق پېكسىل يوق
+	Could not use Puppet Warp: the layer is empty	قورچاق ئەگمە قىلىش نى ئىشلىتەلمىدى: قەۋەت قۇرۇق
+	Crop Tool	كېسىش قورال
+	Crosswise	Crosswise
+	Current Tool	نۆۋەتتىكى قورال
+	Custom Shape Tool	خاس شەكىل قورالى
+	Cyans	Cyans
+	Default Photo Editor Size	كۆڭۈلدىكى Photo Editor چوڭلۇقى
+	Delete Workspace	ئۆچۈرۈش خىزمەت بوشلۇقى
+	Diamond	ئالماس
+	Dimensions:	رازمېرى:
+	Direction	يۆنىلىش
+	Distance	ئارىلىق
+	Document Dimensions	ھۆججەت ئۆلچىمى
+	Document Profile	ھۆججەت ئارخىپى
+	Document Sizes	ھۆججەت چوڭلۇقى
+	Dodge Tool	سۇسلىتىش قورالى
+	Down	تۆۋەن
+	Drag to draw a gradient	گرافىك سىزىش ئۈچۈن سۆرەپ چىقىڭ
+	Drag to move the active layer	ئاكتىپ قەۋەتنى يۆتكەڭ
+	Drag to pan  ·  hold Space with any tool	بوشلۇققا سۆرەپ · ھەر قانداق قورال بىلەن بوشلۇقنى تۇتۇڭ
+	Drop Shadow	سايە تاشلاش
+	Dual Brush	قوش چوتكا
+	Edge	گىرۋەك
+	Efficiency	ئۈنۈم
+	Efficiency: 100%	ئۈنۈمى: 100%
+	Ellipse Tool	ئېللىپس قورالى
+	Elliptical Marquee Tool	ئېللىپسلىق رامكا قورالى
+	Single Row Marquee Tool	يەككە قۇر تاللاش قورالى
+	Single Column Marquee Tool	يەككە ئىستون تاللاش قورالى
+	Emboss	Emboss
+	Eraser	ئۆچۈرگۈچ
+	Eraser Tool	ئۆچۈرگۈچ قورالى
+	ExtraBold	ExtraBold
+	ExtraLight	ExtraLight
+	Eyedropper Tool	تېمىتقۇچ قورالى
+	Fade	سۇسلاشتۇرۇش
+	Fill Opacity	بوشلۇقنى تولدۇرۇڭ
+	Film & Video	Film & سىن
+	From	From
+	General	ئومۇمىي
+	GitHub	GitHub
+	Gradient Overlay	تەدرىجىي رەڭ قاپلاش
+	Gradient Tool	تەدرىجىي رەڭ قورالى
+	Greens	يېشىللار
+	Hand Tool	قول قورالى
+	Hard	قاتتىق
+	Hard Mix	قاتتىق ئارىلاشما
+	Healing Brush Tool	رېمونت چوتكىسى قورالى
+	Highlights from:	يارقىن نۇقتىلار:
+	History Brush Tool	تارىخ چوتكا قورال
+	Horizontal Type Tool	توغرىسىغا تېكىست قورالى
+	Horizontal Type Mask Tool	توغرىسىغا تېكىست نىقابى قورالى
+	Vertical Type Mask Tool	بويىغا تېكىست نىقابى قورالى
+	Image Size:	تەسۋىر چوڭلۇقى:
+	Inches	دىيۇم
+	Indexed	Indexed
+	Initial Direction	دەسلەپكى يۆنىلىش
+	Inner Bevel	Inner Bevel
+	Inner Glow	Inner Glow
+	Inner Shadow	ئىچكى سايە
+	Lab	Lab
+	Landscape, 10 x 8	توغرىسىغا, 10 x 8
+	Landscape, 6 x 4	توغرىسىغا, 6 x 4
+	Landscape, 7 x 5	توغرىسىغا, 7 x 5
+	Lasso	ئارقان
+	Lasso Tool	ئارقان قورالى
+	Layer Count	قەۋەت سانى
+	Layer Knocks Out Drop Shadow	قەۋەت تامچە سايىنى چىقىرىپ تاشلايدۇ
+	Legal	قانۇنلۇق
+	Letter	خەت
+	Light	يورۇق
+	Line Tool	سىزىق قورالى
+	Linear	Linear
+	Linear Burn	سىزىقلىق كۆيدۈرۈش
+	Linear Height	سىزىق ئېگىزلىكى
+	Link with Layer	قەۋەت بىلەن ئۇلىنىش
+	Lorem Ipsum	Lorem Ipsum
+	Magentas	Magentas
+	Magic Eraser Tool	سېھرىي ئۆچۈرگۈچ قورالى
+	Magic Wand Tool	سېھىرلىك تاياق قورالى
+	Marquee	Marquee
+	Mean:	مەنىسى:
+	Measurement Scale	ئۆلچەش كۆلىمى
+	Measurement Scale Marker	ئۆلچەش تارازىسى بەلگىسى
+	Millimeters	مىللىمېتىر
+	Mobile	كۆچمە
+	Move Tool	يۆتكەش قورالى
+	Could not use the move tool because the layer is locked.	قەۋەت قۇلۇپلانغانلىقتىن يۆتكىلىش قورالىنى ئىشلىتەلمىدى.
+	Could not complete the Free Transform command because the layer is locked.	قەۋەت قۇلۇپلانغانلىقتىن ھەقسىز ئۆزگەرتىش بۇيرۇقىنى تاماملىيالمىدى.
+	Could not transform because the layer is locked.	قەۋەت قۇلۇپلانغانلىقتىن ئۆزگەرتەلمىدى.
+	Multiply	كۆپەيتىش
+	My Brushes	مېنىڭ چوتكىلىرىم
+	Neutrals	نېيتراللار
+	New Workspace	يېڭى خىزمەت بوشلۇقى
+	Note Tool	ئەسكەرتىش قورالى
+	Object Selection Tool	ئوبيېكت تاللاش قورالى
+	Off	Off
+	Open	ئېچىش
+	Orange	ئاپېلسىن
+	Original Ratio	ئەسلى نىسبەت
+	Out Of Gamut	Out of Gamut
+	Outer Bevel	Outer Bevel
+	Outer Glow	تاشقى نۇر
+	Overlay	قاپلاش
+	Paint Bucket Tool	بوياق چېلىكى قورالى
+	Paints from the document's opening state	ھۆججەتنىڭ ئېچىلغان ھالىتى
+	Path Selection Tool	يول تاللىشى قورالى
+	Direct Selection Tool	بىۋاسىتە تاللاش قورالى
+	Add Anchor Point Tool	تۈگۈن قوشۇش قورالى
+	Delete Anchor Point Tool	تۈگۈن ئۆچۈرۈش قورالى
+	Click a segment to add an anchor point · {alt}-click an anchor to delete it	بىر بۆلەكنى چېكىپ لەڭگەر قوشۇڭ · {alt} - لەڭگەرنى چېكىپ ئۇنى ئۆچۈرۈڭ
+	Click an anchor point to delete it · {alt}-click a segment to add one	لەڭگەر نۇقتىسىنى چېكىپ ئۇنى ئۆچۈرۈڭ · {alt} - بىر بۆلەكنى چېكىپ بىرنى قوشۇڭ
+	Pattern Overlay	نەقىش قاپلاش
+	Pen Pressure	قەلەم بېسىمى
+	Pen Tilt	قەلەم يانتۇ
+	Pen Tool	قەلەم قورالى
+	Convert Point Tool	نۇقتا ئايلاندۇرۇش قورالى
+	Photo	سۈرەت
+	Photo Editor website	Photo Editor تور بېكەت
+	Picas	Picas
+	Pillow Emboss	Pillow Emboss
+	Pixel Replacement	پېكسىل Replacement
+	Pixels	پىكسېل
+	Points	نۇقتىلار
+	Polygon Tool	كۆپ تەرەپلىك قورالى
+	Polygonal Lasso Tool	كۆپ تەرەپلىك سىرتماق قورالى
+	Portrait, 4 x 6	بويىغا, 4 x 6
+	Portrait, 5 x 7	بويىغا, 5 x 7
+	PostScript (72 points/inch)	PostScript (72 نومۇر / دىيۇم)
+	Postcard	ئاتكرىتكا
+	Poster	ملصق
+	Pro (Dark)	Pro (قاراڭغۇ)
+	Pro (Light)	Pro (يورۇقلۇق)
+	Pro (Light Gray)	Pro (سۇس كۈلرەڭ)
+	Pro (Medium Gray)	Pro (Medium كۈلرەڭ)
+	Protect Texture	تېكىستنى قوغداش
+	Purple	بىنەپشە
+	Quick Mask	تېز نىقاپ
+	Quick Selection Tool	تېز تاللاش قورالى
+	Radial	Radial
+	Rasterize Layer	رەسىمگە ئايلاندۇرۇش قەۋەت
+	Rasterize Layers	قەۋەتنى رەتلەش
+	Ratio	Ratio
+	Recent	يېقىنقى
+	Rectangle Tool	تىك تۆت بۇلۇڭ قورالى
+	Rectangular Marquee Tool	تىك تۆت بۇلۇڭلۇق رامكا قورالى
+	Reds	قىزىل
+	Reflected	ئەكىس ئەتتۈرۈلدى
+	Sample: foreground color	ئۈلگە: ئالدى رەڭ
+	Sampled Colors	ئەۋرىشكە ئېلىنغان رەڭلەر
+	Satin	ئەتلەس
+	Save Pixel Aspect Ratio	پېكسىل Aspect Ratio نى ساقلاڭ
+	Scattering	تارقاق
+	Scratch Sizes	سىزىلغان چوڭلۇق
+	Select Data Points	سانلىق مەلۇمات نۇقتىلىرىنى تاللاش
+	Selection	تاللاش
+	SemiBold	SemiBold
+	Shadows up to:	سايە:
+	Shape Dynamics	شەكىل ھەرىكەتچانلىقى
+	Sharpen Tool	ئېنىقلاشتۇرۇش قورالى
+	Show Extras Options	قوشۇمچە تاللانمىلارنى كۆرسەت
+	Slice Select Tool	تىلىم تاللاش قورالى
+	Slice Tool	تىلىم قورالى
+	Smart Filters	ئەقلىي سۈزگۈچلەر
+	Smudge Tool	بارماق سۈركەش قورالى
+	Soft	يۇمشاق
+	Soften	يۇمشىتىڭ
+	Source	مەنبە
+	Source: set	مەنبە: تەڭشەلدى
+	Source: {name}	مەنبە: {name}
+	Sponge Tool	بۇلۇت قورالى
+	Spot Healing Brush Tool	داغ رېمونت چوتكىسى قورالى
+	Spread	Spread
+	Square, 12 x 12	Square, 12 x 12
+	Square, 5 x 5	Square, 5 x 5
+	Std Dev:	Std Dev:
+	Studio (Dark)	Studio (قاراڭغۇ)
+	Studio (Light)	Studio (يورۇقلۇق)
+	Stylus Wheel	Stylus Wheel
+	Subtract	ئېلىش
+	Tabloid	Tabloid
+	Text Replacement	تېكىست ئالماشتۇرۇش
+	Thin	نېپىز
+	Traditional (72.27 points/inch)	ئەنئەنىۋى (72.27 نومۇر / دىيۇم)
+	Transfer	يۆتكەش
+	Triangle Tool	ئۈچبۇلۇڭ قورالى
+	Unsaved changes	ساقلانمىغان ئۆزگەرتىش
+	Web	الويب
+	Web Large	تور چوڭ
+	Web Minimum	Web Minimum
+	Web Most Common	Web Most Common
+	WebP (lossless)	WebP (زىيانسىز)
+	Wet Edges	ھۆل گىرۋەكلەر
+	Yellows	سېرىق
+	Zoom Tool	چوڭايتىش قورالى
+	{name} Properties	{name} خاسلىقلىرى
+	Revert “{name}” to the last saved version? Your changes will be lost.	«{name}» نى ئەڭ ئاخىرقى ساقلانغان نۇسخىسىغا قايتۇرامسىز؟ ئۆزگەرتىشلىرىڭىز يوقىلىدۇ.
+	Do you want to save the changes you made to “{name}” before quitting?	چېكىنىشتىن بۇرۇن «{name}» غا قىلغان ئۆزگەرتىشلىرىڭىزنى ساقلىماقچىمۇ؟
+	Do you want to save the changes you made to “{name}” before closing?	تاقاشتىن بۇرۇن «{name}» غا قىلغان ئۆزگەرتىشلىرىڭىزنى ساقلىماقچىمۇ؟
+	Doc: {flat}/{layered}	پۈتۈك: {flat}/{layered}
+	Scratch: {size}	ۋاقىتلىق دىسكا: {size}
+	Untagged {mode}	بەلگىسىز {mode}
+	Invalid {mode} profile	ئىناۋەتسىز {mode} سەپلىمىسى
+	Unnamed {mode} profile	نامسىز {mode} سەپلىمىسى
+	{w} px x {h} px ({ppi} ppi)	{w} بكسل × {h} بكسل ({ppi} ppi)
+	{w} {unit} x {h} {unit} ({ppi} ppi)	{w} {unit} × {h} {unit} ({ppi} ppi)
+	Resolution: {dpi} pixels/inch	ئېنىقلىق دەرىجىسى: {dpi} پىكسېل / دىيۇم
+	Doc: {w} × {h} px	Doc: {w} × {h} px
+	Frame {current} / {total}	كاندۇك {current} / {total}
+	Count: {n}	سان: {n}
+	BLANK DOCUMENT PRESETS ({n})	BLANK پۈتۈك ئالدىن تەڭشەكلەر ({n})
+	Constraints ({n})	چەكلىمىلەر ({n})
+	Align {what}	{what} نى توغرىلاش
+@plural	{n} Layer|{n} Layers	{n} قەۋەت
+@plural	{n} layer|{n} layers	{n} قەۋەت
+@plural	Group · {n} layer|Group · {n} layers	گۇرۇپپا · {n} قەۋەت
+	Additional plugins folder	قوشۇمچە قىستۇرما ھۆججەت قىسقۇچ
+	Adobe	Adobe
+	Adobe rgb	Adobe RGB
+	Allow agent control	ۋاكالەتچى كونترول قىلىشقا يول قويۇڭ
+	Allow scripts to connect	قوليازمىلارنىڭ ئۇلىنىشىغا يول قويۇڭ
+	Always	ھەمىشە
+	Always create smart objects when placing	قويغاندا ھەمىشە ئەقلىي جىسىملارنى بارلىققا كەلتۈرۈڭ
+	Skip transform when placing	قويغاندا ئۆزگەرتىشتىن ئاتلاڭ
+	Animated zoom	Animated zoom
+	Apply auto tone	ئاپتوماتىك ئاۋاز ئىشلىتىڭ
+	Ask	سوراڭ
+	Ask before saving layered tiff	قەۋەتلىق ھەقنى ساقلاشتىن بۇرۇن سوراڭ
+	Auto collapse icon panels	ئاپتوماتىك يىمىرىلىش سىنبەلگىسى
+	Auto show hidden panels	يوشۇرۇن تاختىنى ئاپتوماتىك كۆرسىتىدۇ
+	Auto show home screen	ئائىلە ئېكرانىنى ئاپتوماتىك كۆرسىتىش
+	Autosave	Autosave
+	Autosave minutes	ئاپتوماتىك ساقلاش مىنۇتلىرى
+	Beep when done	ئىش تامام
+	Bicubic automatic	Bicubic ئاپتوماتىك
+	Bicubic sharper	قوش كۇبلىق ئېنىقلاش
+	Bicubic smoother	Bicubic تېخىمۇ راۋان
+	Bit depth	بىت چوڭقۇرلۇقى
+	Brush preview color	ئالدىن كۆرۈش رەڭگىنى چوتكىلاش
+	Cache levels	غەملەك دەرىجىسى
+	Cache tile size	Cache tile چوڭلۇق
+	Camera Raw Defaults	كامېرا خام سۈكۈت
+	Canvas border	كانۋا border
+	Show canvas dots	كاناي چېكىتلىرىنى كۆرسەت
+	Clip thumbnails to layer bounds	كىچىك كۆرۈنۈشلەرنى قەۋەتمۇ-قەۋەت چەكلەڭ
+	Clip Thumbnails to Layer Bounds	قەۋەتنى كىچىكلىتىش
+	No Thumbnails	Thumbnails
+	Small Thumbnails	كىچىك كىچىك كۆرۈنۈش
+	Medium Thumbnails	ئوتتۇراھال كىچىك كۆرۈنۈش
+	Large Thumbnails	چوڭ كىچىك كۆرۈنۈش
+	Clip Thumbnails to Document Bounds	كىچىك ھۆججەتلەرنى كىچىكلىتىڭ
+	Canvas color	كانۋا رەڭ
+	Canvas custom color	كانۋا ئىختىيارى رەڭ
+	Color picker	رەڭ تاللىغۇچ
+	Color space	رەڭ بوشلۇقى
+	Column width	ستون كەڭلىكى
+	Concise	خۇلاسە
+	Control port	كونترول ئېغىزى
+	Convert to srgb	Srgb غا ئايلاندۇرۇڭ
+	Cursors	نۇربەلگە
+	Custom dark	ئىختىيارىي قاراڭغۇ
+	Custom light	ئىختىيارىي يورۇقلۇق
+	Dark	قاراڭغۇ
+	Dark gray	قېنىق كۈلرەڭ
+	Dashed lines	سىزىقلىق سىزىقلار
+	Destination	مەنزىل
+	Detailed	تەپسىلىي
+	Disks	دىسكا
+	Display p3	كۆرسىتىش p3
+	Double click layer mask launches select and mask	قوش چېكىش قەۋىتى نىقاپ تاللاش ۋە نىقاپ قوزغىتىش
+	Drop shadow	سايە تاشلاش
+	Dynamic color sliders	ھەرىكەتچان رەڭلىك سىيرىلغۇچ
+	East asian	East asian
+	Effect cache mb	Cache mb
+	Enable flick panning	چاقماق تاختىسىنى قوزغىتىڭ
+	Enable floating document window docking	لەيلىمە ھۆججەت كۆزنىكى ئۇلىنىشىنى قوزغىتىڭ
+	Enable narrow options bar	تار تاللاش بالدىقىنى قوزغىتىڭ
+	Enabled	قوزغىتىلدى
+	Enhanced Controls	كۈچەيتىلگەن كونتروللار
+	Export clipboard	چاپلاش تاختىسى چىقىرىش
+	Extra large	قوشۇمچە چوڭ
+	File Handling	ھۆججەت بىر تەرەپ قىلىش
+	File path	ھۆججەت يولى
+	Fill new type layers with placeholder	يېڭى تىپتىكى قەۋەتلەرنى ئورۇن ئىگىسى بىلەن تولدۇرۇڭ
+	Font preview	خەت نۇسخىسىنى ئالدىن كۆرۈش
+	Full size tip	تولۇق چوڭلۇقى
+	Gamut warning color	گامۇت ئاگاھلاندۇرۇش رەڭگى
+	Gamut warning opacity	گامۇت ئاگاھلاندۇرۇش ئېنىقلىقى
+	Enable Generator	گېنېراتورنى قوزغىتىڭ
+	Gif	GIF
+	Glossy	Glossy
+	Grid color	كاتەكچە رەڭ
+	Grid colors	كاتەكچە رەڭلەر
+	Grid size	تور سىزىقى چوڭلۇق
+	Grid style	كاتەكچە ئۇسلۇبى
+	Grid unit	تور سىزىقى unit
+	Gridline every	Gridline every
+	Guide color	يېتەكچى رەڭ
+	Guide style	يېتەكچى ئۇسلۇب
+	Guides, Grid & Slices	يېتەكچى سىزىقلار، تور ۋە بۆلەكلەر
+	Gutter	Gutter
+	History Log	تارىخ خاتىرىسى
+	History states	تارىخ بايان قىلىدۇ
+	Ignore exif profile tag	Exif ئارخىپ بەلگىسىگە پەرۋا قىلماڭ
+	Image interpolation	رەسىم ئارىلىشىش
+	Image previews	رەسىم ئالدىن كۆرۈش
+	Integrations	بىرىكتۈرۈش
+	Interface	كۆرۈنمە يۈز
+	Jpeg quality	Jpeg سۈپىتى
+	Jpg	JPG
+	Language	تىل
+	Large tabs	چوڭ بەتكۈچ
+	Legacy compositing	مىراس تۈزۈش
+	Light gray	سۇس كۈلرەڭ
+	Line	Line
+	Lines	قۇرلار
+	Lossless	زىيانسىز
+	Lowercase extension	كىچىك ھەرپنى كېڭەيتىش
+	Maximize psd compatibility	Psd ماسلىشىشچانلىقىنى چوڭايتىڭ
+	Medium gray	ئوتتۇراھال كۈلرەڭ
+	Memory usage mb	ئىچكى ساقلىغۇچ ئىشلىتىش mb
+	Low resolution previews	تۆۋەن ئېنىقلىقتىكى ئالدىن كۆرۈش
+	Missing glyph protection	گىلف قوغداشنى قولدىن بېرىپ قويدى
+	Modern	زامانىۋى
+	Nearest neighbor	ئەڭ يېقىن قوشنا
+	Never	ھەرگىز بولمايدۇ
+	Normal tip	نورمال تەكلىپ
+	Open as smart object	ئەقلىي ئوبيېكت سۈپىتىدە ئېچىڭ
+	Open in camera raw	كامېرا خام ھالەتتە ئېچىڭ
+	Open documents as tabs	ھۆججەتلەرنى بەتكۈچ قىلىپ ئېچىڭ
+	Overscroll	Overscroll
+	Performance	ئىقتىدار
+	Png	PNG
+	Point size	نۇقتا چوڭلۇقى
+	Precise	ئېنىق
+	Preserve details	تەپسىلاتلارنى ساقلاڭ
+	Print resolution	ئېنىقلىق دەرىجىسىنى بېسىڭ
+	Pro	Pro
+	Pro light	Pro يورۇقلۇق
+	Pro light gray	سۇس كۈلرەڭ
+	Pro medium	Pro medium
+	Pro photo	ProPhoto
+	Quick export format	تېز ئېكسپورت شەكلى
+	Quick export location	تېز ئېكسپورت ئورنى
+	Recent file count	يېقىنقى ھۆججەت سانى
+	LUT folder	LUT ھۆججەت قىسقۇچ
+	Recent files	يېقىنقى ھۆججەتلەر
+	Recent fonts	يېقىنقى خەت نۇسخىسى
+	Recover on launch	قويۇپ بېرىشتە ئەسلىگە كەلتۈرۈڭ
+	Remember workspace changes	خىزمەت بوشلۇقىنىڭ ئۆزگىرىشىنى ئېسىڭىزدە تۇتۇڭ
+	Resize image during place	رەسىمنى جايىدا چوڭايتىڭ
+	Rotate view with trackpad	ئىز قوغلاش تاختىسى بىلەن كۆرۈنۈشنى ئايلاندۇرۇش
+	Same folder	ئوخشاش ھۆججەت قىسقۇچ
+	Save in background	تەگلىكتە ساقلاڭ
+	Scratch Disks	ۋاقىتلىق دىسكىلار
+	Screen	ئېكران
+	Screen resolution	ئېكران ئېنىقلىق دەرىجىسى
+	Scrubby slider acceleration	سۈركىلىش سۈرئىتىنى تېزلىتىش
+	Sessions only	پەقەت يىغىن
+	Sharpen for	ئېنىقلاشتۇرۇش for
+	Show channels in color	قاناللارنى رەڭدە كۆرسىتىڭ
+	Show crosshair in brush tip	چوتكا ئۇچىدا كېسىشمە ئورۇندۇقنى كۆرسىتىڭ
+	Show extension panels	كېڭەيتىش تاختىسىنى كۆرسەت
+	Show font names in english	خەت نۇسخىسىنى ئىنگىلىزچە كۆرسەت
+	Show menu colors	تىزىملىك رەڭلىرىنى كۆرسەت
+	Show only crosshair while painting	رەسىم سىزىۋاتقاندا پەقەت كرېسلو كۆرسەت
+	Show slice numbers	پارچە نومۇرلارنى كۆرسىتىڭ
+	Show tooltips	قورال قوراللىرىنى كۆرسەت
+	Show highlight on rollover	ئۆرۈلۈپ چۈشۈشتە يارقىن نۇقتىنى كۆرسىتىڭ
+	Show bounding box when dragging layer	قەۋەتنى سۆرىگەندە چەكلەش رامكىسىنى كۆرسىتىڭ
+	System title bar	سىستېما ماۋزۇ بالدىقى
+	Show transformation values	ئۆزگەرتىش قىممىتىنى كۆرسەت
+	Slice color	پارچە رەڭ
+	Smart guide color	ئەقلىي يېتەكچى رەڭ
+	Smart quotes	ئەقىللىق نەقىل
+	Snap vector tools and transforms to pixel grid	ۋېكتور قوراللىرىنى تارتىپ ، پېكسىل تورىغا ئۆزگەرتىدۇ
+	Srgb	sRGB
+	Standard	Standard
+	Studio	Studio
+	Studio light	Studio يورۇقلۇق
+	Subdivisions	تارماق رايون
+	System	سىستېما
+	Text engine	تېكىست ماتورى
+	Text file	تېكىست ھۆججىتى
+	Tiny	Tiny
+	Touch gestures	قول ئىشارىسى
+	Transparency & Gamut	Transparency & Gamut
+	Type units	تىپ بىرلىكى
+	UI font size	UI خەت چوڭلۇقى
+	UI scale	UI ئۆلچىمى
+	Units & Rulers	بىرلىكلەر ۋە سىزغۇچلار
+	Use additional plugins folder	قوشۇمچە قىستۇرما قىسقۇچ ئىشلىتىڭ
+	Use esc to commit	Esc نى ئىشلىتىڭ
+	Use gpu	Gpu نى ئىشلىتىڭ
+	Use legacy free transform	مىراس ھەقسىز ئۆزگەرتىشنى ئىشلىتىڭ
+	Use shift key for tool switch	قورال ئالماشتۇرۇش ئۈچۈن shift كۇنۇپكىسىنى ئىشلىتىڭ
+	Vary round brush hardness on hud	ئوخشىمىغان يۇمىلاق چوتكا قاتتىقلىقى
+	Webp	WebP
+	World ready	دۇنيا تەييار
+	Zoom clicked point to center	چوڭايتىش نۇقتىسىنى مەركەزگە توغرىلاڭ
+	Zoom resizes windows	چوڭايتىش كۆزنەكنىڭ چوڭلۇقىنى ئۆزگەرتىدۇ
+	Zoom with scroll wheel	ئايلانما چاق بىلەن چوڭايتىش
+	Zoom with trackpad pinch	ئىز قوغلاش تاختىسىنى چوڭايتىش
+	Pass Through	ئۆتۈڭ
+	Dissolve	ئېرىتىش
+	Darker Color	قېنىقراق رەڭ
+	Linear Dodge (Add)	سىزىقلىق يورۇتۇش (قوشۇش)
+	Lighter Color	سۇسراق رەڭ
+	Soft Light	يۇمشاق يورۇقلۇق
+	Hard Light	كۈچلۈك يورۇقلۇق
+	Vivid Light	ئوچۇق يورۇقلۇق
+	Linear Light	سىزىقلىق يورۇقلۇق
+	Pin Light	نۇقتىلىق يورۇقلۇق
+	Exclusion	چىقىرىۋېتىش
+	Divide	بۆلۈش
+	Luminosity	يورۇقلۇق دەرىجىسى
+@plural	{n} sample|{n} samples	{n} ئەۋرىشكە
+	{added}, {removed} subtracted	{added}، {removed} ئېلىۋېتىلدى
+	Adjustment Preview	تەڭشەش ئالدىن كۆرۈش
+	Airbrush: keeps depositing paint while the pointer rests.	ھاۋا چوتكىسى: كۆرسەتكۈچ ئارام ئالغاندا بوياقنى ساقلايدۇ.
+	Angle:	بۇلۇڭى:
+	Blend If	ئارىلاشتۇرۇش If
+	Close Tab Group	بەتكۈچ گۇرۇپپىسىنى تاقاش
+	Collapse	يىمىرىلىش
+	Collapse All Groups	بارلىق گۇرۇپپىلارنى يىمىرىڭ
+	Collapse Panel Group	گۇرۇپپا گۇرۇپپىسىنى يىمىرىڭ
+	Collapse group  ({key}-click: all groups)	يىمىرىلىش گۇرۇپپىسى ({key}-چېكىش: بارلىق گۇرۇپپىلار)
+	Create new brush from the current settings	نۆۋەتتىكى تەڭشەكلەردىن يېڭى چوتكا قۇر
+	Create new brush from these settings	بۇ تەڭشەكلەردىن يېڭى چوتكا قۇر
+	Update the current brush with these settings	بۇ تەڭشەكلەر بىلەن نۆۋەتتىكى چوتكىنى يېڭىلاڭ
+	Delete brush	ئۆچۈرۈش چوتكا
+	Drag the arrow to set the angle, the dots to set the roundness	بۇلۇڭنى بەلگىلەش ئۈچۈن ئوقنى سۆرەپ ، چېكىتنى توغرىلاڭ
+	Expand	كېڭەيتىش
+	Expand Panel Group	گۇرۇپپا گۇرۇپپىسىنى كېڭەيتىڭ
+	Expand group  ({key}-click: all groups)	گۇرۇپپىنى كېڭەيتىش ({key}-چېكىش: بارلىق گۇرۇپپىلار)
+	Fade steps	Fade steps
+	Hide the layer's effects  ({key}-click: all layers)	قەۋەت ئۈنۈملىرىنى يوشۇرۇش ({key}-چېكىش: بارلىق قەۋەتلەر)
+	Import Brushes… (.abr)	چوتكا ئەكىرىش… (.abr)
+	Move Group Down	گۇرۇپپىنى ئاستىغا يۆتكەڭ
+	Move Group Up	گۇرۇپپا ئۈستىنى يۆتكەڭ
+	Reset the brush to the defaults	چوتكىنى كۆڭۈلدىكى ھالەتكە قايتۇرۇڭ
+	Restore original size	ئەسلى چوڭلۇقىنى ئەسلىگە كەلتۈرۈڭ
+	Roundness:	يۇمىلاقلىقى:
+	Search Brushes	چوتكىلارنى ئىزدەش
+	Show the layer's effects  ({key}-click: all layers)	قەۋەت ئۈنۈملىرىنى كۆرسىتىش ({key}-چېكىش: بارلىق قەۋەتلەر)
+	Brush picker	چوتكىلاش
+	Erase	ئۆچۈرۈش
+	Right click with painting tools	رەسىم قوراللىرى بىلەن ئوڭ چېكىڭ
+	System Info…	سىستېما ئۇچۇرى…
+	System Info	سىستېما ئۇچۇرى
+	More panels	تېخىمۇ كۆپ تاختاي
+	More documents	تېخىمۇ كۆپ ھۆججەتلەر
+	These settings aren't available in Photo Editor yet.	بۇ تەڭشەكلەر Photo Editor دا تېخى يوق.
+	Graphics	گرافىك
+	Reset GPU Backend	GPU ئارقا بېتىنى ئەسلىگە كەلتۈرۈڭ
+	Applies at next launch.	كېلەر قېتىملىق قويۇپ بېرىشتە قوللىنىلىدۇ.
+	Click to sample the foreground color  ·  {key}-click for background	ئالدى رەڭ ئەۋرىشكىسى ئېلىش ئۈچۈن چېكىڭ  ·  ئارقا رەڭ ئۈچۈن {key}-چېكىڭ
+	{key}-click to set the source	{key} -كېلىپ مەنبەنى بەلگىلەڭ
+	{key} to subtract	{key} ئېلىش
+	Clone source {n} ({key}-click with Clone Stamp to set)	تامغا مەنبەسى {n} (تەڭشەش ئۈچۈن تامغا قورالى بىلەن {key}-چېكىڭ)
+	Source: not set ({key}-click with Clone Stamp)	مەنبە: تەڭشەلمىگەن (تامغا قورالى بىلەن {key}-چېكىڭ)
+	Pixel Layer	پىكسېل قەۋىتى
+	Type Layer	تېكىست قەۋىتى
+	Shape Layer	شەكىل قەۋىتى
+	Group Layer	گۇرۇپپا قەۋىتى
+	Fill Layer	قەۋەتنى تولدۇرۇڭ
+	Smart Object Layer	ئەقلىي ئوبيېكت قەۋىتى
+	Create Warped Text	Warped Text قۇرۇش
+	Rasterize Smart Object	ئەقلىي ئوبيېكتنى رەسىمگە ئايلاندۇرۇش
+	Rasterize Fill Content	تولدۇرۇش مەزمۇنىنى رەسىمگە ئايلاندۇرۇش
+	Rasterize Layer Style	قەۋەت ئۇسلۇبىنى رەتلەش
+	Unlock: picking a preset replaces these settings	قۇلۇپ ئېچىش: ئالدىن تاللاش بۇ تەڭشەكلەرنىڭ ئورنىنى ئالىدۇ
+	Lock: keep these settings when picking another preset	قۇلۇپ: باشقا ئالدىن تاللىغاندا بۇ تەڭشەكلەرنى ساقلاڭ
+	Diameter:	دىئامېتىرى:
+	Hardness:	قاتتىقلىق دەرىجىسى:
+	No brush presets	چوتكا يوق
+	Toggle the Brush Settings panel  (F5)	چوتكا تەڭشەك تاختىسىنى (F5) ئالماشتۇرۇڭ
+	Create new brush preset from the current settings	نۆۋەتتىكى تەڭشەكلەردىن يېڭى چوتكا ئالدىن بەلگىلەڭ
+	Brush Settings…  (F5): every option of this brush	چوتكا تەڭشىكى… (F5): بۇ چوتكىنىڭ ھەر بىر تاللىشى
+	Rename Brush…	نامىنى ئۆزگەرتىش چوتكا
+	Delete Brush	ئۆچۈرۈش چوتكا
+	New Brush Preset…	يېڭى چوتكا ئالدىن تەڭشەك…
+	Capture Brush Size in Preset	ئالدىن تەييارلانغان چوتكا چوڭلۇقى
+	Include Tool Settings	قورال تەڭشەكلىرىنى ئۆز ئىچىگە ئالىدۇ
+	Include Color	رەڭنى ئۆز ئىچىگە ئالىدۇ
+	Enter a name for the brush preset	چوتكا ئالدىن بېكىتىلگەن ئىسىمنى كىرگۈزۈڭ
+	A brush preset with this name already exists	بۇ ئىسىم بىلەن چوتكا ئالدىن بېكىتىلگەن
+	Brush Preset Options	ئالدىن تاللاش تاللانمىلىرىنى چوتكىلاش
+	Group name	گۇرۇپپا ئىسمى
+	Brush name	چوتكا ئىسمى
+	Brush Name	چوتكا ئىسمى
+	Off: the speed of the pointer sets the spacing	Off: كۆرسەتكۈچنىڭ سۈرئىتى ئارىلىقنى بەلگىلەيدۇ
+	Tilt Scale	يانتۇ تارازا
+	Brush Projection	چوتكا Projection
+	Apply the pen's tilt and rotation to the tip shape	قەلەمنىڭ يانتۇ ۋە ئايلىنىشىنى ئۇچى شەكلىگە ئىشلىتىڭ
+	Mixer Brush	Mixer چوتكا
+	Mixer Brush Tool	Mixer چوتكا قورال
+	Color Replacement Tool	رەڭ ئالماشتۇرۇش قورالى
+	Wet	ھۆل
+	Current Brush Load	نۆۋەتتىكى چوتكا يۈك
+	Load Brush	چوتكا چوتكا
+	Clean Brush	پاكىز چوتكا
+	Load the brush after each stroke	ھەر قېتىم سوقۇلغاندىن كېيىن چوتكىنى يۈكلەڭ
+	Clean the brush after each stroke	ھەر قېتىم سوقۇلغاندىن كېيىن چوتكىنى تازىلاڭ
+	Mix	Mix
+	Wetness Jitter	Wetness تەۋرىنىش
+	Mix Jitter	تەۋرىنىش نى ئارىلاشتۇرۇڭ
+	Show the layer mask as an overlay	قەۋەت نىقابىنى قاپلاپ قويۇڭ
+	Toggle visibility	كۆرۈنۈشچانلىقىنى توغرىلاڭ
+	Unlink the mask from the layer	نىقابنى قەۋەتدىن ئۈزۈڭ
+	Link the mask to the layer	ماسكىنى قەۋەتكە ئۇلاڭ
+	Gradient	تەدرىجىي رەڭ
+	Gradient Options	تەدرىجىي رەڭ تاللانمىلىرى
+	Align with layer	قەۋەتغا توغرىلاڭ
+	Reset Alignment	توغرىلاشنى ئەسلىگە كەلتۈرۈش
+	Center the gradient (offset 0, 0)	مەردانە مەرەكە (0 ، 0)
+	Gradient Editor	تەدرىجىي رەڭ Editor
+	Gradient picker	تەدرىجىي رەڭ picker
+	Gradient stops	تەدرىجىي رەڭ stop
+	Save As Preset	ئالدىن زاكاس قىلىڭ
+	The gradient the Gradient tool paints with	تەدرىجىي رەڭ تەدرىجىي رەڭ قورالى بىلەن بويالغان
+	Adds the current gradient to the Gradients panel	تەدرىجىي رەڭلەر تاختىسىغا نۆۋەتتىكى گرادېنتنى قوشىدۇ
+	The current gradient (pick one in Window › Gradients)	نۆۋەتتىكى گرادېنت (كۆزنەك ›تەدرىجىي رەڭلەر دىن بىرنى تاللاڭ)
+	Select a type layer to edit its character and paragraph settings.	ئۇنىڭ خاراكتېرى ۋە ئابزاس تەڭشىكىنى تەھرىرلەش ئۈچۈن بىر قەۋەت تاللاڭ.
+	Text color	تېكىست رەڭگى
+	Type Options	تېكىست تاللانمىلىرى
+	Anti-aliasing method	چەتكە قېقىشقا قارشى تۇرۇش ئۇسۇلى
+	Horizontal type	توغرىسىغا تېكىست
+	Vertical type	بويىغا تېكىست
+	Fill path with foreground color	يولنى ئالدى رەڭ بىلەن تولدۇرۇڭ
+	Stroke path with brush	چوتكا بىلەن سوقۇش يولى
+	Load path as a selection	تاللاش يولىنى يۈكلەڭ
+	Make work path from selection	تاللاشتىن خىزمەت يولىنى قىلىڭ
+	Add vector mask	ۋېكتور نىقابى قوشۇڭ
+	Create new path	يېڭى يول بەرپا قىلىڭ
+	Delete path	يولنى ئۆچۈرۈڭ
+	Delete vector mask	ۋېكتور نىقابىنى ئۆچۈرۈڭ
+	CPU (no GPU acceleration)	CPU (GPU تېزلىنىش يوق)
+	DirectX 12	DirectX 12
+	GPU backend	GPU ئارقا سەھنىسى
+	Linux display server	Linux كۆرسىتىش مۇلازىمېتىرى
+	X11	X11
+	Metal	Metal
+	OpenGL	OpenGL
+	Use tablet pressure	تاختا كومپيۇتېر بېسىمىنى ئىشلىتىڭ
+	Vulkan	Vulkan
+	Alt-click to define a source point to clone from	Alt نى چېكىپ كلوننىڭ مەنبە نۇقتىسىنى ئېنىقلاڭ
+	No path to make a selection from: draw one with the Pen tool or select one in the Paths panel.	تاللاش يولى يوق: قەلەم قورالى بىلەن بىرنى سىزىڭ ياكى يول تاختىسىدىن بىرنى تاللاڭ.
+	Cancel opening	ئېچىشنى ئەمەلدىن قالدۇرۇڭ
+	Canceled opening {name}	ئەمەلدىن قالدۇرۇلدى {name}
+	Damaged Photoshop document	بۇزۇلغان Photoshop ھۆججىتى
+	The document “{name}” may be damaged.	«{name}» پۈتۈكى بۇزۇلغان بولۇشى مۇمكىن.
+	Some layers, pixels or masks could not be read. Do you want to continue opening it?	بەزى قەۋەت ، پىكسېل ياكى نىقاپ ئوقۇيالمىدى. ئۇنى داۋاملىق ئېچىشنى خالامسىز؟
+	If you continue, saving over the original may permanently discard unreadable data. Save a copy to keep the original.	ئەگەر داۋاملاشتۇرسىڭىز ، ئەسلىدىكى ساقلاشنى ئوقۇغىلى بولمايدىغان سانلىق مەلۇماتلارنى مەڭگۈلۈك تاشلىۋېتىشى مۇمكىن. ئەسلى نۇسخىسىنى ساقلاش ئۈچۈن بىر نۇسخا ساقلاڭ.
+	The document “{name}” does not have an embedded {mode} profile.	«{name}» پۈتۈكىدە سىڭدۈرۈلگەن {mode} رەڭ سەپلىمىسى يوق.
+	The document “{name}” has an embedded color profile that does not match the current {mode} working space.	«{name}» پۈتۈكىدە نۆۋەتتىكى {mode} خىزمەت بوشلۇقىغا ماس كەلمەيدىغان سىڭدۈرۈلگەن رەڭ سەپلىمىسى بار.
+	Working: {working}	خىزمەت بوشلۇقى: {working}
+	Developing {name}	ئېچىش {name}
+	Canceled {label}	ئەمەلدىن قالدۇرۇلدى {label}
+	Esc to cancel	ئەمەلدىن قالدۇرۇش
+	Opened {name}	ئېچىلغان {name}
+	Opening {name}	ئېچىش {name}
+	Saved {name}	ساقلانغان {name}
+	Saving {name}	Saving {name}
+	A save to {name} is still running; try again when it finishes	{name} غا ساقلاش تېخىچە ئىجرا بولۇۋاتىدۇ؛ تاماملانغاندا قايتا سىناڭ
+	{label} is writing the file and can no longer be canceled	{label} ھۆججەتنى يېزىۋاتىدۇ ، ئەمدى ئەمەلدىن قالدۇرغىلى بولمايدۇ
+	Opening {name}…	ئېچىش {name}…
+	Opening…	ئېچىش…
+	Reading…	ئوقۇش…
+	Working…	ئىشلەش…
+	Color Range	رەڭ دائىرىسى
+	Adaptive Wide Angle	ماسلىشىشچان كەڭ بۇلۇڭ
+	Chalk & Charcoal	Chalk & Charcoal
+	Charcoal	كۆمۈر قەلەم
+	Chrome	Chrome
+	Conté Crayon	Conté Crayon
+	Graphic Pen	گرافىك قەلەم
+	Halftone Pattern	Halftone نەقىش
+	Note Paper	ئەسكەرتىش قەغىزى
+	Photocopy	Photocopy
+	Plaster	پىلاستىر
+	Reticulation	Reticulation
+	Stamp	تامغا
+	Torn Edges	Torn Edges
+	Water Paper	Water Paper
+	Move	يۆتكەڭ
+	Pencil	قەلەم
+	Clone Stamp	كلون تامغىسى
+	Dodge	Dodge
+	Burn	Burn
+	Quick Selection	تېز تاللاش
+	History Brush	تارىخ چوتكا
+	Paints from the History panel's source state	تارىخ تاختىسىنىڭ مەنبە ھالىتى
+	Sets the source for the history brush	تارىخ چوتكىسىنىڭ مەنبەسىنى بەلگىلەيدۇ
+	The History Brush source was deleted: set a new source in the History panel	تارىخ چوتكىسى مەنبەسى ئۆچۈرۈلدى: تارىخ گۇرۇپپىسىغا يېڭى مەنبە بەلگىلەڭ
+	Color Replacement	رەڭ ئالماشتۇرۇش
+	New Group	يېڭى گۇرۇپپا
+	New Group from Layers…	قەۋەتدىن يېڭى گۇرۇپپا…
+	Layer Comp	قەۋەت بىرىكمىسى
+	Alpha	Alpha
+	Make	ياساڭ
+	Model	الطراز
+	F	F.
+	Artist	سەنئەتكار
+	Spot Color	داغ رەڭگى
+	Roman	روماني
+	Bold Italic	Bold Italic
+	Justification	دەلىللەش
+	Symbols	بەلگىلەر
+	Punctuation	تىنىش بەلگىلىرى
+	Make Work Path	خىزمەت يولىنى قىلىڭ
+	Make Selection	تاللاڭ
+	Make Shape	شەكىل ھاسىل قىلىڭ
+	Fill Path	يولنى تولدۇرۇڭ
+	Stroke Path	سەكتە يولى
+	Delete Path	يولنى ئۆچۈرۈڭ
+	W	ع
+	H	ا
+	Ruler	سىزغۇچ
+	New Layer Comp	يېڭى قەۋەت Comp
+	Duplicate Layer Comp	تەكرار قەۋەتلىق كومپيۇتېر
+	Rename Layer Comp	قەۋەت بىرىكمىسى
+	Apply Layer Comp	قەۋەت بىرىكمىسىنى تەتبىقلاش
+	Update Layer Comp	قەۋەت بىرىكمىسىنى يېڭىلاش
+	Method	ئۇسۇل
+	Author	ئاپتور
+	Software	يۇمشاق دېتال
+	Pencil Tool	قېرىنداش قورالى
+	Pixel	پىكسېل
+	Adjustment	تەڭشەش
+	Drag (lasso) or click points (polygonal) · {add} add · {sub} subtract	سۆرەپ سىزىش (سىرتماق) ياكى نۇقتا چېكىش (كۆپ تەرەپلىك) · {add} قوشۇش · {sub} ئېلىۋېتىش
+	Drag a crop box · drag inside to move · edges resize ({ratio} ratio, {centre} center) · Space moves while drawing · arrows nudge · X swaps orientation · {commit} commits · Esc cancels	كېسىش رامكىسىنى سۆرەڭ · يۆتكەش ئۈچۈن ئىچىدىن سۆرەڭ · گىرۋەكلەردىن چوڭ-كىچىكلىكىنى تەڭشەڭ ({ratio} نىسبەت، {centre} مەركەز) · سىزىۋاتقاندا بوشلۇق كۇنۇپكىسى يۆتكەيدۇ · يۆنىلىش كۇنۇپكىلىرى ئاستا يىلجىتىدۇ · X يۆنىلىشنى ئالماشتۇرىدۇ · {commit} جەزملەيدۇ · Esc بىكار قىلىدۇ
+	{mode} Color · {bits} bit	{mode} رەڭ · {bits} بىت
+	Scrubby Zoom	Scrubby Zoom
+	Auto Erase	ئاپتوماتىك Erase
+	Color Adaptation	رەڭگە ماسلىشىش
+	Preserve Transparency	ئاشكارىلىقنى ساقلاڭ
+	New Style…	يېڭى ئۇسلۇب…
+	shortcut	قىسقا يول
+	Saved	ساقلاندى
+	Arc	Arc
+	Arch	Arch
+	Bulge	Bulge
+	Shell Lower	Shell Lower
+	Shell Upper	Shell Upper
+	Flag	بايراق
+	Fish	Fish
+	Wave	دولقۇن
+	Rise	قەد كۆتۈرۈڭ
+	Inflate	Inflate
+	Twist	Twist
+	Squeeze	قىسىش
+	Mask	نىقاپ
+	Channel	قانال
+	Rectangle	تىك تۆت بۇلۇڭ
+	New Channel	يېڭى قانال
+	Save Selection	تاللىشى ساقلاش
+	Load Selection	تاللىشى يۈكلەش
+@id	edit.purge.undo	يېنىۋېلىش
+	Rendering Mode	Rendering ھالەت
+	Automatic (recommended)	ئاپتوماتىك (تەۋسىيە قىلىنغان)
+	CPU / Compatibility	CPU / ماسلىشىشچانلىقى
+	Automatic uses GPU acceleration when available and falls back to CPU rendering on errors.	ئاپتوماتىك بولغاندا GPU تېزلىنىشنى ئىشلىتىدۇ ھەمدە خاتالىقتا CPU كۆرسىتىشكە قايتىدۇ.
+	Switched to CPU rendering	مەركىزى بىر تەرەپ قىلغۇچقا ئالماشتۇرۇلدى
+	GPU acceleration could not continue. Your documents are unchanged.	GPU تېزلىنىشنى داۋاملاشتۇرالمىدى. ھۆججەتلىرىڭىز ئۆزگەرمەيدۇ.
+	Photo Editor is using the CPU image compositor. The window may still use your graphics adapter.	Photo Editor مەركىزى بىر تەرەپ قىلغۇچنىڭ رەسىم بىرىكمىسىنى ئىشلىتىۋاتىدۇ. كۆزنەك يەنىلا گرافىك ماسلاشتۇرغۇچنى ئىشلىتىشى مۇمكىن.
+	Retry GPU requires a restart. Save your work first.	GPU نى قايتا قوزغىتىش قايتا قوزغىتىشنى تەلەپ قىلىدۇ. ئالدى بىلەن خىزمىتىڭىزنى تېجەڭ.
+	Keep Using CPU	مەركىزى بىر تەرەپ قىلغۇچنى ئىشلىتىڭ
+	Retry GPU tries the graphics processor again now.	GPU نى قايتا سىناڭ.
+	GPU acceleration resumed.	GPU تېزلىنىش ئەسلىگە كەلدى.
+	Retry GPU	GPU نى قايتا سىناڭ
+	Advanced	ئىلغار
+	GPU Backend	GPU Backend
+	Details	تەپسىلاتى
+	Rendering mode	كۆرسىتىش ھالىتى
+	Freeze Lasso: drag to freeze an area, Alt-drag to thaw it (L)	توڭلىتىش لاسسو: بىر يەرنى توڭلىتىش ئۈچۈن سۆرەپ ، Alt-سۆرەپ ئۇنى ئېرىتىش (L)
+	3 x 3	3 × 3
+	4 x 4	4 × 4
+	5 x 5	5 × 5
+	Camera Raw Filter ({layer})	Camera Raw سۈزگۈچى ({layer})
+	Camera Raw ({name})	كامېرا خام ({name})
+	Edit Type	تىپنى تەھرىرلەش
+	Grid:	تور سىزىقى:
+	Highlight Clipping Warning (O)	كېسىش ئاگاھلاندۇرۇشى (O)
+	Lasso around an area, then drag the selection	لاسو بىر رايون ئەتراپىدا ، ئاندىن تاللاشنى سۆرەپ چىقىڭ
+	Patch:	ياماق:
+	Shadow Clipping Warning (U)	سايە كېسىش ئاگاھلاندۇرۇشى (U)
+	Show Lab Color Readouts	تەجرىبىخانا رەڭ ئوقۇشلىرىنى كۆرسىتىش
+	Show Red at 3 o'clock	سائەت 3 دە قىزىل كۆرسەت
+	Show Selected Region	تاللانغان رايوننى كۆرسىتىش
+	Show Skin Tone Indicator	تېرە رەڭ كۆرسەتكۈچىنى كۆرسىتىش
+	Show Vectorscope	Vectorscope نى كۆرسەت
+	Tone Histogram	Tone Histogram
+	75%	75%
+	80%	80%
+	85%	85%
+	90%	90%
+	95%	95%
+	125%	125%
+	150%	150%
+	175%	175%
+	250%	250%
+	300%	300%
+	No patterns	ياق نەقىشلەر
+	Enable {name}	قوزغىتىش {name}
+	Hold Alt while drawing for straight segments	تۈز بۆلەكلەرنى سىزىۋاتقاندا Alt نى تۇتۇڭ
+	Drag or click polygon points · hold Alt during lasso for straight segments · {add} add · {sub} before drawing subtracts	كۆپ تەرەپلىك نۇقتىلارنى سۆرەڭ ياكى چېكىڭ · تۈز بۆلەكلەر ئۈچۈن سىرتماق جەريانىدا Alt نى بېسىپ تۇرۇڭ · {add} قوشۇش · سىزىشتىن بۇرۇن {sub} ئېلىۋېتىدۇ
+	Extend	كېڭەيتىش
+	Structure:	قۇرۇلمىسى:
+	Content-Aware Move Tool	مەزمۇنغا سەزگۈر يۆتكەش قورالى
+	TIFF Options	TIFF تاللانمىلىرى
+	Targa Options	Targa تاللانمىلىرى
+	JPEG Options	JPEG تاللانمىلىرى
+	Image Options	تەسۋىر تاللانمىلىرى
+	Format Options	پىچىم تاللانمىلىرى
+	Baseline ("Standard")	Baseline ("Standard")
+	Baseline Optimized	ئاساسىي ئەلالاشتۇرۇلغان
+	24 bits/pixel	24 بىت / پېكسىل
+	32 bits/pixel	32 بىت / پېكسىل
+	Including layers will increase file size.	قەۋەتلارنى ئۆز ئىچىگە ئالغاندا ھۆججەتنىڭ سىغىمى چوڭايتىلىدۇ.
+	Discard Layers and Save a Copy	قەۋەتلارنى تاشلاڭ ۋە كۆپەيتىلگەن نۇسخىسىنى ساقلاڭ
+	Don't show again	قايتا كۆرسەتمەڭ
+	Save failed: {error}	ساقلاش مەغلۇپ بولدى: {error}
+	Save canceled	ساقلاش ئەمەلدىن قالدۇرۇلدى
+	Style {name} saved	«{name}» ئۇسلۇبى ساقلاندى
+	Make Default	سۈكۈت قىلىڭ
+	Reset to Default	كۆڭۈلدىكى ھالەتكە قايتىڭ
+	Couldn't place {name}: {error}	«{name}» نى قويغىلى بولمىدى: {error}
+	Full-resolution preview unavailable	تولۇق ئېنىقلىقتىكى ئالدىن كۆرۈشنى ئىشلەتكىلى بولمايدۇ
+	Magnetic Lasso Tool	ماگنىتلىق سىرتماق قورالى
+	Frequency	چاستوتىسى
+	Use tablet pressure to change pen width	تاختا كومپيۇتېر بېسىمىنى ئىشلىتىپ قەلەمنىڭ كەڭلىكىنى ئۆزگەرتىڭ
+	About	ھەققىدە
+	Contributors	تۆھپىكارلار
+	Models	مودېللار
+	Sort	تەرتىپلەش
+	Username	ئىشلەتكۈچى ئىسمى
+	Display name	كۆرسىتىش ئىسمى
+	Real name	ھەقىقىي ئىسىم
+	Reverse the order	تەرتىپنى قايتۇرۇڭ
+	Grab bag	سومكىنى تۇتۇڭ
+	Table	جەدۋەل
+	Name (A–Z)	ئىسمى (A - Z)
+	Merged PRs	بىرلەشتۈرۈلگەن PR
+	Commits	ۋەدىلەر
+	Lines added	قۇر قوشۇلدى
+	Lines deleted	قۇر ئۆچۈرۈلدى
+	Line delta	Line delta
+	Binary assets added	ئىككىلىك مۈلۈك قوشۇلدى
+	Binary assets removed	ئىككىلىك مۈلۈك ئېلىۋېتىلدى
+	First commit	ئالدى بىلەن ۋەدە بېرىش
+	First	بىرىنچى
+	Last commit	ئاخىرقى ۋەدە
+	Last	ئاخىرقى
+	Contributors: {contributors} · Commits: {commits}	تۆھپىكارلار: {contributors} · تاپشۇرۇشلار: {commits}
+	No contributor data was built into this copy.	بۇ كۆپەيتىلگەن نۇسخىغا ھېچقانداق تۆھپىكار سانلىق مەلۇمات قۇرۇلمىغان.
+	No model credits were built into this copy.	بۇ نۇسخاغا ھېچقانداق مودېل ئىناۋىتى قۇرۇلمىغان.
+	Company	شىركەت
+	Version	نەشرى
+	% of all commits	بارلىق ۋەدىلەرنىڭ%
+	Lines +/−	قۇرلار +/−
+	@{login}: {prs} PRs, {commits} commits, +{added} / −{deleted} lines (Δ {delta}), +{binAdded} / −{binDeleted} binary assets, {first} – {last}	@{login}: {prs} PR، {commits} تاپشۇرۇش، +{added} / −{deleted} قۇر (Δ {delta})، +{binAdded} / −{binDeleted} ئىككىلىك بايلىق، {first} – {last}
+	Create new swatch	يېڭى ئەۋرىشكە قۇر
+	New Swatch…	يېڭى ئەۋرىشكە…
+	New Swatch Group…	يېڭى ئەۋرىشكە گۇرۇپپىسى…
+	Import Swatches…	كىرگۈزۈش ئەۋرىشكىلەر
+	Replace Swatches…	ئالماشتۇرۇڭ…
+	Export Swatches…	چىقىرىش ئەۋرىشكىلەر
+	Export Swatches for Exchange…	ئالماشتۇرۇش ئۈچۈن ئالماشتۇرۇش…
+	Reset Swatches	ئەسلىگە كەلتۈرۈش ئەۋرىشكىلەر
+	Add to Swatches	ئەۋرىشكىلەر غا قوشۇڭ
+	Blend If:	ئارىلاشتۇرۇش If:
+	Channels:	قاناللار:
+	Knockout	Knockout
+	Apply At Canvas Bounds	كانۋا Bound غا ئىلتىماس قىلىڭ
+	Color Picker (Text Color)	رەڭ تاللىغۇچ (تېكىست رەڭ)
+	Color Picker ({name})	رەڭ تاللىغۇچ ({name})
+	Color Picker (Fill Color)	رەڭ تاللىغۇچ (تولدۇرۇڭ)
+	Fill color	رەڭنى تولدۇرۇڭ
+	Color Picker (Stroke Color)	رەڭ تاللىغۇچ (سەكتە رەڭگى)
+	Stroke color	سەكتىنىڭ رەڭگى
+	Pick screen color	ئېكران رەڭگىنى تاللاڭ
+	Pick Color From Image	رەسىمدىن رەڭ تاللاڭ
+	Sample a pixel anywhere on the screen	ئېكراننىڭ خالىغان يېرىدە بىر پىكسېلنى ئۈلگە قىلىڭ
+	Click to pick · Esc to cancel	ئەمەلدىن قالدۇرۇش ئۈچۈن چېكىڭ
+	Pick a screen pixel or press Esc to cancel	ئېكران پىكسېلنى تاللاڭ ياكى Esc نى بېسىڭ
+	Scroll to zoom	چوڭايتىش ئۈچۈن يۆتكەڭ
+	Show/Hide All Panels	بارلىق تاختىلارنى كۆرسىتىش / يوشۇرۇش
+	Show/Hide Panels	تاختىنى كۆرسىتىش / يوشۇرۇش
+	Could not open	ئاچالمىدى
+	{path}: the path is not valid Unicode; rename the file and open it again.	{path}: بۇ يول ئىناۋەتلىك Unicode ئەمەس؛ ھۆججەت نامىنى ئۆزگەرتىپ قايتا ئېچىڭ.
+	Contents:	مەزمۇنى:
+	Custom Pattern:	ئىختىيارىي نەقىش:
+	Foreground Color	ئالدى رەڭ
+	Color…	رەڭ…
+	50% Gray	50% كۈلرەڭ
+	{size} (was {old})	{size} (ئىلگىرى {old} ئىدى)
+	Cone	Cone
+	Cone (Inverted)	Cone (Inverted)
+	Domed	Domed
+	Domed (Inverted)	Domed (Inverted)
+	Diagonal (Descending)	دىئاگونال (تۆۋەنلەش)
+	Contour Editor	مەزمۇن تەھرىرلىگۈچى
+	Anti-aliased	قارشى تۇرۇش
+	Corner	بۇلۇڭ
+	Gloss Contour	Gloss Contour
+	Contour	گىرۋەك
+	Cone - Inverted	Cone - Inverted
+	Cove - Deep	Cove - Deep
+	Cove - Shallow	Cove - Shallow
+	Half Round	Half Round
+	Ring - Double	ئۈزۈك - قوش
+	Rolling Slope - Descending	دومىلىما يانتۇلۇق - تۆۋەنلەش
+	Rounded Steps	يۇمىلاق قەدەملەر
+	Sawtooth 1	Sawtooth 1
+	Red Eye Tool	قىزىل كۆز تۈزىتىش قورالى
+	Red Eye	قىزىل كۆز
+	Pupil Size	Pupil چوڭلۇق
+	Darken Amount	قاراڭغۇ سومما
+	Click a red pupil to neutralize it	ئۇنى نېيتراللاشتۇرۇش ئۈچۈن قىزىل ئوقۇغۇچىنى چېكىڭ
+	open source	ئوچۇق مەنبە
+	…and {n} more	… ۋە {n} تېخىمۇ كۆپ
+	Eyedroppers:	تېمىتقۇچلار:
+	Set Black Point	قارا نۇقتىنى بەلگىلەڭ
+	Set Neutral Gray Point	نېيترال كۈلرەڭ نۇقتىنى بەلگىلەڭ
+	Set White Point	ئاق نۇقتىنى بەلگىلەڭ
+	Unavailable in this color mode	بۇ رەڭلىك ھالەتتە ئىشلەتكىلى بولمايدۇ
+	Selection Preview:	تاللاش ئالدىن كۆرۈش:
+	Black Matte	قارا Matte
+	White Matte	ئاق Matte
+layerLabel	No Color	ياق رەڭ
+	Seafoam	Seafoam
+	Indigo	Indigo
+	Fuchsia	Fuchsia
+	Violet	Violet
+	Large document: redrawing on the CPU	چوڭ ھۆججەت: مەركىزى بىر تەرەپ قىلغۇچنى قايتا سىزىش
+	This redraw took {seconds} s on the CPU.	بۇ قايتا سىزىش CPU دا {seconds} سېكۇنت ۋاقىت ئالدى.
+	Edits that change the whole document, such as a layer's blend mode, opacity or visibility, redraw all of it.	بىر قەۋەتنىڭ ئارىلاشما ھالىتى ، ئېنىقلىقى ياكى كۆرۈنۈشچانلىقى قاتارلىق بارلىق ھۆججەتلەرنى ئۆزگەرتىدىغان تەھرىرلەشلەرنىڭ ھەممىسىنى قايتا سىزىدۇ.
+	The GPU compositor wasn't used: {reason}	GPU بىرىكتۈرگۈچىسى ئىشلىتىلمىدى: {reason}
+cameraRaw	Light	يورۇق
+fontWeight	Thin	نېپىز
+fontWeight	ExtraLight	ExtraLight
+fontWeight	Light	يورۇق
+fontWeight	Regular	نورمال
+fontWeight	Medium	ئوتتۇرا
+fontWeight	SemiBold	SemiBold
+fontWeight	Bold	Bold
+fontWeight	ExtraBold	ExtraBold
+fontWeight	Black	قارا
+fontWeight	Italic	ئىتالىيان
+	Pattern Stamp Tool	نەقىش تامغىسى قورالى
+	Pattern Stamp	نەقىش Stamp
+	Impressionist	Impressionist
+	Rotate View	چۆرگىلىتىش كۆرۈنۈش
+	Rotate View Tool	چۆرگىلىتىش كۆرۈنۈش قورال
+	Reset View	ئەسلىگە كەلتۈرۈش كۆرۈنۈش
+	Drag around the center to rotate the view  ·  Shift constrains to 15°	مەركىزىنى سۆرەپ كۆرۈنۈشنى ئايلاندۇرۇش · يۆتكىلىش چەكلىمىسىنى 15 ° قا يۆتكەش
+@id	select.all	تاللاش.بارلىق
+@id	edit.stroke	گىرۋەك…
+@id	edit.transform.scale	چوڭايتىپ-كىچىكلىتىش
+cameraRaw	Red	قىزىل
+cameraRaw	Orange	ئاپېلسىن
+cameraRaw	Yellow	سېرىق
+cameraRaw	Green	يېشىل
+cameraRaw	Aqua	Aqua
+cameraRaw	Blue	كۆك
+cameraRaw	Purple	بىنەپشە
+cameraRaw	Magenta	سۆسۈن قىزىل
+cameraRaw	Blending	ئارىلاشتۇرۇش
+cameraRaw	Luminance	يورۇقلۇق دەرىجىسى
+cameraRaw	Temperature	تېمپېراتۇرا
+cameraRaw	Color	رەڭ
+	Patch Tool	ياماق قورالى
+	Preferences…	مايىللىق تەڭشەكلىرى…
+	Settings	تەڭشەكلەر
+	Duplicate	كۆپەيتىش
+	Actual Pixels	ھەقىقىي پىكسېللار
+	Hide	يوشۇرۇش
+	New Layer…	يېڭى قەۋەت…
+	Clipping Mask	Clip نىقاپ
+	Tool Options	قورال تاللانمىلىرى
+	Color Picker	رەڭ تاللىغۇچ
+	Color Swatches	رەڭ ئەۋرىشكىلىرى
+	Linear Dodge	سىزىقلىق يورۇتۇش
+	Preview Image	رەسىمنى ئالدىن كۆرۈش
+	Automatic	ئاپتوماتىك
+	Save As	باشقا نامدا ساقلاش
+	Import…	كىرگۈزۈش…
+	Remove All	ھەممىنى ئۆچۈرۈڭ
+	Unlock	قۇلۇپ ئېچىش
+	Enable	قوزغىتىش
+	Disable	چەكلەش
+	On	يورۇق
+	Selected	تاللانغان
+	Clear Selection	تاللىشى تازىلاش
+	Invert Selection	تەتۈر تاللاش
+	Select Inverse	تاللاش تەتۈرىنى تاللاش
+	Contract	توختام
+	Sample Size	ئۈلگە چوڭلۇقى
+	Strength	كۈچ
+	Gamma	گامما
+	Input	كىرگۈزۈش
+	Output	چېكىنىش
+	Input Levels	كىرگۈزۈش دەرىجىسى
+	Output Levels	چىقىرىش سەۋىيىسى
+	Layer Styles	قەۋەت ئۇسلۇبى
+	Blending Mode	ئارىلاشتۇرۇش ھالىتى
+	Fill Color	رەڭنى تولدۇرۇڭ
+	Stroke Color	سەكتە رەڭگى
+	Stroke Width	سەكتە كەڭلىكى
+	Shadow	سايە
+	Adjustment Layer	تەڭشەش قەۋىتى
+	Adjustment Layers	تەڭشەش قەۋىتى
+	Text Layer	تېكىست قەۋىتى
+	Documents	پۈتۈكلەر
+	File Name	ھۆججەت ئىسمى
+	File Format	ھۆججەت پىچىمى
+	Compression	پىرىسلاش
+	Artboards	خىزمەت تاختىلىرى
+	Snap to Grid	تور سىزىقى to Snap
+	Full Screen	تولۇق ئېكران
+	Fullscreen	تولۇق ئېكران
+	Workspaces	خىزمەت بوشلۇقلىرى
+	Alignment	توغرىلاش
+	Step Backward	بىر قەدەم كەينىگە
+	Step Forward	بىر قەدەم ئالدىغا
+	Show All	ھەممىنى كۆرسەت
+	Hidden	يوشۇرۇن
+	New Layer	يېڭى قەۋەت
+	Duplicate Layer	قەۋىتى كۆپەيتىش
+	Ungroup	گۇرۇپپىنى بىكار قىلىش
+	Lock Transparent Pixels	سۈزۈك پېكسىللار نى قۇلۇپلاڭ
+	Lock Image Pixels	قۇلۇپلاش تەسۋىر پىكسېل
+	Lock Position	قۇلۇپ ئورنى
+	Lock All	ھەممىنى قۇلۇپلاڭ
+	Show Rulers	سىزغۇچلارنى كۆرسىتىش
+	Show Grid	تور سىزىقىنى كۆرسىتىش
+	Guide Layout…	يېتەكچى ئورۇنلاشتۇرۇش…
+	Page Setup…	بەت تەڭشەش…
+	Reset Preferences	ئەسلىگە كەلتۈرۈش مايىللىقلار
+	Documentation	پۈتۈك
+	Check for Updates	يېڭىلانمىلارنى تەكشۈرۈڭ
+	Loading…	Loading…
+	Processing…	بىر تەرەپ قىلىش…
+	Saving…	Saving…
+	Exporting…	ئېكسپورت…
+	Please wait…	ساقلاپ تۇرۇڭ…
+	No document open	ھېچقانداق ھۆججەت ئېچىلمىدى
+	No selection	ياق تاللاش
+	No layers	ياق قەۋەتلەر
+	No recent files	يېقىنقى ھۆججەت يوق
+	Unsupported file format	قوللىمايدىغان ھۆججەت پىچىمى
+	Failed to open file	ھۆججەت ئېچىلمىدى
+	Failed to save file	ھۆججەتنى ساقلاش مەغلۇب بولدى
+	Operation canceled	مەشغۇلات ئەمەلدىن قالدۇرۇلدى
+	Changes have not been saved.	ئۆزگەرتىشلەر ساقلانمىدى.
+	Are you sure?	ئىشىنەمسىز؟
+	Discard Changes	ئۆزگەرتىشلەرنى ئەمەلدىن قالدۇرۇڭ
+	Recent Files	يېقىنقى ھۆججەتلەر
+	Open File	ھۆججەتنى ئېچىڭ
+	Save File	ساقلاش ھۆججەت
+	Save Changes	ئۆزگەرتىشلەرنى ساقلاڭ
+	Rendering…	Rendering…
+	Importing…	Importing…
+	Ready	تەييار
+	Failed	مەغلۇب بولدى
+	Warning	ئاگاھلاندۇرۇش
+	Information	ئۇچۇر
+	Errors	خاتالىق
+	Retry	قايتا سىناڭ
+	Continue	داۋاملاشتۇر
+	Skip	ئاتلاش
+	Stop	توختىتىش
+	Resume	ئەسلىگە كەلتۈرۈش
+	Reset All	ھەممىنى ئەسلىگە كەلتۈرۈش
+	Defaults	سۈكۈت
+	Apply to All	ھەممەيلەنگە ئىلتىماس قىلىڭ
+	Confirm	جەزملەشتۈرۈڭ
+	Finish	تامام
+	Back	قايتىش
+	Next	كېيىنكى
+	Previous	ئالدىنقى
+	More	تېخىمۇ كۆپ
+	Less	ئاز
+	Manual	Manual
+	Disabled	چەكلەنگەن
+	Locked	قۇلۇپلاندى
+	Unlocked	قۇلۇپلاندى
+	Delete…	ئۆچۈرۈش…
+	Create…	قۇرۇش…
+	Edit…	تەھرىرلەش…
+	Change…	Change…
+	Transformation	ئۆزگەرتىش
+	Scaling	كۆلەملەشتۈرۈش
+	Canvas Size	كانۋاس چوڭلۇقى
+	Percentage	پىرسەنت
+	Degrees	ئۇنۋان
+	Middle	ئوتتۇرا
+	Location	ئورنى
+	Location:	ئورنى:
+	Diameter	دىئامېتىرى
+	Intensity	قويۇقلۇقى
+	Sensitivity	سەزگۈرلۈك
+	Softness	يۇمشاقلىق
+	Feather Radius	Feather رادىئۇس
+	Color Profile	رەڭ ئارخىپى
+	Library	كۈتۈپخانا
+	Libraries	كۈتۈپخانىلار
+	Layer Properties	قەۋەت خاسلىقلىرى
+	Groups	گۇرۇپپىلار
+	Masks	نىقابلار
+	Add Mask	نىقاب قوشۇش
+	Delete Mask	ئۆچۈرۈش نىقاپ
+	Invert Mask	نىقاپ
+	Enable Mask	نىقاپ قوزغىتىش
+	Disable Mask	نىقاپ چەكلەش
+	Apply Mask	قوللىنىش نىقاپ
+	Import Settings	تەڭشەكلىرى كىرگۈزۈش
+	Export Settings	تەڭشەكلىرى چىقىرىش
+	Shortcut	قىسقا يول
+	Shortcuts	قىسقا يوللار
+	Keyboard	كۇنۇپكا تاختىسى
+	Mouse	مائۇس
+	Tablet	تاختا كومپيۇتېر
+	Display	ئېكران
+	Panel	تاختا
+	Hide Grid	تور سىزىقى نى يوشۇرۇش
+	Fit to Window	كۆزنەككە ماس كېلىدۇ
+	Dark Theme	قاراڭغۇ تېما
+	Light Theme	يورۇق تېما
+	Live Preview	Live ئالدىن كۆرۈش
+	Before	ئىلگىرى
+	After	After
+	Compare	سېلىشتۇرۇش
+	File Size	ھۆججەت چوڭلۇقى
+	Filename	ھۆججەت ئىسمى
+	Folder	قىسقۇچ
+	Open Folder	ھۆججەت قىسقۇچنى ئېچىڭ
+	Choose Folder	ھۆججەت قىسقۇچنى تاللاڭ
+	Browse	توركۆرگۈ
+	Find	تېپىش
+	Replace	ئالماشتۇرۇڭ
+	Category	سەھىپە
+	Date	چېسلا
+	Time	ۋاقىت
+	Learn More	تەپسىلاتى
+	Report a Bug	مەلۇم بىر خاتالىق
+	Updates	يېڭىلانمىلار
+	Update	يېڭىلاش
+	Restart Required	قايتا قوزغىتىش تەلەپ قىلىنىدۇ
+	Restart	قايتا قوزغىتىڭ
+	Quit	چېكىنىش
+	Quit Photo Editor	Photo Editor تىن چېكىنىش
+	Close Window	تاقاش كۆزنەك
+	New Window	يېڭى كۆزنەك
+	Open Image	رەسىمنى ئېچىڭ
+	Save Image	ساقلاش تەسۋىر
+	Export Image	چىقىرىش تەسۋىر
+	Import Image	كىرگۈزۈش تەسۋىر
+	Export As	چىقىرىش As
+	Export to	چىقىرىش
+	Export Options	چىقىرىش تاللانمىلار
+	Import Options	كىرگۈزۈش تاللانمىلار
+	No Selection	ياق تاللاش
+	No Document	ھۆججەت يوق
+	No Image	ياق تەسۋىر
+	No Layers	ياق قەۋەتلەر
+	No Results	ھېچقانداق نەتىجە يوق
+	No Results Found	ھېچقانداق نەتىجە تېپىلمىدى
+	Nothing to Undo	ئەمەلدىن قالدۇرۇشقا ھېچنېمە يوق
+	Nothing to Redo	قايتا چۈشۈرۈشكە ھېچنېمە يوق
+	Changes Saved	ئۆزگەرتىلدى
+	Unsaved Changes	ساقلانمىغان ئۆزگىرىش
+	Save before closing?	تاقاشتىن بۇرۇن ساقلامسىز؟
+	Are you sure you want to quit?	چېكىنىشنى خالامسىز؟
+	The file could not be opened.	ھۆججەتنى ئاچقىلى بولمىدى.
+	The file could not be saved.	ھۆججەتنى ساقلىغىلى بولمىدى.
+	Unsupported format	قوللىمايدىغان پىچىمى
+	Out of memory	ئىچكى ساقلىغۇچ
+	Permission denied	ئىجازەت رەت قىلىندى
+	File not found	ھۆججەت تېپىلمىدى
+	Operation failed	مەشغۇلات مەغلۇپ بولدى
+	Operation completed	مەشغۇلات تاماملاندى
+	Operation cancelled	مەشغۇلات ئەمەلدىن قالدۇرۇلدى
+	Camera Calibration	كامېرانى تەڭشەش
+	Snapshots	Snapshots
+	Recovery	ئەسلىگە كەلتۈرۈش
+	Fill Light	نۇرنى تولدۇرۇڭ
+	Convert to Grayscale	كۈلرەڭگە ئۆزگەرتىڭ
+	Sharpness	ئۆتكۈرلۈك
+	Color Noise Reduction	رەڭ شاۋقۇنىنى ئازايتىش
+	Luminance Smoothness	Luminance سىلىقلىق
+	Focal Length35mm	فوكۇس ئۇزۇنلۇقى 35mm
+	Aspect Ratio	ماس نىسبەت
+	Enter description…	چۈشەندۈرۈش كىرگۈزۈڭ…
+	Industry Standard	سانائەت ئۆلچىمى
+	Uncoated CMYK	ماسلاشمىغان CMYK
+	Working Spaces	خىزمەت بوشلۇقى
+	Color Management Policies	رەڭ باشقۇرۇش سىياسىتى
+	Detect Faces	چىرايلارنى بايقاش
+	Localize Color Clusters	رەڭلىك گۇرۇپپىلارنى يەرلىكلەشتۈرۈڭ
+	Duplicated selection name	كۆپەيتىلگەن تاللاش ئىسمى
+	New channel only	پەقەت يېڭى قانال
+	Masked Areas	نىقاپ رايونى
+	Selected Areas	تاللانغان رايونلار
+	Color indicates	رەڭ كۆرسىتىدۇ
+	Create Snapshot	Snapshot قۇرۇش
+	Delete Snapshot	تېز سۈرەتنى ئۆچۈرۈش
+	From:	دىن:
+	Full Document	تولۇق ھۆججەت
+	Merged Layers	بىرلەشتۈرۈلگەن قەۋەت
+	New Snapshot	يېڭى Snapshot
+	New Snapshot…	يېڭى تېز سۈرەت…
+	History Options…	تارىخ تاللانمىلىرى…
+	Snapshot 1	Snapshot 1
+	Nonlinear History	سىزىقسىز تارىخ
+	Set New Snapshot as Default	يېڭى Snapshot نى كۆڭۈلدىكى قىلىپ تەڭشەڭ
+	Automatically Create First Snapshot	تۇنجى رەسىمنى ئاپتوماتىك قۇرۇش
+	Automatically Create New Snapshot When Saving	ساقلىغاندا ئاپتوماتىك يېڭى رەسىم ھاسىل قىلىڭ
+	Show New Snapshot Dialog by Default	كۆڭۈلدىكى يېڭى Snapshot دىئالوگىنى كۆرسەت
+	Clear History	تازىلاش تارىخ
+	Panel Options…	گۇرۇپپا تاللانمىلىرى…
+	View menu	تىزىملىكنى كۆرۈش
+	Keep view in sync	ماس قەدەمدە كۆرۈڭ
+	Mouse Controls	مائۇس كونتروللىرى
+	Initial Direction of Stroke	سەكتىنىڭ دەسلەپكى يۆنىلىشى
+	Direction of Stroke	سەكتىنىڭ يۆنىلىشى
+	Humidity	نەملىك
+	Auto Clean Brush	ئاپتوماتىك پاكىز چوتكا
+	Brush Tip	چوتكا Tip
+	New Layer from Brush	چوتكا دىن يېڭى قەۋەت
+	New Brush	يېڭى چوتكا
+	New Tool Preset	يېڭى قورال ئالدىن بەلگىلەش
+	Auto-Leading	ئاپتوماتىك يېتەكلەش
+	Scale Horizontally	تارازىسى
+	Scale Vertically	تارازىسى
+	Baseline Shift	Baseline Shift
+	Superscript	Superscript
+	Subscript	مۇشتەرى
+	Ligature	Ligature
+	Alternative	Alternative
+	Extra Light	قوشۇمچە نۇر
+	Extra Bold	قوشۇمچە جۈرئەت
+	Sharpen Amount	ئۆتكۈر سومما
+	Sharpen Radius	ئېنىقلاشتۇرۇش رادىئۇس
+	Sharpen Detail	ئېنىقلاشتۇرۇش Detail
+	Sharpen Masking	ئېنىقلاشتۇرۇش Masking
+	Noise Luminance	شاۋقۇن نۇر
+	Noise Luminance Detail	شاۋقۇن يورۇتۇش تەپسىلاتلىرى
+	Noise Color	شاۋقۇن رەڭ
+	Noise Color Detail	شاۋقۇن رەڭ تەپسىلاتى
+	Grain Amount	ئاشلىق مىقدارى
+	Grain Size	ئاشلىق چوڭلۇقى
+	Grain Roughness	ئاشلىق يىرىكلىكى
+	Vignette Roundness	ۋىنيېت Roundness
+	Vignette Feather	ۋىنيېت Feather
+	Vignette Highlights	ۋىنيېت يارقىن نۇقتىلىرى
+	Vignette Style	ۋىنيېت ئۇسلۇبى
+	Planes	ئايروپىلان
+	Corners	بۇلۇڭلار
+	Plane	ئايروپىلان
+	Shadow Amount	سايە مىقدارى
+	Shadow Tone	سايە ئاۋازى
+	Shadow Radius	سايە رادىئۇس
+	Highlight Amount	يارقىن نۇقتا
+	Highlight Tone	توننى يورۇتۇش
+	Highlight Radius	رادىئۇس نى گەۋدىلەندۈرۈڭ
+	Midtone	ئوتتۇرا رەڭ تۈسى
+	Black Clip	قارا Clip
+	White Clip	ئاق Clip
+	Fuzziness	غۇۋالىق
+	Source Layer	Source قەۋەت
+	Neutralize	نېيتراللاشتۇرۇش
+	Use Selection In Source	مەنبەنى تاللاڭ
+	Use Selection In Target	نىشاندىكى تاللاشنى ئىشلىتىڭ
+	Flame Type	يالقۇن تىپى
+	Randomize Length	ئۇزۇنلۇقىنى ئىختىيارىي قىلىڭ
+	Interval	ئارىلىق
+	Adjust Interval For Loops	ئايلانما ئارىلىقنى تەڭشەڭ
+	Use Custom Color	ئىختىيارى رەڭ ئىشلىتىڭ
+	Flame Lines	يالقۇن سىزىقلىرى
+	Flame Bottom Alignment	يالقۇن ئاستىنى توغرىلاش
+	Flame Style	يالقۇن ئۇسلۇبى
+	Flame Shape	يالقۇن شەكلى
+	Randomize Shapes	شەكىللەرنى ئىختىيارىيلاشتۇرۇش
+	Frame	Frame
+	Margin	Margin
+	Arrangement	ئورۇنلاشتۇرۇش
+	Thickness	قېلىنلىق
+	Vine Color	Vine رەڭ
+	Flower Color	گۈل رەڭگى
+	Leaf Color	يوپۇرماق رەڭگى
+	Base Tree Type	ئاساسى دەرەخ تىپى
+	Light Direction	يېنىك يۆنىلىش
+	Leaves Amount	ئايرىلىدۇ
+	Leaves Size	چوڭلۇقىدىن ئايرىلىدۇ
+	Branches Height	شاخ ئېگىزلىكى
+	Branches Thickness	شاخ قېلىنلىقى
+	Default Leaves	كۆڭۈلدىكى يوپۇرماق
+	Leaves Color	رەڭنى قالدۇرىدۇ
+	Custom Branch Color	ئىختىيارى شاخ رەڭگى
+	Branches Color	شاخ رەڭگى
+	Flat Shading	تەكشى سايە
+	Enable Timeline Quick Config	ۋاقىت جەدۋىلىنى تېز تەڭشەشنى قوزغىتىڭ
+	Set Start Timecode…	باشلاش ۋاقىت جەدۋىلىنى تەڭشەڭ…
+	Timecode	ۋاقىت جەدۋىلى
+	Current Time	نۆۋەتتىكى ۋاقىت
+	Duration	Duration
+	Repeat	تەكرارلاڭ
+	Play Once	بىر قېتىم ئويناڭ
+	Info Options…	ئۇچۇر تاللانمىلىرى…
+	First Color Readout	بىرىنچى رەڭ ئوقۇشلۇقى
+	Second Color Readout	ئىككىنچى رەڭ ئوقۇش
+	Actual Color	ئەمەلىي رەڭ
+	Grayscale Slider	كۈلرەڭ سىيرىلغۇچ
+	Web Color	تور رەڭگى
+	Total Ink	Total Ink
+	Opacity Mask	سۈزۈكلۈك نىقابى
+	Document Size	ھۆججەت چوڭلۇقى
+	Timing	ۋاقىت
+	Status Information	ھالەت ئۇچۇرى
+	Mouse Coordinates	مائۇس ماسلاشتۇرغۇچى
+	Ruler Units	سىزغۇچ Units
+	Restore last viewed comp	ئاخىرقى قېتىم كۆرۈلگەن كومپيۇتېرنى ئەسلىگە كەلتۈرۈڭ
+	Select All Layers	بارلىق قەۋەتلىرى تاللاش
+	Keep proportions	نىسبەتنى ساقلاڭ
+	Interpolation	Interpolation
+	Caption	Caption
+	Caption Credits	Caption Credits
+	Keywords	ئاچقۇچلۇق سۆزلەر
+	Copyright Info URL	نەشر ھوقۇقى ئۇچۇرلىرى URL
+	Copyright Status	نەشر ھوقۇقى
+	Copyright Notice	نەشر ھوقۇقى ئۇقتۇرۇشى
+	Document Title	ھۆججەت ئىسمى
+	Copyrighted	نەشر ھوقۇقى
+	Public Domain	Public Domain
+	Unknown	نامەلۇم
+	Credit	كرېدىت
+	Transmission Reference	يوللاش قوللانمىسى
+	Urgency	جىددى
+	High	ئېگىز
+	Low	تۆۋەن
+	Supplemental Categories	قوشۇمچە تۈرلەر
+	Object Name / Title	ئوبيېكت ئىسمى / ئىسمى
+	Date Created	چېسلا قۇرۇلدى
+	City	شەھەر
+	Province / State	ۋىلايەت / شىتات
+	Country	دۆلەت
+	Byline	Byline
+	Byline Title	Byline Title
+	Phone	تېلېفون
+	Email	ئېلخەت
+	Last Modified	ئاخىرقى ئۆزگەرتىلگەن
+	Camera Data	كامېرا سانلىق مەلۇماتلىرى
+	Camera Model	كامېرا مودېلى
+	Camera Make	كامېرا ياساش
+	EXIF Version	EXIF نەشرى
+	Exposure Program	ئاشكارىلاش پروگراممىسى
+	Aperture	Aperture
+	Shutter Speed	Shutter Speed
+	Metering Mode	ئۆلچەش ھالىتى
+	Light Source	نۇر مەنبەسى
+	Flash	Flash
+	Create Multiple Picture Packages	كۆپ رەسىم بولىقى قۇرۇش
+	Choose…	تاللاش…
+	Select Folder…	ھۆججەت قىسقۇچنى تاللاڭ…
+	Override Action "Save" Commands	«ساقلاش» بۇيرۇقلىرىنى قاپلىۋېتىڭ
+	File Naming	ھۆججەت ئىسمى
+	Compatibility	ماسلىشىشچانلىقى
+	Include ICC Profile	ICC ئارخىپىنى ئۆز ئىچىگە ئالىدۇ
+	Error File	خاتالىق ھۆججىتى
+	Stop For Errors	خاتالىق ئۈچۈن توختاڭ
+	Log Errors To File	ھۆججەتكە خاتالىق خاتىرىلەش
+	Settings:	تەڭشەكلەر:
+	Working Space	خىزمەت بوشلۇقى
+	Advanced Controls	Advanced Controls
+	Desaturate Monitor Colors By	كۆزەتكۈچىنىڭ رەڭگىنى تۆۋەنلىتىڭ
+	Blend RGB Colors Using Gamma 1.0	Gamma 1.0 ئارقىلىق RGB رەڭلىرىنى ئارىلاشتۇرۇڭ
+	Profile Mismatches: Ask When Opening	ئارخىپ ماسلاشماسلىق: ئاچقاندا سوراڭ
+	Ask When Pasting	چاپلىغاندا سوراڭ
+	Missing Profiles: Ask When Opening	يوقاپ كەتكەن ئارخىپلار: ئېچىلغاندا سوراڭ
+	Embed profiles	قىستۇرما ماتېرىياللار
+	Coerce to sRGB	SRGB غا زورلاڭ
+	Graphic and web	گرافىك ۋە تور
+	Minimalistic	Minimalistic
+	Expand All Groups	بارلىق گۇرۇپپىلارنى كېڭەيتىڭ
+	Recent Items	يېقىنقى تۈرلەر
+	Delete Preset…	ئالدىن ئۆچۈرۈش…
+	Preset Name:	ئالدىن بېكىتىلگەن ئىسىم:
+	Width and Height	كەڭلىك ۋە ئېگىزلىك
+	Units	Units
+	Columns	ئىستونلار
+	Create new count group	يېڭى ھېسابلاش گۇرۇپپىسى قۇر
+	Drag to move the layer	قەۋەتنى يۆتكەش ئۈچۈن سۆرەپ چىقىڭ
+	Go to Layer	قەۋەتكە بېرىڭ
+	Current	نۆۋەتتىكى
+	Reference point location	پايدىلىنىش نۇقتىسى ئورنى
+	Toggle reference point	پايدىلىنىش نۇقتىسى
+	Heal Off	Heal Off
+	Heal On	Heal On
+	Heal Auto	Heal ئاپتوماتىك
+	Brush Size	چوتكا چوڭلۇقى
+	Heal Color	Heal رەڭ
+	Result	نەتىجىدە
+	Fast	تېز
+	Accurate	توغرا
+	Add to	قوشۇش
+	Subtract from	ئېلىش
+	Intersect with	بىلەن كېسىش
+	Capture Comp	Capture Comp
+	No Layer Comps	قەۋەت يوق
+	Add to selection  (⇧)	تاللاشقا قوشۇڭ (⇧)
+	Click to zoom in  ·  ⌥-click to zoom out	چوڭايتىش ئۈچۈن · ⌥ نى چېكىڭ
+	Commit Perspective Warp (↩)	ئىستىقباللىق ئۇرۇش (↩)
+	Commit Puppet Warp (↩)	قورچاق ئۇرۇش (↩)
+	Commit any current edits (⌘↩)	نۆۋەتتىكى تەھرىرلەشلەرنى قىلىڭ (⌘↩)
+	Commit current crop operation  (↵)	نۆۋەتتىكى زىرائەت مەشغۇلاتىنى قىلىڭ (↵)
+	Commit transform (↩)	ئۆزگەرتىش (↩)
+	Commit warp (↩)	ئەگمە قىلىش (↩)
+	Create a new layer  (⇧⌘N)	يېڭى قەۋەت قۇر (⇧⌘N)
+	Custom pattern	ئىختىيارى ئەندىزە
+	General Brushes	ئادەتتىكى چوتكىلار
+	New document…     ⌘N	يېڭى ھۆججەت… ⌘N
+	Open…     ⌘O	ئېچىش ⌘O نى ئېچىڭ
+	Search commands (⌘K)	ئىزدەش بۇيرۇقلىرى (⌘K)
+	Uses the foreground and background colors.	ئالدى ۋە تەگلىك رەڭلىرىنى ئىشلىتىدۇ.
+	Collapse group  (⌥-click: all groups)	توپلاش گۇرۇپپىسى (⌥-چېكىش: بارلىق گۇرۇپپىلار)
+	Expand group  (⌥-click: all groups)	گۇرۇپپىنى كېڭەيتىش (⌥ چېكىش: بارلىق گۇرۇپپىلار)
+	Date and Time	چېسلا ۋە ۋاقىت
+	Scale Units	كۆلەم بىرلىكى
+	Scale Factor	تارازا فاكتورى
+	Area	رايون
+	Perimeter	Perimeter
+	Circularity	ئايلانما
+	Gray Value (Minimum)	كۈلرەڭ قىممەت (ئەڭ تۆۋەن)
+	Gray Value (Maximum)	كۈلرەڭ قىممەت (ئەڭ چوڭ)
+	Gray Value (Mean)	كۈلرەڭ قىممەت (مەنىسى)
+	Gray Value (Median)	كۈلرەڭ قىممەت (Median)
+	Integrated Density	توپلاشتۇرۇلغان زىچلىق
+	Length	ئۇزۇنلۇقى
+	In Black	قارا رەڭدە
+	In White	ئاق رەڭدە
+	Out Black	قارا
+	Out White	ئاق
+	Tint Color	رەڭگى
+	Stops	توختايدۇ
+	Center X	مەركەز X
+	Center Y	مەركەز Y
+	Distribution	تارقىتىش
+	Monochromatic	Monochromatic
+	Cell Size	Cell چوڭلۇق
+	Generators	گېنېراتورلار
+	Wavelength Min	Wavelength Min
+	Wavelength Max	Wavelength Max
+	Amplitude Min	Amplitude Min
+	Amplitude Max	Amplitude Max
+	Undefined Areas	ئېنىقلانمىغان رايونلار
+	Preserve	ساقلاڭ
+	Max Radius	Max رادىئۇس
+	Depth Mode	چوڭقۇرلۇق ھالىتى
+	Solid Front Faces	قاتتىق ئالدى يۈزلەر
+	Mask Incomplete Blocks	نىقاپ تولۇق ئەمەس
+	Stylization	Stylization
+	Cleanliness	پاكىزلىق
+	Bristle Detail	Bristle Detail
+	Lighting	يورۇتۇش
+	Shine	Shine
+	Max Offset	Max Offset
+	Map Document	خەرىتە ھۆججىتى
+	Map Path	خەرىتە يولى
+	Map Layer	خەرىتە قەۋىتى
+	Ridges	Ridges
+	Light Type	يېنىك تىپ
+	Light X	يورۇقلۇق X.
+	Light Y	يورۇقلۇق Y.
+	Light Z	يورۇقلۇق Z.
+	Target X	نىشان X.
+	Target Y	نىشان Y.
+	Hotspot	قىزىق نۇقتا
+	Elevation	ئېگىزلىك
+	Ambient	Ambient
+	Warmth	قىزغىن
+	Gloss	Gloss
+	Metallic	Metallic
+	Ambience	مۇھىت
+	White Is High	ئاق is High
+	Reduce Color Noise	رەڭ شاۋقۇنىنى ئازايتىش
+	Sharpen Details	ئېنىقلاشتۇرۇش Details
+	Remove Jpeg Artifact	Jpeg Artifact نى ئېلىۋېتىڭ
+	Remove Tool	قورالى ئېلىۋېتىش
+	Blade Curvature	تىغ ئەگرى سىزىق
+	Depth Map	چوڭقۇرلۇق خەرىتىسى
+	Focal Distance	فوكۇس ئارىلىقى
+	Focus	فوكۇس نۇقتىسى
+	Transition	ئۆتكۈنچى
+	Radius X	رادىئۇس X.
+	Radius Y	رادىئۇس Y.
+	Pins	Pins
+	Blur Angle	غۇۋالىق بۇلۇڭ
+	Speed	سۈرئەت
+	Taper	Taper
+	Start X	X نى باشلاڭ
+	Start Y	Y نى باشلاڭ
+	End X	End X.
+	End Y	End Y.
+	Kernel	Kernel
+	Input Mode	كىرگۈزۈش ھالىتى
+	Row Order	رەت تەرتىپى
+	Eliminate	يوقىتىش
+	Create By	قۇر
+	List	تىزىملىك
+	Pencil Width	قەلەم كەڭلىكى
+	Stroke Pressure	سەكتە بېسىمى
+	Paper Brightness	Paper يورۇقلۇق
+	Number Of Levels	دەرىجە سانى
+	Edge Simplicity	Edge Simplicity
+	Edge Fidelity	Edge Fidelity
+	Brush Detail	چوتكا Detail
+	Highlight Area	يارقىن رايون
+	Glow Size	Glow چوڭلۇق
+	Glow Brightness	Glow يورۇقلۇق
+	Brush Type	چوتكا تىپى
+	Stroke Size	سەكتىنىڭ چوڭلۇقى
+	Stroke Detail	سەكتە تەپسىلاتلىرى
+	Highlight Strength	كۈچنى گەۋدىلەندۈرۈش
+	Smoothness	سىلىقلىق
+	Edge Thickness	Edge Thickness
+	Edge Intensity	Edge Intensity
+	Posterization	Posterization
+	Stroke Length	سەكتىنىڭ ئۇزۇنلۇقى
+	Relief	قۇتقۇزۇش
+	Definition	ئېنىقلىما
+	Texture Coverage	تېكىست قاپلاش
+	Shadow Intensity	سايە قويۇقلۇقى
+	Edge Width	Edge كەڭلىك
+	Edge Brightness	Edge يورۇقلۇق
+	Direction Balance	يۆنىلىش تەڭپۇڭلۇقى
+	Black Intensity	قارا قويۇقلۇقى
+	White Intensity	ئاق زىچلىق
+	Dark Intensity	قاراڭغۇ قويۇقلۇقى
+	Custom Pixel Aspect Ratio	ئىختىيارىي پېكسىل Aspect Ratio
+	32-bit Preview Options	32 بىتلىق ئالدىن كۆرۈش تاللانمىلىرى
+	New Guide	يېڭى يېتەكچى
+	Join the ArtCraft Discord	ArtCraft Discord غا قوشۇلۇڭ
+	Report an Issue	مەلۇم بىر مەسىلىنى دوكلات قىلىڭ
+	Load Files into Stack	ھۆججەتلەرنى يۈكلەڭ
+	Statistics	ستاتىستىكا
+	Duplicate Layers	قەۋەتلىرى كۆپەيتىش
+	Edit Toolbar	قورالبالدىقىنى تەھرىرلەش
+	Import Brushes	كىرگۈزۈش چوتكىلار
+	Load 3D LUT	3D LUT نى يۈكلەڭ
+	New document	يېڭى ھۆججەت
+	Press keys	كۇنۇپكىلارنى بېسىڭ
+	Rename Group	نامىنى ئۆزگەرتىش گۇرۇپپا
+	Rename Tool Preset	قورال ئالدىن بەلگىلەشنىڭ نامىنى ئۆزگەرتىڭ
+	Search commands, tools and panels	ئىزدەش بۇيرۇقلىرى ، قوراللىرى ۋە تاختىلىرى
+	Slice Options	تاللانما تاللانمىلىرى
+	Rename Brush	نامىنى ئۆزگەرتىش چوتكا
+	Opening	ئېچىش
+	Reading	ئوقۇش
+	Working	ئىشلەش
+	Accented Edges	ماقۇللانغان قىرلار
+	Angled Strokes	Angled Strokes
+	Anisotropic	Anisotropic
+	Around Center	مەركىزى ئەتراپىدا
+	Artistic	بەدىئىي
+	Bamboo	بامبۇك
+	Bas Relief	Bas Relief
+	Berries	Berries
+	Blast	پارتىلاش
+	Bleach Bypass	Bleach Bypass
+	Blocks	Block
+	Brick	خىش
+	Brush Strokes	چوتكىلاش
+	Burlap	Burlap
+	Candle Light	شام چىرىغى
+	Circle	چەمبەر
+	Clumped	قىستىلىپ كەتتى
+	Coarse Dots	يىرىك نۇقتىلار
+	Colored Pencil	رەڭلىك قەلەم
+	Contrasty	سېلىشتۇرما
+	Cool	سوغۇق
+	Craquelure	Craquelure
+	Cross	Cross
+	Cross Process	Cross Process
+	Crosshatch	Crosshatch
+	Cutout	Cutout
+	Daisies	جۇخارگۈلى
+	Dark Rough	قاراڭغۇ Rough
+	Dark Strokes	قاراڭغۇ سەكتە
+	Darken Only	قاراڭغۇلاشتۇرۇش Only
+	Day For Night	كېچە ئۈچۈن كۈن
+	Deep Blue	Deep كۆك
+	Deep Emerald	Deep Emerald
+	Deep Red	Deep قىزىل
+	Deep Yellow	چوڭقۇر سېرىق
+	Dot	نۇقتا
+	Double Line	قوش سىزىق
+	Draft	لايىھە
+	Dry Brush	Dry چوتكا
+	Duplication	كۆپەيتىش
+	Edge Extension	قىر كېڭەيتىش
+	Edge Only	Edge Only
+	Enlarged	چوڭايتىلدى
+	Even Fields	ھەتتا Fields
+	Faded Film	Fade Film
+	Film Grain	Film دانچىلار
+	Fine	ياخشى
+	Fine Dots	ئېسىل چېكىتلەر
+	Flat	تەكشى
+	Fresco	Fresco
+	From Left	سولدىن
+	From Right	ئوڭدىن
+	Frosted	ئۈششۈك
+	Generic	ئادەتتىكى
+	Glass	ئەينەك
+	Glowing Edges	پارقىراق قىرلار
+	Grainy Dots	دانچە چېكىتلەر
+	Hearts	قەلبلەر
+	Heptagon	Heptagon
+	Hexagon	Hexagon
+	Horizontal Only	توغرىسىغا توغرىلىنىدۇ
+	Infinite	چەكسىز
+	Ink Outlines	Ink Outlines
+	Ivy	Ivy
+	Left Diagonal	سول دىئاگونال
+	Level Based	Level Based
+	Light Rough	يىنىك يىرىك
+	Lighten Only	يەڭگىل
+	Long Lines	Long Line
+	Long Strokes	Long Strokes
+	Lower	تۆۋەن
+	Medium Dots	ئوتتۇراھال چېكىت
+	Medium Lines	ئوتتۇراھال سىزىقلار
+	Medium Strokes	ئوتتۇرا سەكتە
+	Mono Contrast	Mono سېلىشتۇرما
+	Mosaic Tiles	Mosaic Tiles
+	Multiple Flames Along Path	يول بويىدىكى كۆپ خىل ئوت
+	Multiple Flames One Direction	كۆپ خىل ئوت بىر يۆنىلىش
+	Multiple Flames Path Directions	كۆپ خىل ئوت يولى يۆنىلىشى
+	Multiple Flames Various Length	كۆپ خىل ئوت كۆپ خىل
+	Octagon	Octagon
+	Odd Fields	Odd Fields
+	One Flame Along Path	يول بويىدىكى بىر يالقۇن
+	Out From Center	مەركىزىدىن چىقتى
+	Oval	Oval
+	Overlay Edge	قاپلاش Edge
+	Palette Knife	Palette Knife
+	Parallel	پاراللېل
+	Patchwork	ياماق
+	Pentagon	بەشبۇرجەكلىك بىنا
+	Point	نۇقتا
+	Pointed	Pointed
+	Pond Ripples	Pond Ripples
+	Pyramids	ئەلئېھرام
+	Random	ئىختىيارىي
+	Right Diagonal	توغرا دىئاگونال
+	Ring	ئۈزۈك
+	Rope	ئارقان
+	Roses	ئەتىرگۈل
+	Sandstone	قۇم تاش
+	Scallops	Scallops
+	Sepia	Sepia
+	Short Lines	قىسقا لىنىيەلەر
+	Short Strokes	قىسقا سەكتە
+	Simple	ئاددىي
+	Light Intensity	يورۇقلۇق دەرىجىسى
+	Spray Radius	رادىئۇس
+	Stroke Direction	سەكتە يۆنىلىشى
+	Graininess	ئاشلىق
+	Glow Amount	Glow Amount
+	Clear Amount	ئېنىق سومما
+	Distortion	بۇرمىلاش
+	Ripple Size	Ripple چوڭلۇق
+	Ripple Magnitude	Ripple Magnitude
+	Charcoal Area	كۆمۈر رايونى
+	Chalk Area	خاك رايونى
+	Charcoal Thickness	كۆمۈر قېلىنلىقى
+	Light Dark Balance	سۇس قاراڭغۇ تەڭپۇڭلۇق
+	Foreground Level	ئالدىنقى باسقۇچ
+	Background Level	تەگلىك دەرىجىسى
+	Pattern Type	ئەندىزە تىپى
+	Image Balance	رەسىم تەڭپۇڭلۇقى
+	Darkness	قاراڭغۇلۇق
+	Fiber Length	تالا ئۇزۇنلۇقى
+	Crack Spacing	يېرىلىش ئارىلىقى
+	Crack Depth	Crack Depth
+	Crack Brightness	Crack يورۇقلۇق
+	Grain Type	ئاشلىق تىپى
+	Tile Size	Tile چوڭلۇق
+	Grout Width	كەڭلىك كەڭلىكى
+	Lighten Grout	يىنىكلىتىش
+	Square Size	كۋادرات چوڭلۇقى
+	Border Thickness	چېگرا قېلىنلىقى
+	Correct Distortion	بۇرمىلاش
+	Correct Vignette	ۋىنيېت نى توغرىلاڭ
+	Correct C A	Correct C A.
+	Auto Scale	ئاپتوماتىك كۆلەملەشتۈرۈش
+	Red Cyan	قىزىل زەڭگەر
+	Blue Yellow	كۆك سېرىق
+	Vignette Amount	ۋىنيېت سوممىسى
+	Vignette Midpoint	ۋىنيېت Midpoint
+	Constraints	چەكلىمىلەر
+	Curve Highlights	ئەگرى سىزىق
+	Curve Lights	ئەگرى چىراغ
+	Curve Darks	ئەگرى قاراڭغۇ
+	Curve Shadows	ئەگرى سايە
+	Curve Splits	ئەگرى سىزىق
+	Point Curve	نۇقتا ئەگرى سىزىقى
+	Point Curve Red	نۇقتا ئەگرى قىزىل
+	Point Curve Green	نۇقتا ئەگرى يېشىل
+	Point Curve Blue	نۇقتا ئەگرى كۆك
+	Hsl Hue	Hsl رەڭ تۈسى
+	Hsl Sat	Hsl Sat
+	Hsl Lum	Hsl Lum
+	Grade Shadows	Grade سايىلەر
+	Grade Midtones	Grade ئوتتۇرا رەڭ تۈسلىرى
+	Grade Highlights	دەرىجىدىكى يارقىن نۇقتىلار
+	Grade Global	Grade Global
+	Grade Blending	Grade ئارىلاشتۇرۇش
+	Grade Balance	Grade Balance
+	Sine	Sine
+	Sketch	Sketch
+	Snowflakes	قار ئۇچقۇسى
+	Sparkle	Sparkle
+	Spatter	Spatter
+	Speckle	Speckle
+	Spin	Spin
+	Sprinkles	چېچىش
+	Squareness	مەيدان
+	Stagger	Stagger
+	Stained Glass	داغلانغان ئەينەك
+	Star	Star
+	Stars	Stars
+	Stippled	Stippled
+	Stretch	Stretch
+	Teal Orange	چاي ئاپېلسىن
+	Tiny Lens	Tiny Lens
+	To Center	مەركەزگە
+	Triangle	ئۈچبۇلۇڭ
+	Unaltered	ئۆزگەرتىلمىگەن
+	Underpainting	Underpainting
+	Underwater	سۇ ئاستىدا
+	Uniform	Uniform
+	Upper	ئۈستى
+	Vertical Only	پەقەت ۋېرتىكال
+	Vine With Flowers	گۈل بىلەن ئۈزۈم
+	Vine With Leaves	يوپۇرماق بىلەن ئۈزۈم
+	Violent	زوراۋان
+	Warm	ئىللىق
+	Watercolor	سۇ بوياق
+	Waves	دولقۇن
+	Wide Blurry	Wide Blurry
+	Wide Sharp	Wide Sharp
+	Wrap	Wrap
+	Zigzag	Zigzag
+	Wetness	نەم
+	Delete Smart Filters	ئەقلىي سۈزگۈچنى ئۆچۈرۈڭ
+	Enable Smart Filters	ئەقلىي سۈزگۈچنى قوزغىتىڭ
+	Delete Layer…	قەۋىتى ئۆچۈرۈش…
+	Select Similar Colors	ئوخشاش رەڭلەرنى تاللاڭ
+	New Selection	يېڭى تاللاش
+	Click the first point or press ↵ to close · Esc cancels	بىرىنچى نۇقتىنى چېكىڭ ياكى press كۇنۇپكىسىنى بېسىڭ
+	Click to add a point · drag off or ⌘/Ctrl-click or Delete to remove	چېكىش ئۈچۈن چېكىڭ · سۆرەپ تاشلاڭ ياكى ⌘ / Ctrl نى چېكىڭ ياكى ئۆچۈرۈڭ
+	Click to apply, ⌥-click to clear overrides, double-click for Style Options	ئىلتىماس قىلىش ئۈچۈن چېكىڭ ، over نى چېكىپ قاپلاننى تازىلاڭ ، ئۇسلۇب تاللانمىلىرىنى قوش چېكىڭ
+	Click: corner · Drag: smooth · Click first point: close · ↩ finish · Esc cancel	چېكىڭ: بۇلۇڭ · سۆرەش: سىلىق · بىرىنچى نۇقتىنى چېكىڭ: تاقاش · ↩ تامام · Esc بىكار قىلىش
+	Rulers  (⌘R)	ھۆكۈمدارلار (⌘R)
+	Show Guides  (⌘;)	كۆرسەتمە كۆرسەت (⌘;)
+	Grid  (⌘')	تور سىزىقى (⌘ ')
+	PDF Presentation…	PDF Presentation…
+	Picture Package…	رەسىم بولىقى…
+	Web Photo Gallery…	تور رەسىم كۆرگەزمىسى…
+	Gray:	كۈلرەڭ:
+	Spot:	نۇقتا:
+	Technology Previews…	تېخنىكا ئالدىن كۆرۈش…
+	3D…	3D…
+	AI Integrations	AI بىرىكتۈرۈش
+	Add Noise	شاۋقۇن قوشۇش
+	Add Pins	Pins نى قوشۇڭ
+	Add a mask  (from the selection; ⌥ inverts)	نىقاپ قوشۇڭ (تاللاشتىن ؛ ver inverts)
+	Adds grain to the soft edges of the brush tip.	چوتكا ئۇچىدىكى يۇمشاق قىرلارغا دان قوشىدۇ.
+	Adobe PDF Presets…	Adobe PDF ئالدىنقى تەڭشەكلىرى…
+	Advanced Blending	ئىلغار ئارىلاشتۇرۇش
+	After (X)	After (X)
+	Airbrush: keeps painting while the pointer rests.	ھاۋا چوتكىسى: كۆرسەتكۈچ ئارام ئالغاندا رەسىم سىزىشنى داۋاملاشتۇرىدۇ.
+	Alternates for Current Selection	نۆۋەتتىكى تاللاشنىڭ تاللاشلىرى
+	Apply Data Set	Data Set نى ئىشلىتىڭ
+	Apply Image	قوللىنىش تەسۋىر
+	Arbitrary	خالىغانچە
+	Artboard from Group	گۇرۇپپىدىن كەلگەن سەنئەت تاختىسى
+	Artboard from Layers	قەۋەتتىن سەنئەت تاختىسى
+	Artboards to Files	ھۆججەتلەرگە سەنئەت تاختىسى
+	Artboards to PDF	PDF تا رەسىم تاختىسى
+	Ask Before Saving Saved Embedded	ساقلانغان قىستۇرما تېجەشتىن بۇرۇن سوراڭ
+	Assign Profile	ئارخىپ بەلگىلەڭ
+	At	At
+	Audio	Audio
+	Auto-Align Layers	قەۋەتلارنى ئاپتوماتىك توغرىلاش
+	Auto-Blend Layers	ئاپتوماتىك ئارىلاشما قەۋەت
+	Auto-Hide	ئاپتوماتىك يوشۇرۇش
+	Auto-leading %	ئاپتوماتىك يېتەكلەش%
+	Avoid Widows/Orphans	تۇل ئاياللار / يېتىم بالىلاردىن ساقلىنىڭ
+	Background from Layer	قەۋەتدىن ئارقا كۆرۈنۈش
+	Batch	Batch
+	Blend	ئارىلاش
+	Border	چېگرا
+	Box Blur	كاتەكچە غۇۋالىق
+	Calculations	ھېسابلاش
+	Camera Raw	كامېرا راۋى
+	Camera Raw Filter	Camera Raw سۈزگۈچى
+	Canvas rotation	كانۋا rotation
+	Channel1	قانال 1
+	Channel2	قانال 2
+	Channel3	قانال 3
+	Channel4	قانال 4
+	Clipping Path	Clipping يول
+	Clone	كلون
+	Color Decontaminate	رەڭنى بۇلغاش
+	Color Halftone	رەڭ Halftone
+	Color Lookup Tables	رەڭ ئىزدەش جەدۋىلى
+	Color Settings	رەڭ تەڭشەكلىرى
+	Color Table	رەڭ جەدۋىلى
+	Compose	Compose
+	Condensed	قويۇق
+	Conditional Mode Change	شەرتلىك ھالەت ئۆزگەرتىش
+	Background (Default)	تەگلىك (كۆڭۈلدىكى)
+	Background (default)	تەگلىك (كۆڭۈلدىكى)
+	Transparent (default)	سۈزۈك (كۆڭۈلدىكى)
+	Content-Aware Fill	مەزمۇننى تولۇقلاش
+	Convert Frames > Video Layers	رامكا> سىن قەۋىتىنى ئايلاندۇرۇش
+	Convert to Linked	ئۇلىنىشقا ئۆزگەرتىش
+	Convert to Profile	ئارخىپقا ئايلاندۇرۇش
+	Create Date	چېسلا قۇرۇش
+	Create Plane	ئايروپىلان قۇرۇش
+	Create new layer	يېڭى قەۋەت قۇر
+	Create new set	يېڭى توپ قۇر
+	Crystallize	Crystallize
+	Data	سانلىق مەلۇمات
+	Data Sets as Files	سانلىق مەلۇمات ھۆججەت سۈپىتىدە تەڭشىلىدۇ
+	DateTime Original	DateTime Original
+	De-Interlace	De-Interlace
+	Defaults restored.	سۈكۈت ئەسلىگە كەلدى.
+	Define Brush Preset	چوتكىلاشنى ئالدىن بەلگىلەڭ
+	Define Custom Shape	ئىختىيارى شەكىلگە ئېنىقلىما بېرىڭ
+	Define Pattern	ئېنىقلىما
+	Defringe	Defringe
+	Delete Pins	Pins نى ئۆچۈرۈڭ
+	Diffuse	Diffuse
+	Diffuse Glow	Diffuse Glow
+	Digits	رەقەملەر
+	Displace	جالپى
+	Do you want to save you made to “{name}” before quitting?	ئوقۇشتىن بۇرۇن «{name}» غا ياسىغانلىقىڭىزنى ساقلاپ قالامسىز؟
+	Dodge/Burn	Dodge / Burn
+	Duplicate Path	كۆپەيتىلگەن يول
+	Rename Path…	يولنىڭ نامىنى ئۆزگەرتىش…
+	Dust & Scratches	چاڭ-توزان
+	Dynamics	Dynamics
+	Edit Plane	ئايروپىلاننى تەھرىرلەش
+	Export Contents	ئېكسپورت مەزمۇنى
+	Export Preferences	چىقىرىش مايىللىقلار
+	Export/Import Presets	ئالدىن تەييارلاش / ئىمپورت قىلىش
+	Extensions	كېڭەيتمىلەر
+	Extrude	Extrude
+	Fibers	تالا
+	Field Blur	Field غۇۋالىق
+	File Info	ھۆججەت ئۇچۇرى
+	Filter Gallery	سۈزگۈچ كۆرگەزمىخانىسى
+	Find and Replace Text	تېكىستنى تېپىش ۋە ئالماشتۇرۇش
+	First Line Indent	First Line Indent
+	Fit Image	تەسۋىرنى پاتقۇزۇش
+	Flame	يالقۇن
+	Flatten Frames Into Clips	قىسقۇچقا تەكشى رامكىلار
+	Flatten Frames Into Layers	رامكىلارنى تۈزلەڭ
+	Focus Area	فوكۇس رايونى
+	Follows only edges this close to the pointer ([ and ] change it)	پەقەت كۆرسەتكۈچكە يېقىن بولغان قىرلارنىلا ئەگىشىدۇ (ۋە ئۇنى ئۆزگەرتىدۇ)
+	Frame Duration	Frame Duration
+	Frame Sync	Frame Sync
+	Gaussian	Gaussian
+	Gaussian Blur	گاۋسس غۇۋالىقى
+	General Blend	General ئارىلاشتۇرۇش
+	Global Light	ئومۇمىي يورۇقلۇق
+	Glyph	Glyph
+	Glyph Scaling	Glyph Scaling
+	Group from Layers	قەۋەتدىن گۇرۇپپا
+	Group · {n} layer	گۇرۇپپا · {n} قەۋەت
+	HDR Toning	HDR Toning
+	HSB Color	HSB رەڭ
+	HSL/Grayscale	HSL / كۈلرەڭ
+	Hanging Punctuation	تىنىش بەلگىلىرى
+	Heal	ساقاي
+	Healing	شىپالىق
+	Hide the layer's effects  (⌥-click: all layers)	قەۋەتنىڭ ئۈنۈمىنى يوشۇرۇش (⌥ چېكىش: ھەممە قەۋەت)
+	High Pass	High Pass
+	Higher values follow only edges that contrast sharply with their surroundings	تېخىمۇ يۇقىرى قىممەتلەر پەقەت ئەتراپى بىلەن روشەن سېلىشتۇرما بولغان قىرلارغا ئەگىشىدۇ
+	Highlight	يارقىن نۇقتا
+	How often fastening points are placed by themselves	قانچە قېتىم چاپلاش نۇقتىلىرى ئۆزلىرى تەرىپىدىن ئورۇنلاشتۇرۇلغان
+	ISO Speed	ISO سۈرئەت
+	Image Processor	رەسىم بىر تەرەپ قىلغۇچ
+	Include All Subfolders	بارلىق تارماق قىسقۇچلارنى ئۆز ئىچىگە ئالىدۇ
+	In	In
+	Install Plug-in	قىستۇرمىنى قاچىلاڭ
+	Interpret Footage	چۈشەندۈرۈش
+	Intersect with selection  (⇧⌥)	تاللاش بىلەن كېسىش (⇧⌥)
+	Iris Blur	Iris غۇۋالىق
+	Jag	تسنن
+	Justify	ئىككى تەرەپكە توغرىلاش
+	Keeps the current texture when switching presets.	ئالدىن زاكاس ئالماشتۇرغاندا نۆۋەتتىكى تۈزۈلۈشنى ساقلايدۇ.
+	Label	بەلگە
+	Layer Comps to Files	قەۋەت ھۆججەتلەرگە كېلىدۇ
+	Layer Content Options	قەۋەتلىق مەزمۇن تاللانمىلىرى
+	Layer From Background	ئارقا كۆرۈنۈش
+	Layer from Background	ئارقا كۆرۈنۈشتىن قەۋەت ياساش
+	Layers to Files	ھۆججەتلەر
+	Legacy	كونا
+	Lens	لىنزا
+	Lens Blur	لىنزا غۇۋالىقى
+	Lens Correction	لىنزا تۈزىتىش
+	Lens Corrections	لىنزا تۈزىتىش
+	Lens Flare	Lens Flare
+	Lens Info	لىنزا ئۇچۇرى
+	Letter Spacing	خەت ئارىلىقى
+	Lighting Effects	يورۇتۇش ئۈنۈمى
+	Limit Playback	قويۇشنى چەكلەش
+	Liquify	سۇيۇقلاندۇرۇش
+	Lock Layers	قەۋەتلىرى قۇلۇپلاش
+	Loop	Loop
+	Lum	Lum
+	Match Color	ماس رەڭ
+	Measure	تەدبىر
+	Merge to HDR Pro	HDR Pro غا قوشۇلۇڭ
+	Mezzotint	Mezzotint
+	Modify Date	چېسلانى ئۆزگەرتىش
+	Mosaic	Mosaic
+	Motion Blur	ھەرىكەتچان غۇۋالىق
+	Native file drag-and-drop is not supported on Wayland yet. Use File › Open, or run Photo Editor under XWayland with `WAYLAND_DISPLAY= photocraft`.	يەرلىك ھۆججەتلەرنى سۆرەپ تاشلاش Wayland دا تېخىچە قوللىمايدۇ. ھۆججەت ›نى ئىشلىتىڭ ياكى XWayland نىڭ ئاستىدىكى Photo Editor نى ئىشلىتىڭ` WAYLAND_DISPLAY = Photocraft`.
+	Neon Glow	Neon Glow
+	New Guide Layout	يېڭى يېتەكچى ئورۇنلاشتۇرۇش
+	New Path	يېڭى يول
+	New Video Group	يېڭى سىن گۇرۇپپىسى
+	New Video Layer	يېڭى سىن قەۋىتى
+	New Video Layer from File	ھۆججەتتىن يېڭى سىن قەۋىتى
+	Newspaper	گېزىت
+	Ocean Ripple	Ocean Ripple
+	Oil Paint	ماي بوياق
+	Open As	ئېچىڭ
+	Operation	مەشغۇلات
+	Out	سىرتقا چىقتى
+	Package	بوغچا
+	Paint Daubs	Paint Daubs
+	Path Blur	يول غۇۋالىق
+	Path to Illustrator…	Illustrator غا يول…
+	Path:	يول:
+	Paths to Illustrator	Illustrator غا يول
+	Photomerge	Photomerge
+	Picture Frame	رەسىم رامكىسى
+	Pinch	Pinch
+	Place Embedded	قىستۇرما ئورۇن
+	Place Linked	ئورۇن ئۇلانغان
+	Place Scale Marker	كۆلەملەشتۈرۈش Marker
+	Plastic Wrap	سۇلياۋ يوپۇق
+	Pointillize	Pointillize
+	Polar Coordinates	قۇتۇپ كوردىناتى
+	Polar To Rectangular	قۇتۇپقا تىك تۆت بۇلۇڭ
+	Poster Edges	Poster Edges
+	Preset Manager	ئالدىن باشقۇرغۇچى
+	Profile	ئارخىپ
+	Quick Sync	تېز ماسقەدەملەش
+	Radial Blur	رادىئال غۇۋالىق
+	Raw Data	خام سانلىق مەلۇمات
+	Raw Defaults	خام سۈكۈت
+	Rectangular To Polar	قۇتۇپقا تىك تۆت بۇلۇڭ
+	Reduce Noise	شاۋقۇننى ئازايتىش
+	Relink to File	ھۆججەتكە قايتا باغلاڭ
+	Render Video	سۈرەتلەش سىن
+	Replace Color	رەڭنى ئالماشتۇرۇڭ
+	Replace Contents	مەزمۇننى ئالماشتۇرۇڭ
+	Replace Footage	كۆرۈنۈشلەرنى ئالماشتۇرۇڭ
+	Resolve Missing Fonts	يوقاپ كەتكەن خەت نۇسخىسىنى ھەل قىلىڭ
+	Ripple	Ripple
+	Roman Hanging Punctuation	رىم ئاسما تىنىش بەلگىلىرى
+	Rotate Auto	چۆرگىلىتىش ئاپتوماتىك
+	Rotate Fixed	ئايلاندۇرۇش Fixed
+	Rough Pastels	Rough Pastels
+	Sat	تويۇنۇش
+	Save a Copy	بىر نۇسخا ساقلاڭ
+	Save for Web (Legacy)	تور ئۈچۈن ساقلاش (مىراس)
+	Saved Multichannel	كۆپ خىل يولنى تېجەپ قالدى
+	Scale Effects	كۆلەم ئۈنۈمى
+	Script Events Manager	قوليازما ۋەقەلەر باشقۇرغۇچى
+	Search menus	تىزىملىكلەرنى ئىزدەش
+	Seed	ئۇرۇق
+	Select Plane	ئايروپىلاننى تاللاڭ
+	Select and Mask	تاللاڭ ۋە نىقاپ
+	Semi Bold	Semi Bold
+	Set Measurement Scale	ئۆلچەم كۆلىمىنى تەڭشەش
+	Shadows/Highlights	سايە / يارقىن نۇقتىلار
+	Shape Blur	شەكىللىك غۇۋالىق
+	Shear	Shear
+	Show the layer's effects  (⌥-click: all layers)	قەۋەتنىڭ ئۈنۈمىنى كۆرسەت (⌥-چېكىش: ھەممە قەۋەت)
+	Single Word Justification	يەككە سۆز دەلىللەش
+	Smart Blur	ئەقلىي غۇۋالىق
+	Smart Sharpen	ئەقلىي ئېنىقلاشتۇرۇش
+	Smudge Stick	Smudge Stick
+	Solid Color	قاتتىق رەڭ
+	Spacing:	ئارىلىقى:
+	Spherize	Spherize
+	Spin Blur	Spin غۇۋالىق
+	Split Toning	توننى ئايرىش
+	Split at Playhead	Playhead غا بۆلۈڭ
+	Spot	داغ
+	Spot Channel	Spot قانال
+	Sprayed Strokes	پۈركۈلگەن سەكتە
+	Strokes	سەكتە
+	Subject Distance	تېما ئارىلىقى
+	Subtract from selection  (⌥)	تاللاشتىن ئېلىش (⌥)
+	Sumi-e	Sumi-e
+	Surface Blur	يۈزەكى غۇۋالىق
+	Technology Previews	تېخنىكا ئالدىن كۆرۈش
+	Texturizer	Texturizer
+	Tiles	Tiles
+	Tilt	يانتۇ
+	Tilt-Shift	يانتۇ يۆتكەش
+	Tone Curve	Tone Curve
+	Tool	قورال
+	Toolbars	قورالبالدىقى
+	Trace Contour	ئىز قوغلاش
+	Trap	توزاق
+	Tree	دەرەخ
+	Trim	بېزەك
+	Turbulent	تۇراقسىز
+	Twirl	Twirl
+	Ultra Bold	Ultra Bold
+	Ultra Light	Ultra يورۇقلۇق
+	Unsharp Mask	Unsharp نىقاپ
+	Use File › Open to open an image.	رەسىم ›نى ئىشلىتىپ رەسىم ئېچىڭ.
+	Vanishing Point	ئۇپۇق نۇقتىسى
+	Variable Data Sets	ئۆزگىرىشچان سانلىق مەلۇماتلار
+	Video Frames to Layers	قەۋەتكە سىن رامكىسى
+	WIA Support	WIA قوللاش
+	Warp Text	ئەگمە قىلىش Text
+	Watercolour look: lighter interior, darker rims.	سۇ بوياق كۆرۈنۈشى: ئىچى يېنىك ، قېنىق قوڭغۇراق.
+	Wind	شامال
+	Word Spacing	سۆز بوشلۇقى
+	Working Gray Plate	كۈلرەڭ تەخسە
+	ZigZag	ZigZag
+	↑↓ navigate   ↵ run   esc close	↑↓ navigate ↵ esc تاقاش
+cameraRaw	Amount	مىقدارى
+cameraRaw	Blacks	قارىلار
+cameraRaw	Color Detail	رەڭ تەپسىلاتى
+cameraRaw	Color Grading	رەڭ تەڭشەش
+cameraRaw	Darks	قاراڭغۇ رايونلار
+cameraRaw	Global	ئادەتتىكى
+cameraRaw	Hue	رەڭ تۈسى
+cameraRaw	Lights	يورۇق رايونلار
+cameraRaw	Luminance Detail	يورۇقلۇق تەپسىلاتى
+cameraRaw	Masking	نىقاپلاش
+cameraRaw	Roughness	يىرىكلىك
+cameraRaw	Tint	رەڭ تۈسى
+cameraRaw	Vibrance	ھاياتىيلىق
+cameraRaw	Whites	ئاقلار
+	Wand	Wand
+	Note tool	ئەسكەرتىش قورالى
+	Magnetic Lasso	Magnetic Lasso
+	Art History Brush	سەنئەت تارىخى چوتكىسى
+	Spot Healing	داغ ساقىيىش
+	Content-Aware Move	مەزمۇننى بىلىش ھەرىكىتى
+	Vertical Type Tool	بويىغا تېكىست قورالى
+	Click the first point or press {key} to close · {del} removes a point · Esc cancels	بىرىنچى نۇقتىنى چېكىڭ ياكى {key} نى بېسىپ تاقاش · {del} بىر نۇقتىنى ئۆچۈرۈۋېتىدۇ · Esc ئەمەلدىن قالدۇرىدۇ
+	Click, then move along an edge · click to fasten a point · {alt}-click for a straight segment · double-click to close	چېكىڭ ، ئاندىن گىرۋەكنى بويلاپ يۆتكىڭ · چېكىپ بىر نۇقتىنى چىڭىتىڭ · {alt} -كۆپ بۆلەك ئۈچۈن چېكىڭ · قوش چېكىپ تاقاڭ
+	About {app}	{app} ھەققىدە
+	Hide {app}	{app} نى يوشۇرۇش
+	Quit {app}	Quit {app}
+	Services	مۇلازىمەتلەر
+	Hide Others	باشقىلارنى يوشۇر
+	3D	3D
+	Pen	قەلەم
+	Hand	قول
+	Sampler	Sampler
+	Patch	ياماق
+	Perspective Crop	پېرسپېكتىۋا Crop
+	RGB	RGB
+	ISO	ISO
+	ColorSync	ColorSync
+	ProPhoto	ProPhoto
+	sRGB	sRGB
+	ACES	ACES
+	{zoom}%	%{zoom}
+	Mac LCD	Mac LCD
+	Mac Sharp	Mac Sharp
+	Mac Crisp	Mac Crisp
+	Mac Strong	Mac كۈچلۈك
+	Mac Smooth	Mac Smooth
+	Adobe Single-line Composer	Adobe تاق لىنىيىلىك كومپوزىتور
+	Adobe Every-line Composer	Adobe ھەر بىر قۇر كومپوزىتور
+	X	X
+	Y	Y
+	30 fps	30 fps
+	25 fps	25 fps
+	24 fps	24 fps
+	15 fps	15 fps
+	10 fps	10 fps
+	URLs	URL
+	EXIF	EXIF
+	GPS	GPS
+	Mac OS	Mac OS
+	Unix	Unix
+	RGB:	RGB:
+	CMYK:	CMYK:
+	sRGB IEC61966-2.1	sRGB IEC61966-2.1
+	Adobe RGB (1998)	Adobe RGB (1998)
+	ProPhoto RGB	ProPhoto RGB
+	ColorMatch RGB	ColorMatch RGB
+	Wide Gamut RGB	كەڭ Gamut RGB
+	Apple RGB	ئالما RGB
+	NTSC (1953)	NTSC (1953)
+	PAL/SECAM	PAL / SECAM
+	SMPTE C	SMPTE C.
+	HDTV (Rec. 709)	HDTV (Rec. 709)
+	CIE RGB	CIE RGB
+	Photo (2 × 3 in)	سۈرەت (2 × 3)
+	Photo (4 × 6 in)	سۈرەت (4 × 6)
+	Photo (5 × 7 in)	سۈرەت (5 × 7)
+	Photo (8 × 10 in)	سۈرەت (8 × 10)
+	Lut	Lut
+	Cooling L B B	Cooling L B B.
+	Cooling80	Cooling80
+	Cooling82	Cooling82
+	Hsb	Hsb
+	Hsl	Hsl
+	Movie Prime	Movie Prime
+	Prime105	عدسة ثابتة 105
+	Prime35	عدسة ثابتة 35
+	Rgb	RGB
+	Sponge	Sponge
+	Warming L B A	Warming L B A.
+	Warming81	Warming81
+	Warming85	Warming85
+@id	filter.sharpen.sharpen	ئېنىقلاشتۇرۇش
+	Good	ياخشى
+	Best	ئەڭ ياخشى
+	Out of gamut for printing: click for the nearest printable color	بېسىپ چىقىرىش ئۈچۈن ئويۇن ئويناشتىن: ئەڭ يېقىن باسقىلى بولىدىغان رەڭنى چېكىڭ
+	Not a web color: click for the nearest web color	تور رەڭگى ئەمەس: ئەڭ يېقىن تور رەڭنى چېكىڭ
+	Adjustment Properties	تەڭشەش خاسلىقى
+	Brush Stroke	چوتكا گىرۋەك سىزىش
+	Default Foreground and Background Colors	كۆڭۈلدىكى ئالدى ۋە تەگلىك رەڭلىرى
+	Move Layer	قەۋەتنى يۆتكەڭ
+	Rectangular Selection	تىك تۆت بۇلۇڭ تاللىشى
+	Reorder Layer	Reorder قەۋەت
+	Select Layer	قەۋىتى تاللاش
+	Set Colors	رەڭ بەلگىلەڭ
+	Switch Foreground and Background Colors	ئالدى ۋە تەگلىك رەڭلىرىنى ئالماشتۇرۇڭ
+	Target	نىشان
+	3 by 3 Average	3 by 3 Average
+	5 by 5 Average	5 by 5 Average
+	11 by 11 Average	11 by 11 Average
+	31 by 31 Average	31 by 31 Average
+	51 by 51 Average	51 by 51 Average
+	101 by 101 Average	101 by 101 Average
+	All Layers No Adjustments	ھەممە قەۋەتنى تەڭشەش يوق
+	Color to Alpha…	ئالفاغا رەڭ…
+	Current & Below No Adjustments	نۆۋەتتىكى ۋە تۆۋەندە تەڭشەش يوق
+	Now drag the selection onto another area	ھازىر تاللاشنى باشقا رايونغا سۆرەپ كىرىڭ
+	Point Sample	نۇقتا ئۈلگىسى
+	Sample Size:	ئۈلگە چوڭلۇقى:
+	Show Sampling Ring	ئەۋرىشكە ئۈزۈكىنى كۆرسەت
+	Dual Axis	Dual Axis
+	Diagonal	دىئاگونال
+	Transform Symmetry	سىممېترىكنى ئۆزگەرتىش
+	Rasterize svg groups deeper than	Svg گۇرۇپپىلىرىنى تېخىمۇ چوڭقۇرلاشتۇرۇڭ
+	0 turns this threshold off; SVG groups nested deeper than 100 levels are always rasterized.	0 بۇ چەكنى تاقايدۇ. SVG گۇرۇپپىلىرى 100 دىن ئارتۇق چوڭقۇر ئۇۋىسى ھەمىشە رەتلىنىدۇ.
+	Rule of Thirds	ئۈچتىن بىر قائىدىسى
+	Golden Ratio	ئالتۇن كېسىم
+	Golden Spiral	ئالتۇن پىروانە
+	Auto Show Overlay	ئاپتوماتىك كۆرسىتىش قاپلاش
+	Always Show Overlay	ھەمىشە قاپلاشنى كۆرسىتىڭ
+	Never Show Overlay	ھەرگىز قاپلاشنى كۆرسەتمەڭ
+	Cycle Overlay	دەۋرىيلىك قاپلاش
+	Cycle Orientation	دەۋرىيلىك يۆنىلىشى
+	Set the overlay options for the Crop tool	Crop قورالىنىڭ قاپلاش تاللانمىلىرىنى بەلگىلەڭ
+	Alt-click went to the desktop, which moves windows with Alt-drag. Set its window-move key to Super, or latch Alt in Window › Modifier Keys.	Alt نى چېكىش ئۈستەل يۈزىگە باردى ، ئۇ Alt- سۆرەش ئارقىلىق كۆزنەكلەرنى ھەرىكەتلەندۈرىدۇ. ئۇنىڭ كۆزنەك يۆتكىلىش كۇنۇپكىسىنى دەرىجىدىن تاشقىرى قىلىپ تەڭشەڭ ، ياكى كۆزنەك ›ئۆزگەرتكۈچ كۇنۇپكىسىدىكى Alt نى ياساڭ.
+	Color Picker (Layer Style Color)	رەڭ تاللىغۇچ (قەۋەتلىق ئۇسلۇب رەڭگى)
+	Auto Hide Notifications	ئاپتوماتىك يوشۇرۇش ئۇقتۇرۇشى
+	Notification Duration (seconds)	ئۇقتۇرۇش ۋاقتى (سېكۇنت)
+	Bundle Arrow-Key Nudges	باغلانما يا ئوق كۇنۇپكىسى
+	Nudge Bundle Pause (ms)	Nudge Bundle Pause (ms)
+	Appearance Mode	كۆرۈنۈش ھالىتى
+	Presentation	Presentation
+	Next Appearance Mode	كېيىنكى كۆرۈنۈش ھالىتى
+	Sync with system	سىستېما بىلەن ماسقەدەملەش
+	Active	ئاكتىپ
+	Color Picker (Solid Color)	رەڭ تاللىغۇچ (قاتتىق رەڭ)
+	Straighten the image by drawing a line on it	رەسىم سىزىش ئارقىلىق رەسىمنى توغرىلاڭ
+	Set additional Crop options	قوشۇمچە زىرائەت تاللانمىلىرىنى بەلگىلەڭ
+	Show Cropped Area	كېسىلگەن رايوننى كۆرسەت
+	Enable Crop Shield	Crop Shield نى قوزغىتىڭ
+	Match Canvas	كانۋا نى ماسلاشتۇرۇڭ
+	Auto Adjust Opacity	ئاپتوماتىك تەڭشەش ئىقتىدارى
+	Crop Shield color	زىرائەت قالقىنىنىڭ رەڭگى
+	Color Picker (Crop Shield Color)	رەڭ تاللىغۇچ (زىرائەت قالقىنى رەڭگى)
+	From Center	مەركىزىدىن
+	Link radii	ئۇلىنىش رادىئوسى
+	Star Ratio:	چولپان نىسبىتى:
+	Create Rectangle	تىك تۆت بۇلۇڭ ھاسىل قىلىڭ
+	Create Ellipse	Ellipse قۇرۇش
+	Create Triangle	ئۈچبۇلۇڭ قۇرۇش
+	Create Polygon	كۆپ گۈللۈك قۇرۇش
+	Pressure curve	بېسىم ئەگرى سىزىقى
+	Click to add a point, right-click to remove	چېكىش ئۈچۈن چېكىڭ ، ئوڭ تەرەپنى چېكىپ چىقىرىۋېتىڭ
+	Some brush presets could not be loaded	بەزى چوتكا ئالدىن قاچىلاشقا بولمايدۇ
+	Retry saving presets	ئالدىن ساقلاشنى قايتا سىناڭ
+	Brush preset changes are not saved: {error}	چوتكا ئالدىن تەڭشەك ئۆزگىرىشلىرى ساقلانمىدى: {error}
+	Keep this tab open to retain your brushes.	چوتكىڭىزنى ساقلاپ قېلىش ئۈچۈن بۇ بەتكۈچنى ئوچۇق قىلىڭ.
+	Browser storage is unavailable; brushes are session-only. Keep this tab open to retain them.	توركۆرگۈنى ئىشلەتكىلى بولمايدۇ چوتكىلاش پەقەت ئولتۇرۇشلۇق. بۇ بەتكۈچنى ساقلاپ قويۇڭ.
+	Saving brush presets… Keep this tab open until saving finishes.	چوتكىلاشنى ساقلاش… بۇ بەتكۈچنى تېجەپ بولغۇچە ئوچۇق قىلىڭ.
+	Reflect	ئەكىس ئەتتۈرۈش
+	Glow	پارقىراق
+	Negation	سەل قاراش
+	XOR	XOR
+	Color Burn (Paint.NET)	رەڭ كۆيۈش (Paint.NET)
+	Color Dodge (Paint.NET)	رەڭلىك دوج (Paint.NET)
+	Pro Medium	Pro Medium
+	Studio Light	Studio يورۇقلۇق
+	Stroke Options	گىرۋەك تاللانمىلىرى
+	Solid	قاتتىق
+	Dashed	Dashed
+	Dotted	چېكىت
+	Caps	Caps
+	Butt / Flat	Butt / Flat
+	Miter	Miter
+	Round	Round
+	Bevel	Bevel
+	Miter limit	Miter limit
+	Dashed line	Dashed line
+	Dash	Dash
+	Gap	Gap
+	Dash / gap lengths × stroke width	داش / بوشلۇق ئۇزۇنلۇقى × سەكتىنىڭ كەڭلىكى
+	Add pair	جۈپ قوشۇڭ
+	Remove pair	جۈپنى ئېلىۋېتىڭ
+	Dash offset	Dash offset
+	Open paths use centered strokes	ئوچۇق يوللار مەركەزلىك سەكتىنى ئىشلىتىدۇ
+	Use finite lengths and a positive pattern total	چەكلىك ئۇزۇنلۇق ۋە ئاكتىپ ئەندىزە ئىشلىتىڭ
+	No subject found — try Object Selection or the Lasso	ھېچقانداق تېما تېپىلمىدى - ئوبيېكت تاللاش ياكى Lasso نى سىناپ بېقىڭ
+	Quick Selection found nothing there	تېز تاللاش ئۇ يەردىن ھېچ نەرسە تاپالمىدى
+	Object Selection found nothing there — try a tighter rectangle	ئوبيېكت تاللاش ئۇ يەردە ھېچنېمە تاپالمىدى - تېخىمۇ تىك تۆت بۇلۇڭنى سىناپ بېقىڭ
+	No subject found — try a rectangle around the object	ھېچقانداق تېما تېپىلمىدى - جىسىمنىڭ ئەتراپىدا تىك تۆت بۇلۇڭنى سىناپ بېقىڭ
+	Appearance Settings…	كۆرۈنۈش تەڭشەكلىرى…
+	Add to favorites	ياقتۇرىدىغانلارغا قوشۇڭ
+	Remove from favorites	ياقتۇرىدىغانلاردىن ئۆچۈرۈڭ
+cameraData	Make	ياساڭ
+cameraData	Model	الطراز
+cameraData	Date Taken	چېسلا
+cameraData	Exposure	نۇر مىقدارى
+cameraData	F-Stop	F-Stop
+cameraData	ISO Speed	ISO سۈرئەت
+cameraData	Focal Length	فوكۇس ئارىلىقى
+cameraData	Focal Length (35 mm)	فوكۇس ئۇزۇنلۇقى (35 مىللىمېتىر)
+cameraData	Lens	العدسة
+	Activate Panel	تاختىنى ئاكتىپلاش
+	Change Panel Group	گۇرۇپپا گۇرۇپپىسىنى ئۆزگەرتىش
+	Change Panel Layout	گۇرۇپپا ئورۇنلاشتۇرۇشىنى ئۆزگەرتىڭ
+	Close Panel	تاختاينى تاقاش
+	Dock Panel	Dock تاختا
+	Float Panel	Float تاختا
+	Move Panel	تاختىنى يۆتكەش
+	Group with	گۇرۇپپا بىلەن
+	Panel menu	گۇرۇپپا تىزىملىكى
+	Resize panel window	كۆزنەكنىڭ چوڭلۇقىنى ئۆزگەرتىڭ
+	Resize panels	تاختاينىڭ چوڭ-كىچىكلىكى
+	Use Classic Mode	كلاسسىك ھالەتنى ئىشلىتىڭ
+	Auto Center Preview	ئاپتوماتىك مەركىزى ئالدىن كۆرۈش
+	Next Document	كېيىنكى ھۆججەت
+	Previous Document	ئالدىنقى ھۆججەت
+	W x H x Resolution	كەڭلىك × ئېگىزلىك × ئېنىقلىق
+	Front Image	ئالدى تەسۋىر
+	Perspective Crop Tool	پېرسپېكتىۋىلىق كېسىش قورالى
+	Drag a box or click four corners · drag the corners onto the edges of a skewed shape · {commit} commits · Esc cancels	بىر رامكا سۆرەڭ ياكى تۆت بۇلۇڭنى چېكىڭ · بۇلۇڭلارنى يانتۇ شەكىلنىڭ گىرۋەكلىرىگە سۆرەڭ · {commit} جەزملەيدۇ · Esc بىكار قىلىدۇ
+	Artboard Tool	خىزمەت تاختىسى قورالى
+	Make Portrait	Portretit
+	Make Landscape	مەنزىرە ھاسىل قىلىڭ
+	Add New Artboard	يېڭى خىزمەت تاختىسى نى قوشۇڭ
+	Freeform Pen Tool	ئەركىن پەي قورالى
+	Curvature Pen Tool	ئەگمە پەي قورالى
+	Curve Fit:	ئەگرى سىزىق:
+	Drag: draw freehand · Release on the start point: close	سۆرەش: ھەقسىز سىزىش · باشلىنىش نۇقتىسىدا قويۇپ بېرىش: تاقاش
+	Click: smooth point · Double-click: corner · Drag a point: move · Click first point: close · {key} finish	چېكىش: سىلىق نۇقتا · قوش چېكىش: بۇلۇڭ · نۇقتىنى سۆرەش: يۆتكەش · بىرىنچى نۇقتىنى چېكىش: تاقاش · {key} تاماملاش
+	New Crop Preset…	يېڭى Crop ئالدىن تەڭشەك…
+	Delete Crop Preset…	زىرائەت ئالدىن بەلگىلەشنى ئۆچۈرۈڭ…
+	Select the crop presets to delete:	ئۆچۈرۈش ئۈچۈن زىرائەت ئالدىن تاللىشىنى تاللاڭ:
+	Select the crop presets to delete	ئۆچۈرۈش ئۈچۈن زىرائەت ئالدىن تاللىشىنى تاللاڭ
+	Enter a name for the crop preset	زىرائەت ئالدىن بېكىتىلگەن ئىسىمنى كىرگۈزۈڭ
+	There is no crop size or ratio to save	تېجەيدىغان زىرائەتنىڭ ئۆلچىمى ياكى نىسبىتى يوق
+	Search settings…	ئىزدەش تەڭشەكلىرى…
+	No matching settings	ماس كېلىدىغان تەڭشەك يوق
+	Photo Editor — Screen Color Picker	Photo Editor - ئېكران رەڭ تاللىغۇچ
+	Loading fonts…	خەت نۇسخىسىنى يۈكلەۋاتىدۇ…
+	Onion Skin	پىياز تېرىسى
+	Marching Ants	مارش چۈمۈلە
+	On Black	قارا ئۈستىدە
+	On White	ئاق ئۈستىدە
+	On Layers	قەۋەتلاردا
+	Show Edge	Edge نى كۆرسەت
+	Show Original	Original
+	F cycles the views; hold X to see the image	F دەۋرىيلىك قاراش رەسىمنى كۆرۈش ئۈچۈن X نى بېسىڭ
+	Refine Edge Brush (R)	Edge چوتكا (R)
+	Expand Detection Area	بايقاش رايونىنى كېڭەيتىش
+	Restore Original Edge	ئەسلى قىرغاقنى ئەسلىگە كەلتۈرۈڭ
+	Paint over hair or fur on the image; Alt paints the other mode	رەسىمگە چاچ ياكى تۈكلەرنى بوياش Alt باشقا ھالەتنى بويايدۇ
+	Clear Brush Strokes	چوتكىلاشنى تازىلاش
+	Show rulers	ھۆكۈمرانلارنى كۆرسەت
+	Frame Tool	كاندۇك قورالى
+	Create a new rectangular frame	يېڭى تىك تۆت بۇلۇڭلۇق رامكا ھاسىل قىلىڭ
+	Create a new elliptical frame	يېڭى ئېللىپس شەكىللىك رامكا قۇرۇڭ
+	Include in playback	قويۇشنى ئۆز ئىچىگە ئالىدۇ
+	Scale:	كۆلەم:
+	Snap to Origin	Snap to Origin
+	Click to place · Alt-click or drag off-canvas to remove	بۇ يەرنى چېكىڭ · Alt نى چېكىڭ ياكى كاناينى سۆرەپ چىقىرىۋېتىڭ
+	{n} of {max} sample points	{n} {max} ئەۋرىشكە نۇقتىلىرى
+	Emulsion Down	Emulsion Down
+	Functions	ئىقتىدارلىرى
+	Print Resolution:	بېسىش قارارى:
+	Transparency Threshold	Transparency چەك قىممىتى
+	Opacity Threshold	تۇتۇقلۇق چەك قىممىتى
+	(No neutral color exists for {mode} mode.)	({mode} ھالىتى ئۈچۈن نېيترال رەڭ مەۋجۇت ئەمەس.)
+	Drag: draw freehand · {alt}-click: straight segment · Release on the start point: close	سۆرەش: ھەقسىز سىزىش · {alt} -كۆكۈش: تۈز بۆلەك · باشلىنىش نۇقتىسىدا قويۇپ بېرىش: تاقاش
+	Fill with {mode}-neutral color (50% gray)	{mode}-نېيترال رەڭ بىلەن تولدۇرۇش (50% كۈلرەڭ)
+	Fill with {mode}-neutral color (black)	{mode}-نېيترال رەڭ بىلەن تولدۇرۇش (قارا)
+	Fill with {mode}-neutral color (white)	{mode}-نېيترال رەڭ بىلەن تولدۇرۇش (ئاق)
+	Use Previous Layer to Create Clipping Mask	ئالدىنقى قەۋەتنى ئىشلىتىپ قىستۇرما نىقاپ ھاسىل قىلىڭ
+	Amount:	مىقدارى:
+	Apply Vanishing Point ({key})	Vanishing نۇقتا ({key}) نى ئىشلىتىڭ
+	Apply the removal ({key})	چىقىرىۋېتىشنى ئىشلىتىڭ ({key})
+	Drag to draw the curve · {key}-click draws a straight line	ئەگرى سىزىق سىزىش ئۈچۈن سۆرەڭ · {key}-چېكىش تۈز سىزىق سىزىدۇ
+	Draw to modify the curve	ئەگرى سىزىقنى ئۆزگەرتىش ئۈچۈن سىزىڭ
+	Edit points to modify the curve	ئەگرى سىزىقنى ئۆزگەرتىش ئۈچۈن نۇقتىنى تەھرىرلەڭ
+	Fix the red plane first: its corners must form a convex quad	ئالدى بىلەن قىزىل ئايروپىلاننى ئوڭشاڭ: ئۇنىڭ بۇلۇڭى چوقۇم ئەگمە شەكىللىك تۆت چاسا ھاسىل قىلىشى كېرەك
+	Alt-click a plane to set the clone source	كلون مەنبەسىنى تەڭشەش ئۈچۈن ئايروپىلاننى Alt نى چېكىڭ
+	Too many clone strokes: apply Vanishing Point first	كلون سوقۇش بەك كۆپ: ئالدى بىلەن Vanishing نۇقتا نى ئىشلىتىڭ
+	Grid Size:	تور سىزىقى چوڭلۇق:
+	Light Blue	سۇس كۆك
+	Light Gray	سۇس كۈلرەڭ
+	Light Red	سۇس قىزىل
+	Medium Blue	ئوتتۇراھال كۆك
+	Merge Group	بىرلەشتۈرۈش گۇرۇپپا
+	Protect skin tones	تېرە رەڭگىنى قوغداش
+	Protect:	قوغداش:
+	Remove after each stroke	ھەر قېتىملىق سەكتىدىن كېيىن ئېلىۋېتىڭ
+	Saving {percent}	ساقلىنىۋاتىدۇ {percent}
+	Scale or rotate the moved area, then press {key}	يۆتكەلگەن رايوننى كۆلەملەشتۈرۈڭ ياكى ئايلاندۇرۇڭ، ئاندىن {key} نى بېسىڭ
+	Smooth the curve values	ئەگرى قىممەتنى راۋانلاشتۇرۇڭ
+	Strokes to remove: {n} (Enter applies, Esc cancels)	چىقىرىۋېتىش ئۈچۈن: {n} (Enter قوللىنىلىدۇ ، Esc بىكار قىلىنىدۇ)
+	The layer or its mask changed. Drag the mask onto the Trash again.	قەۋەت ياكى نىقاپ ئۆزگەردى. ماسكىنى يەنە ئەخلەت ساندۇقىغا سۆرەپ كىرىڭ.
+	Transform On Drop	تامچە ئۆزگەرتىش
+	Vanishing Point is not active	Vanishing نۇقتا ئاكتىپ ئەمەس
+	Vanishing Point: click four corners to create a plane	يوقىلىش نۇقتىسى: تۆت بۇلۇڭنى چېكىپ ئايروپىلان ھاسىل قىلىڭ
+@plural	Exported {n} swatch to {file}|Exported {n} swatches to {file}	{n} رەڭ ئەۋرىشكىسى {file} غا چىقىرىلدى
+@plural	Imported {n} brush from {group}|Imported {n} brushes from {group}	{group} گۇرۇپپىسىدىن {n} چوتكا كىرگۈزۈلدى
+@plural	Imported {n} swatch from {file}|Imported {n} swatches from {file}	{file} دىن {n} رەڭ ئەۋرىشكىسى كىرگۈزۈلدى
+@plural	Played {n} step|Played {n} steps	{n} باسقۇچ ئىجرا قىلىندى
+@plural	Saved for Web: {n} file|Saved for Web: {n} files	تور ئۈچۈن ساقلاندى: {n} ھۆججەت
+@plural	Updated {n} linked smart object changed on disk|Updated {n} linked smart objects changed on disk	دىسكىدا ئۆزگەرتىلگەن {n} ئۇلانغان ئەقلىي ئوبيېكت يېڭىلاندى
+@plural	{n} layer recorded by this comp was deleted. Update the comp, or clear the warning.|{n} layers recorded by this comp were deleted. Update the comp, or clear the warning.	بۇ بىرىكمە خاتىرىلىگەن {n} قەۋەت ئۆچۈرۈلدى. بىرىكمىنى يېڭىلاڭ ياكى ئاگاھلاندۇرۇشنى تازىلاڭ.
+@plural	{n} plane|{n} planes	{n} تەكشىلىك
+@plural	{n} preset|{n} presets	{n} ئالدىن تەڭشەك
+@plural	{n} sample point removed|{n} sample points removed	{n} ئەۋرىشكە نۇقتىسى چىقىرىۋېتىلدى
+@plural	{n} slice|{n} slices	{n} تىلىم
+@plural	{n} step|{n} steps	{n} قەدەم
+@plural	{warning} (+{n} more brush preset warning)|{warning} (+{n} more brush preset warnings)	{warning} (يەنە +{n} چوتكا ئالدىن تەڭشەك ئاگاھلاندۇرۇشى)
+@plural	{what} with {n} warning|{what} with {n} warnings	{what} ({n} ئاگاھلاندۇرۇش بىلەن)
+	Load Contours…	يۈكلەش Contours…
+	Replace Contours…	مەزمۇننى ئالماشتۇرۇڭ…
+	Save Contours…	مەزمۇننى ساقلاش…
+	Delete Contour	مەزمۇننى ئۆچۈرۈڭ
+	Loaded contours from {file}	{file} دىن قىياپەت سىزىقلىرى يۈكلەندى
+	Saved contours to {file}	قىياپەت سىزىقلىرى {file} غا ساقلاندى
+	Excluded Area	چەكلەنگەن رايون
+	Fill Settings	تەڭشەكلەرنى تولدۇرۇڭ
+	Full	تولۇق
+	Indicates	كۆرسىتىدۇ
+	Mirror	ئەينەك
+	Output Settings	چېكىنىش تەڭشەكلىرى
+	Output To	چىقىرىش
+	Rectangular	تىك تۆت بۇلۇڭ
+	Rotation Adaptation	ئايلىنىش ماسلىشىش
+	Sampling Area	ئەۋرىشكە رايونى
+	Sampling Area Options	ئەۋرىشكە رايونى تاللانمىلىرى
+	Sampling Area Overlay	ئەۋرىشكە رايونى قاپلاش
+	Sampling Brush Tool	چوتكىلاش قورالى
+	Show Sampling Area	ئەۋرىشكە رايونىنى كۆرسىتىش
+	Very High	Very High
+	Response curve	جاۋاب ئەگرى سىزىقى
+	Show home recent files	يېقىنقى ھۆججەتلەرنى كۆرسەت
+	Clear Brush Controls	چوتكا كونتروللىرىنى تازىلاش
+	Reset All Locked Settings	بارلىق قۇلۇپلانغان تەڭشەكلەرنى ئەسلىگە كەلتۈرۈڭ
+	Copy Texture to Other Tools	تېكىستنى باشقا قوراللارغا كۆچۈرۈڭ
+	Load Actions…	يۈكلەش ھەرىكەتلەر…
+	Save Actions…	ھەرىكەتلەرنى ساقلاش…
+	New Action…	يېڭى ھەرىكەت…
+	Start Recording	خاتىرىلەشنى باشلاڭ
+	Stop Recording	خاتىرىلەشنى توختىتىڭ
+	{name} (Photoshop)	{name} (Photoshop)
+	{message} ({note})	{message} ({note})
+@plural	Loaded {n} action from {file}|Loaded {n} actions from {file}	{file} دىن {n} ھەرىكەت يۈكلەندى
+@plural	{n} step has no Photo Editor equivalent yet|{n} steps have no Photo Editor equivalent yet	{n} قەدەمنىڭ تېخى Photo Editor دا تەڭدىشى يوق
+@plural	Saved {n} action to {file}|Saved {n} actions to {file}	{n} ھەرىكەت {file} غا ساقلاندى
+@plural	{n} step with no Photoshop equivalent left out|{n} steps with no Photoshop equivalent left out	Photoshop تەڭدىشى بولمىغان {n} قەدەم چىقىرىۋېتىلدى
+@plural	{n} action file loaded|{n} action files loaded	{n} ھەرىكەت ھۆججىتى يۈكلەندى
+	{set} from {file} replaced the one from {earlier}	{file} دىكى {set} ئىلگىرىكى {earlier} دىن كەلگەننىڭ ئورنىنى ئالدى
+@plural	{n} file could not be loaded: {errors}|{n} files could not be loaded: {errors}	{n} ھۆججەتنى يۈكلىگىلى بولمىدى: {errors}
+	Starting serial	تەرتىپلىك باشلاش
+	Insert Stop…	Stop Stop…
+	Save Set…	ساقلاش Set…
+	Message:	ئۇچۇر:
+	Allow Continue	داۋاملاشتۇرۇشقا يول قويۇڭ
+	Show dialog during playback	قويۇش جەريانىدا دىئالوگنى كۆرسىتىڭ
+	Select an action first	ئالدى بىلەن ھەرىكەت تاللاڭ
+	Action playback stopped	ھەرىكەت قويۇش توختىتىلدى
+	Step {step} is waiting for its dialog	{step}-قەدەم ئۆز دىئالوگىنى ساقلاۋاتىدۇ
+@plural	{n} action|{n} actions	{n} ھەرىكەت
+	Object Finder	ئوبيېكت ئىزدىگۈچى
+	No object found there — drag a rectangle around it	ئۇ يەردە ھېچقانداق نەرسە تېپىلمىدى - ئۇنىڭ ئەتراپىغا تىك تۆت بۇلۇڭ سۆرەپ كىرىڭ
+	The active layer has no pixels here — turn on Sample All Layers or select a layer with pixels	ئاكتىپ قەۋەتنىڭ بۇ يەردە پېكسىل يوق - ئۈلگە بارلىق قەۋەتلەرنى ئېچىڭ ياكى پېكسىللىق بىر قەۋەت تاللاڭ
+	Drag to pan · Scroll to zoom · Double-click to fit	قازانغا سۆرەش · چوڭايتىش ئۈچۈن سىيرىش · ماسلاشتۇرۇش ئۈچۈن قوش چېكىڭ
+	Gradient Preset Options	تەدرىجىي رەڭ ئالدىن تەڭشەك تاللانمىلار
+	Import .GRD	ئىمپورت .GRD
+	Choose a gradient file (.grd).	تەدرىجىي ھۆججەت (.grd) نى تاللاڭ.
+	Save Settings…	تەڭشەكلىرى ساقلاش…
+	Load Settings…	تەڭشەكلىرى يۈكلەش…
+	Save these settings as a Camera Raw .xmp file	بۇ تەڭشەكلەرنى كامېرا خام .xmp ھۆججىتى قىلىپ ساقلاڭ
+	Load settings from a Camera Raw .xmp file	كامېرا Raw .xmp ھۆججىتىدىن تەڭشەكلەرنى يۈكلەڭ
+	Loaded Camera Raw settings from {file}	{file} دىن Camera Raw تەڭشەكلىرى يۈكلەندى
+	Loaded Camera Raw settings from {file} ({n} not supported)	{file} دىن Camera Raw تەڭشەكلىرى يۈكلەندى ({n} قوللىمايدۇ)
+	Auto Add/Delete	ئاپتوماتىك قوشۇش/ئۆچۈرۈش
+	Don't also tick Mirror Image in Print Settings…: the two flips cancel out.	بېسىش تەڭشەكلىرىدە ئەينەك سۈرىتىنىمۇ چەكمەڭ…: بۇ ئىككى قىستۇرما ئەمەلدىن قالدۇرۇلىدۇ.
+	Print Settings…	تەڭشەكلەرنى بېسىش…
+	Remember to turn off the printer's own color management in Print Settings…	بېسىش تەڭشەكلىرىدە پرىنتېرنىڭ ئۆزىنىڭ رەڭ باشقۇرۇشىنى ئېتىۋېتىشنى ئۇنتۇپ قالماڭ.
+	Sent to {printer}	{printer} غا ئەۋەتىلدى
+	set in Print Settings…	بېسىش تەڭشەكلىرىگە تەڭشەلدى…
+	ICO is limited to 256 × 256 pixels	ICO پەقەت 256 × 256 پېكسىل بىلەنلا چەكلىنىدۇ
+	Mask Options…	نىقاب تاللانمىلىرى…
+	Layer Mask Display Options…	قەۋەت نىقاپ كۆرسىتىش تاللانمىلىرى…
+	Channel Color	قانال رەڭ
+	Color Indicates:	رەڭ كۆرسەتكۈچى:
+	Ink Characteristics	سىياھ ئالاھىدىلىكى
+	Solidity:	قاتتىقلىق:
+	Calibration	Calibration
+	Red Primary	قىزىل Primary
+	Green Primary	يېشىل Primary
+	Blue Primary	كۆك باشلانغۇچ
+	Write xmp sidecars	Xmp يان تەرەپنى يېزىڭ
+	Set the tone sliders from the image	ئاۋاز سىيرىلغۇچنى رەسىمدىن تەڭشەڭ
+	Settings from {name}	{name} تەڭشەكلىرى
+	Settings from {name}; {count} not supported: {names}	{name} تەڭشەكلىرى؛ {count} قوللىمايدۇ: {names}
+	Could not write {name}: {error}	{name} نى يازغىلى بولمىدى: {error}
+	Kept {name}: written by another application	Kept {name}: باشقا بىر پروگرامما تەرىپىدىن يېزىلغان
+	Shadow Tint	سايە رەڭ تۈسى
+	Redrawing	قايتا سىزىش
+	Memory usage percent	ئىچكى ساقلىغۇچ ئىشلىتىش نىسبىتى
+	Show Favorite Fonts	ياقتۇرىدىغان خەت نۇسخىسىنى كۆرسەت
+	No favorite fonts yet: click the star beside a font to add it.	ياقتۇرىدىغان خەت نۇسخىسى يوق: ئۇنى قوشۇش ئۈچۈن خەتنىڭ يېنىدىكى چولپاننى چېكىڭ.
+	Favorite fonts	ياقتۇرىدىغان خەت نۇسخىسى
+	Add to Favorites	ياقتۇرىدىغانلارغا قوشۇڭ
+	Remove from Favorites	ياقتۇرىدىغانلاردىن ئۆچۈرۈڭ
+	Show All Fonts	بارلىق خەت نۇسخىسىنى كۆرسەت
+	All Classes	بارلىق سىنىپلار
+	Blackletter	Blackletter
+	Decorative	بېزەك
+	Font preview:	خەت نۇسخىسىنى كۆرۈش:
+	Handwritten	قولدا يېزىلغان
+	Hide Font Classes	خەت نۇسخىسىنى يوشۇرۇش
+	Hide Styles	ئۇسلۇبنى يوشۇرۇش
+	Monospace	Monospace
+	No fonts match these filters.	بۇ سۈزگۈچلەرگە ھېچقانداق خەت نۇسخىسى ماس كەلمەيدۇ.
+	No similar fonts: the current font doesn't say what it looks like.	بۇنىڭغا ئوخشاش خەت نۇسخىسى يوق: نۆۋەتتىكى خەت نۇسخىسى ئۇنىڭ قانداقلىقىنى ئېيتمايدۇ.
+	OpenType font	OpenType خەت نۇسخىسى
+	Sans Serif	Sans Serif
+	Script	قوليازما
+	Serif	Serif
+	Show Font Classes	خەت نۇسخىسىنى كۆرسىتىش
+	Show Similar Fonts	مۇشۇنىڭغا ئوخشاش خەت نۇسخىسىنى كۆرسەت
+	Show Styles	ئۇسلۇبنى كۆرسىتىش
+	Show Variable Fonts	ئۆزگىرىشچان خەت نۇسخىسىنى كۆرسەت
+	Slab Serif	Slab Serif
+	TrueType font	TrueType خەت نۇسخىسى
+	Variable font	ئۆزگىرىشچان خەت نۇسخىسى
+	Highlight Mode	يارقىن ھالەت
+	Highlight Color	رەڭنى گەۋدىلەندۈرۈش
+	Highlight Opacity	يورۇقلۇقنى گەۋدىلەندۈرۈش
+	Shadow Mode	سايە ھالىتى
+	Shadow Color	سايە رەڭگى
+	Shadow Opacity	سايە ئوچۇقلىقى
+	Check for Updates…	يېڭىلانمىلارنى تەكشۈرۈڭ…
+	Open the release page to choose an installer for your system.	قويۇپ بېرىش بېتىنى ئېچىپ سىستېمىڭىزغا قاچىلاش پروگراممىسىنى تاللاڭ.
+	Automatically Check for Updates	يېڭىلانمىلارنى ئاپتوماتىك تەكشۈرۈڭ
+	Use the embedded profile ({profile})	قىستۇرۇلغان ئارخىپنى ئىشلىتىڭ ({profile})
+	Convert to the working space ({profile})	خىزمەت بوشلۇقىغا ئايلاندۇرۇش ({profile})
+	Remember this choice for future images	كەلگۈسىدىكى رەسىملەر ئۈچۈن بۇ تاللاشنى ئېسىڭىزدە تۇتۇڭ
+	Turn the prompt back on with Ask On Mismatch in Edit › Color Settings.	تەھرىرلەش ›رەڭ تەڭشىكىدىكى ماسلاشماسلىقنى سوراڭ.
+	Button Mode	Button ھالەت
+	Button Mode On	Button ھالەت On
+	Darken Interface	قاراڭغۇلاشتۇرۇش كۆرۈنمە يۈز
+	Lighten Interface	يورۇتۇش كۆرۈنمە يۈز
+	Technique	تېخنىكا
+	Chisel Hard	Chisel Hard
+	Chisel Soft	Chisel Soft
+	Open color-less EXR as ACEScg	رەڭسىز EXR نى ACEScg قىلىپ ئېچىڭ
+	Do not append "copy" to filename when saving a copy	بىر نۇسخا ساقلىغاندا ھۆججەت نامىغا «كۆپەيتىش» نى قوشماڭ
+	Save Full-Size Composite in .pcraft Files	.كۆپ ھۆججەتلەردە تولۇق چوڭلۇقتىكى بىرىكمىنى ساقلاڭ
+	Edit Selected Guides	تاللانغان قوللانمىلارنى تەھرىرلەش
+	Clear Selected Guides	تاللانغان قوللانمىلارنى تازىلاش
+	Bicubic Automatic	قوش كۇبلىق ئاپتوماتىك
+	Bicubic Smoother	قوش كۇبلىق سىلىقلاش
+	Bicubic Sharper	قوش كۇبلىق ئېنىقلاش
+	Pasting from other apps is unavailable	باشقا ئەپلەردىن چاپلىغىلى بولمايدۇ
+	Photo Editor can't reach the system clipboard in this session. On Wayland, a Flatpak sandbox hides the protocol that images from other apps are read through.	Photo Editor بۇ يىغىندا سىستېما چاپلاش تاختىسىغا يېتەلمەيدۇ. Wayland دا ، Flatpak قۇم ساندۇقى باشقا ئەپلەردىكى رەسىملەر ئوقۇلىدىغان كېلىشىمنى يوشۇرىدۇ.
+	To paste from other apps, start Photo Editor under XWayland: `{command}`	باشقا ئەپلەردىن چاپلاش ئۈچۈن Photo Editor نى XWayland ئاستىدا قوزغىتىڭ: `{command}`
+	Nothing to paste: Photo Editor can't read the system clipboard here	چاپلاشقا ھېچنېمە يوق: Photo Editor بۇ يەردىكى سىستېما چاپلاش تاختىسىنى ئوقۇيالمايدۇ
+	Delete this set	بۇ توپنى ئۆچۈرۈڭ
+	New Set…	يېڭى Set…
+	Photo Editor Defaults	Photo Editor كۆڭۈلدىكى قىممىتى
+	Save a list of these shortcuts as a web page	بۇ قىسقا يوللارنىڭ تىزىملىكىنى تور بەت سۈپىتىدە ساقلاڭ
+	Save the changes to this set	بۇ يۈرۈشلۈك ئۆزگەرتىشلەرنى ساقلاڭ
+	Save these shortcuts as a .kys file	بۇ قىسقا يوللارنى .kys ھۆججىتى قىلىپ ساقلاڭ
+	Save these shortcuts as a new set	بۇ قىسقا يوللارنى يېڭى بىر يۈرۈش قىلىپ ساقلاڭ
+	Set deleted.	ئۆچۈرۈلدى.
+	Set saved.	ساقلاندى.
+	Set:	Set:
+	Summarize…	خۇلاسە…
+	There are too many sets: delete one first.	بەك كۆپ يۈرۈشلۈكلىرى بار: ئالدى بىلەن بىرنى ئۆچۈرۈڭ.
+	set name	set name
+	{set} (modified)	{set} (ئۆزگەرتىلگەن)
+	Show file name in title	ماۋزۇدا ھۆججەت نامىنى كۆرسەت
+	50% Threshold	50% چەك قىممىتى
+	Pattern Dither	نەقىش Dither
+	Diffusion Dither	Diffusion Dither
+	Halftone Screen	Halftone ئېكرانى
+	Custom Pattern	ئىختىيارىي نەقىش
+	Frequency:	چاستوتىسى:
+	Lines/Inch	Lines / Inch
+	Lines/Centimeter	قۇر / سانتىمېتىر
+	Ellipse	Ellipse
+	Add “copy” to Copied Layers and Groups	كۆچۈرۈلگەن قەۋەت ۋە گۇرۇپپىلارغا «كۆپەيتىش» نى قوشۇڭ
+	Animation Options	Animation تاللانمىلار
+	Entire Document	پۈتۈن ھۆججەت
+	Expand New Effects	يېڭى ئۈنۈمنى كېڭەيتىش
+	Filter Options	سۈزگۈچ تاللانمىلىرى
+	Layer Bounds	قەۋەت Bound
+	Layers Panel Options	قەۋەت تاختىسى تاللانمىلىرى
+	New Artboard…	يېڭى خىزمەت تاختىسى…
+	New Group…	يېڭى گۇرۇپپا…
+	Prevent Auto-Nesting	ئاپتوماتىك ئۇۋىنىڭ ئالدىنى ئېلىش
+	Preview on canvas when reordering layers	قەۋەتلارنى رەتلىگەندە كانايدا ئالدىن كۆرۈش
+	Show Layers	قەۋەتلەرنى كۆرسىتىش
+	Show layer mask badges	قەۋەت نىقاپ بەلگىسىنى كۆرسەت
+	Thumbnail Contents	كىچىك مەزمۇنلار
+	Thumbnail Size	Thumbnail چوڭلۇق
+	Use Default Masks on Fill Layers	تولدۇرۇش قەۋىتىدىكى كۆڭۈلدىكى نىقاپ ئىشلىتىڭ
+	Blending Options ({filter})	ئارىلاشتۇرۇش تاللانمىلىرى ({filter})
+	Hide the layer's effects and Smart Filters  ({key}-click: all layers)	قەۋەت ئۈنۈملىرى ۋە ئەقلىي سۈزگۈچلەرنى يوشۇرۇش ({key}-چېكىش: بارلىق قەۋەتلەر)
+	Opacity must be between 0% and 100%.	ئوپراتسىيە چوقۇم% 0 دىن% 100 كىچە بولۇشى كېرەك.
+	Dissolve is approximated: it blends without Photoshop's dither.	پارچىلىنىش تەخمىنىي بولىدۇ: ئۇ Photoshop نىڭ ئۇدۇلسىز ئارىلاشتۇرۇلىدۇ.
+	Show the layer's effects and Smart Filters  ({key}-click: all layers)	قەۋەت ئۈنۈملىرى ۋە ئەقلىي سۈزگۈچلەرنى كۆرسىتىش ({key}-چېكىش: بارلىق قەۋەتلەر)
+	The document or Smart Filter changed. Reopen its dialog.	ھۆججەت ياكى ئەقلىي سۈزگۈچ ئۆزگەرتىلدى. ئۇنىڭ دىئالوگىنى ئېچىڭ.
+	Wait for the current job to finish.	نۆۋەتتىكى خىزمەتنىڭ تاماملىنىشىنى ساقلاڭ.
+	Accept and Go to Conflict	قوبۇل قىلىڭ ۋە توقۇنۇشقا بېرىڭ
+	Changes undone.	ئەمەلدىن قالدۇرۇلدى.
+	Choose a new shortcut for this command, or leave it without one.	بۇ بۇيرۇق ئۈچۈن يېڭى قىسقا يول تاللاڭ ياكى ئۇنى قويماي قويۇڭ.
+	Put this command's shortcuts back as they were	بۇ بۇيرۇقنىڭ تېزلەتمىلىرىنى بۇرۇنقىدەكلا قويۇڭ
+	Take the shortcut from the other command and select it	باشقا بۇيرۇقتىن تېزلەتمىنى ئېلىپ تاللاڭ
+	Undo Changes	ئەمەلدىن قالدۇرۇش
+	{shortcut} is reserved by the system and can't be assigned.	{shortcut} سىستېما تەرىپىدىن زاپاسلانغان، تەقسىملەشكە بولمايدۇ.
+	Low-Latency Drawing (vsync off, applies at next launch)	تۆۋەن چاستوتىلىق رەسىم سىزىش (vsync off ، كېيىنكى بازارغا سېلىنىدۇ)
+	Free Transform is still being applied; try again when it has finished.	ھەقسىز ئۆزگەرتىش يەنىلا قوللىنىلىۋاتىدۇ. ئۇ تاماملانغاندىن كېيىن قايتا سىناڭ.
+	The transform couldn't be applied.	ئۆزگەرتىشنى قوللىنىشقا بولمايدۇ.
+	Its layers need {needed} of GPU memory; the budget leaves them {budget}.	ئۇنىڭ قەۋەتلىرىگە {needed} GPU ئەسلىكى كېرەك؛ خامچوتتا {budget} قالدى.
+	Set GPU Memory in Preferences › Performance to what your graphics card can hold, at most 3/8 of its memory. Automatic follows Memory Usage, within a quarter of this computer's memory and 3/8 of the card's, and doesn't count the document against a card whose memory is known. The status bar shows GPU Memory Full while they don't fit.	مايىللىقتا GPU ئىچكى ساقلىغۇچنى تەڭشەڭ ›گرافىك كارتىڭىزنى ساقلىيالايدىغان ئىقتىدار ، ئەڭ كۆپ بولغاندا 3/8 ئىچكى ساقلىغۇچ. ئاپتوماتىك ئىچكى ساقلىغۇچ ئىشلىتىشكە ئەگىشىدۇ ، بۇ كومپيۇتېرنىڭ تۆتتىن بىر قىسمى ۋە كارتىنىڭ 3/8 قىسمى ئىچىدە ، ھەمدە ئىچكى ساقلىغۇچنى بىلىدىغان كارتا بىلەن ھۆججەتنى ھېسابلىمايدۇ. ھالەت بالدىقى ماس كەلمىگەن ۋاقىتتا GPU ئىچكى ساقلىغۇچنى تولۇق كۆرسىتىدۇ.
+	GPU Memory Full	GPU ئىچكى ساقلىغۇچ تولۇق
+	The layers need {needed} of GPU memory and may hold {budget}, so edits that redraw the whole document do it on the CPU. Click to set GPU Memory.	قەۋەتلەرگە {needed} GPU ئەسلىكى كېرەك، ئەمما {budget} سىغىدۇ، شۇڭا پۈتۈن پۈتۈكنى قايتا سىزىش CPU دا ئىجرا بولىدۇ. GPU ئەسلىكىنى تەڭشەش ئۈچۈن چېكىڭ.
+	GPU memory budget: {budget}	GPU ئەسلەك خامچوتى: {budget}
+	Graphics memory: {size}	گرافىك ئەسلىكى: {size}
+	This document's layers: {needed} of {budget} for layers	بۇ پۈتۈكنىڭ قەۋەتلىرى: قەۋەتلەر ئۈچۈن {budget} دىن {needed}
+	This document's layers need {needed} but may hold {budget}: whole-document redraws use the CPU	بۇ پۈتۈكنىڭ قەۋەتلىرىگە {needed} كېرەك، ئەمما {budget} سىغىدۇ: پۈتۈن پۈتۈكنى قايتا سىزىش CPU نى ئىشلىتىدۇ
+	GPU Memory (MB, 0 = Automatic)	GPU ئىچكى ساقلىغۇچ (MB, 0 = ئاپتوماتىك)
+	Scratch Size Limit (MB, 0 = No Limit)	سىزىلغان چوڭلۇق چەكلىمىسى (MB, 0 = چەكلىمىسى يوق)
+	{path}: the path is not valid Unicode; save under another name.	{path}: بۇ يول ئىناۋەتلىك Unicode ئەمەس؛ باشقا نامدا ساقلاڭ.
+	{name} was changed by another app after it was opened or saved here.	{name} بۇ يەردە ئېچىلغاندىن كېيىن ساقلانغاندىن كېيىن باشقا بىر ئەپ تەرىپىدىن ئۆزگەرتىلدى.
+	Replace it with this document, or cancel and use File › Save As to keep both.	ئۇنى بۇ ھۆججەتكە ئالماشتۇرۇڭ ، ياكى ھۆججەت ›نى ساقلاش ۋە ئىشلىتىش ئارقىلىق ھەر ئىككىسىنى ساقلاپ قويۇڭ.
+	Decrease Brush Size	چوتكا كۆلىمىنى كىچىكلىتىش
+	Increase Brush Size	چوتكا رازمېرىنى ئاشۇرۇش
+	Decrease Brush Hardness	چوتكىنىڭ قاتتىقلىقىنى تۆۋەنلىتىڭ
+	Increase Brush Hardness	چوتكىنىڭ قاتتىقلىقىنى ئاشۇرۇش
+	Demosaic	Demosaic
+	How the camera's color filter mosaic is filled in. It is applied when the file opens; the preview shows the method it was opened with.	كامېرانىڭ رەڭ سۈزگۈچ موزايكىسى قانداق تولدۇرۇلدى. ھۆججەت ئېچىلغاندا قوللىنىلىدۇ ئالدىن كۆرۈش ئۇنىڭ ئاچقان ئۇسۇلىنى كۆرسىتىپ بېرىدۇ.
+	AHD (adaptive homogeneity)	AHD (ماسلىشىشچان ئوخشاشلىق)
+	Malvar–He–Cutler	Malvar - He - Cutler
+	Hirakawa–Parks: the cleanest edges and the least color fringing, the slowest.	ھىراكاۋا - باغچا: ئەڭ پاكىز گىرۋەك ۋە رەڭگى ئەڭ تۆۋەن ، ئەڭ ئاستا.
+	Gradient-corrected interpolation: sharp and fast, with some color fringing on fine detail.	تەدرىجىي تۈزىتىلگەن ئىنتېرپوللاش: ئۆتكۈر ھەم تېز ، ئىنچىكە ھالقىلاردا بەزى رەڭلەر بار.
+	The fastest and the softest, with color fringing on fine detail.	ئەڭ تېز ۋە ئەڭ يۇمشاق ، ئىنچىكە ئىنچىكە ھالقىلاردا رەڭگى بار.
+	“{name}” already exists. Replace it?	«{name}» ئاللىقاچان مەۋجۇت. ئالماشتۇرامسىز؟
+	The name in the save dialog was “{name}”.	ساقلاش دىئالوگىدىكى ئىسىم «{name}» ئىدى.
+	Previous Brush	ئالدىنقى چوتكا
+	Next Brush	كېيىنكى چوتكا
+	First Brush	First چوتكا
+	Last Brush	ئاخىرقى چوتكا
+	Preview size	ئالدىن كۆرۈش چوڭلۇقى
+	Memory Usage	ئىچكى ساقلىغۇچ ئىشلىتىش
+	Per-document RAM limit (MB)	ھەر بىر ھۆججەتنىڭ ئىچكى ساقلىغۇچ چېكى (MB)
+	Installed RAM: {ram} MB; this limit: {percent}%	ئورنىتىلغان RAM: {ram} MB؛ بۇ چەك: {percent}%
+	Limits each open document's pixels plus History. Oldest undo states are discarded when the limit is exceeded.	ھەر بىر ئوچۇق ھۆججەتنىڭ پىكسېللىرى ۋە تارىخ. چەكتىن ئېشىپ كەتكەندە ئەڭ كونا ئەمەلدىن قالدۇرۇلغان دۆلەتلەر تاشلىۋېتىلىدۇ.
+	Applies immediately when saved. Memory is not reserved in advance.	ساقلىغاندا دەرھال قوللىنىلىدۇ. ئىچكى ساقلىغۇچ ئالدىن ساقلانمايدۇ.
+	With GPU Memory set to Automatic, this also limits the GPU layer budget. That budget is capped at one quarter of installed RAM and, when known, three eighths of the graphics card's memory, with a 512 MB minimum. Raising this limit beyond those caps does not increase the GPU budget.	GPU ئىچكى ساقلىغۇچ ئاپتوماتىك قىلىپ تەڭشەلگەندە ، بۇ GPU قەۋىتى خامچوتىنىمۇ چەكلەيدۇ. بۇ خامچوت قاچىلانغان RAM نىڭ تۆتتىن بىر قىسمىغا چەك قويۇلغان بولۇپ ، مەلۇم بولغاندا ، گرافىك كارتىنىڭ ئىچكى ساقلىغۇچنىڭ سەككىزدىن ئۈچ قىسمى ، ئەڭ تۆۋەن بولغاندا 512 MB. بۇ چەكتىن ئېشىپ كېتىش GPU خامچوتىنى ئاشۇرمايدۇ.
+	Use	ئىشلىتىش
+	In Front	ئالدىدا
+	Behind	كەينىدە
+	DDS Options	DDS تاللانمىلىرى
+	Generate Mipmaps	Mipmaps ھاسىل قىلىڭ
+	There is no color table to save.	ساقلايدىغان رەڭلىك جەدۋەل يوق.
+@plural	Saved {n} color to {file}|Saved {n} colors to {file}	{n} رەڭ {file} غا ساقلاندى
+	GPU adapter	GPU ماسلاشتۇرغۇچ
+smartSvg	Choose executable…	ئىجرا قىلغىلى بولىدىغان…
+smartSvg	Choose the application used to edit this SVG:	بۇ SVG نى تەھرىرلەش ئۈچۈن ئىشلىتىلىدىغان پروگراممىنى تاللاڭ:
+smartSvg	Edit SVG Smart Object	SVG ئەقلىي ئوبيېكتنى تەھرىرلەڭ
+smartSvg	Other application	باشقا قوللىنىشچان پروگراممىلار
+smartSvg	Photo Editor (internal editor)	Photo Editor (ئىچكى تەھرىرلىگۈچى)
+smartSvg	SVG editor opened. Save the SVG to update this Smart Object.	SVG تەھرىرلىگۈچ ئېچىلدى. SVG نى تېجەپ بۇ ئەقلىي ئوبيېكتنى يېڭىلاڭ.
+smartSvg	Save to the opened SVG file. Each saved change becomes one undo step in Photo Editor.	ئېچىلغان SVG ھۆججىتىگە ساقلاڭ. ھەر بىر ساقلانغان ئۆزگىرىش Photo Editor دىكى بىر ئەمەلدىن قالدۇرۇش باسقۇچىغا ئايلىنىدۇ.
+smartSvg	Stop syncing this Smart Object	بۇ ئەقلىي ئوبيېكتنى ماسقەدەملەشنى توختىتىڭ
+smartSvg	Updates wait while another document or an editing dialog is active.	يېڭىلاش باشقا ھۆججەت ياكى تەھرىرلەش دىئالوگى ئاكتىپ ھالەتتە ساقلايدۇ.
+smartSvg	AI/PDF/EPS contents will be edited as SVG. Saving replaces the embedded source; format-specific features may change.	AI / PDF / EPS مەزمۇنى SVG قىلىپ تەھرىرلىنىدۇ. تېجەش قىستۇرما مەنبەنىڭ ئورنىنى ئالىدۇ. پىچىمقا خاس ئىقتىدارلار ئۆزگىرىشى مۇمكىن.
+@plural	Imported {n} style from {file}|Imported {n} styles from {file}	{file} دىن {n} ئۇسلۇب كىرگۈزۈلدى
+@plural	Exported {n} style to {file}|Exported {n} styles to {file}	{n} ئۇسلۇب {file} غا چىقىرىلدى
+	Import Styles…	ئۇسلۇبلارنى ئەكىرىش…
+	Export Selected Styles…	تاللانغان ئۇسلۇبلارنى چىقىرىش…
+	Export Styles…	چىقىرىش ئۇسلۇبى…
+	{file} is not a style library (.asl)	{file} ئۇسلۇب كۈتۈپخانىسى (.asl) ئەمەس
+	Confirm or cancel the open action step dialog first	ئالدى بىلەن ئوچۇق ھەرىكەت قەدەم سۆزلىشىش رامكىسىنى جەزملەشتۈرۈڭ ياكى ئەمەلدىن قالدۇرۇڭ
+	Pro Medium Gray	Pro Medium كۈلرەڭ
+	Solarized	Solarized
+	Breeze	شامال
+	Pro Light Gray	Pro يورۇقلۇق Grey
+	Pro Light	Pro يورۇقلۇق
+	Resize Windows to Fit	كۆزنەكلەر نى ماسلاشتۇرۇش
+	EXR	EXR
+	Automatic paragraph direction	ئاپتوماتىك ئابزاس يۆنىلىشى
+	Left-to-right paragraph direction	سولدىن ئوڭغا ئابزاس يۆنىلىشى
+	Right-to-left paragraph direction	ئوڭدىن سولغا ئابزاس يۆنىلىشى
+	Not rendered: this adjustment ({key}) is kept as imported.	كۆرسىتىلمىدى: بۇ تەڭشەك ({key}) كىرگۈزۈلگەن ھالىتى بويىچە ساقلاندى.
+	Print preview image	بېسىپ چىقىرىشنى ئالدىن كۆرۈش تەسۋىرى
+	Hue Cube	رەڭگى كۇبى
+	Brightness Cube	يورۇقلۇق كۇبى
+	Color Wheel	رەڭ چەمبىرىكى
+	RGB Sliders	RGB سىيرىلغۇچ
+	HSB Sliders	HSB سىيرىلغۇچ
+	CMYK Sliders	CMYK سىيرىلغۇچ
+	Lab Sliders	Lab سىيرىغۇچلىرى
+	Web Color Sliders	تور رەڭ سىيرىغۇچلىرى
+	Copy Color as HTML	رەڭنى HTML شەكلىدە كۆچۈرۈش
+	Copy Color's Hex Code	رەڭنىڭ 16 لىك كودىنى كۆچۈرۈش
+	RGB Spectrum	RGB Spectrum
+	CMYK Spectrum	CMYK Spectrum
+	Grayscale Ramp	كۈلرەڭ گىرادېنتى
+	Current Colors	نۆۋەتتىكى رەڭلەر
+	Make Ramp Web Safe	تور ئۈچۈن بىخەتەر رەڭ سىزىقى قىلىش
+	The path was kept as the Work Path	يول خىزمەت يولى سۈپىتىدە ساقلاندى
+	The path was discarded	يول تاشلىۋېتىلدى
+	Art History Brush Tool	سەنئەت تارىخى چوتكا قورالى
+	Tight Short	زىچ قىسقا
+	Tight Medium	زىچ ئوتتۇرا
+	Tight Long	زىچ ئۇزۇن
+	Loose Medium	بوش ئوتتۇرا
+	Loose Long	بوش ئۇزۇن
+	Dab	داغ چوتكا
+	Tight Curl	Tight Curl
+	Loose Curl	Loose Curl
+	Stylized dabs from a history state	تارىخى ھالەتتىن ئۇسلۇبلاشقان چوتكا ئىزلىرى
+	Font size presets	خەت نۇسخىسى چوڭلۇقى قېلىپلىرى
+	Leading presets	قۇر ئارىلىقى قېلىپلىرى
+	Tracking presets	ھەرپ ئارىلىقى قېلىپلىرى
+	The GPU compositor is still being prepared	GPU كومپوزىتورى ھازىرمۇ تەييارلىنىۋاتىدۇ
+	Invalid numeric entry. An integer between {min}% and {max}% is required. Previous value was inserted.	ئىناۋەتسىز سان. {min}% بىلەن {max}% ئارىلىقىدىكى پۈتۈن سان بولۇشى كېرەك. ئالدىنقى قىممەت ئەسلىگە كەلتۈرۈلدى.
+	Color Aware	رەڭ سېزىمچان
+	Decontaminate Colors	رەڭ بۇلغىنىشىنى تۈزىتىش
+	Edge Detection	گىرۋەك بايقاش
+	Global Refinements	ئومۇمىي ئىنچىكىلەشتۈرۈش
+	High Quality Preview	يۇقىرى سۈپەتلىك ئالدىن كۆرۈش
+	Object Aware	نەڭ سېزىمچان
+	Real-Time Refinement	دەل ۋاقتىدا ئىنچىكىلەشتۈرۈش
+	Refine Edge Brush Tool	گىرۋەك ئىنچىكىلەشتۈرۈش چوتكا قورالى
+	Refine Hair	چاچ تالالىرىنى ئىنچىكىلەشتۈرۈش
+	Refine Mode	ئىنچىكىلەشتۈرۈش ھالىتى
+	Remember Settings	تەڭشەكلەرنى ئېسىدە تۇتۇش
+	View Mode	كۆرۈنۈش ھالەت
+	Object Aware needs a segmentation model, which isn't available yet	نەڭ سېزىمچان ھالەت ئۈچۈن بۆلەك مودېلى لازىم، ئۇ تېخى تەمىنلەنمىگەن
+	Refine Hair needs hair detection, which isn't available yet	چاچ ئىنچىكىلەشتۈرۈش ئۈچۈن چاچ بايقاش ئىقتىدارى لازىم، ئۇ تېخى تەمىنلەنمىگەن
+	Select and Mask was closed: its document is no longer the active one	تاللاش ۋە نىقاب تاقالدى: ئۇنىڭ ھۆججىتى ئەمدى ئاكتىپ ئەمەس
+	Select and Mask was closed: another layer was selected	تاللاش ۋە نىقاب تاقالدى: باشقا قەۋەت تاللاندى
+	Move effect up	ئۈنۈمنى يۇقىرىغا يۆتكەش
+	Move effect down	ئۈنۈمنى تۆۋەنگە يۆتكەش
+	Delete effect	ئۈنۈمنى ئۆچۈرۈش
+	Current Layer:	نۆۋەتتىكى قەۋەت:
+	Underlying Layer:	ئاستىنقى قەۋەت:
+	Drag to move the selected path	تاللانغان يولنى يۆتكەش ئۈچۈن سۆرىرەڭ
+	Recently Used Colors	يېقىندا ئىشلىتىلگەن رەڭلەر
+	Stop Color	چەك رەڭگى
+	Shapes can't use patterns yet	شەكىللەرگە تېخى ئەندىزە قوللانغىلى بولمايدۇ
+	Edit Brush…	تەھرىرلەش چوتكا
+	Message	ئۇچۇر
+	Playback Options…	قويۇش تاللانمىلىرى…
+	Playback Options	قويۇش تاللانمىلىرى
+	Accelerated	تېزلىتىلگەن
+	Step by Step	قەدەممۇقەدەم
+	Pause For:	توختاپ تۇرۇش ۋاقتى:
+	Pause For	توختاپ تۇرۇش ۋاقتى
+	seconds	سېكۇنت
+	Create a single history state	يەككە تارىخ ھالىتى قۇرۇش
+	Generator enabled	ھاسىللىغۇچ ئاكتىپلاشتۇرۇلدى
+	Move Up	يۇقىرىغا يۆتكەش
+	Move Down	تۆۋەنگە يۆتكەش
+	Grid view	كۆزنەك كۆرۈنۈشى
+	List view	تىزىملىك كۆرۈنۈشى
+	On your computer	كومپيۇتېرىڭىزدا
+	New file	يېڭى ھۆججەت
+	Learn	ئۆگىنىش
+	Website	تور بېكەت
+	A frame supports affine transforms; select its image for perspective transforms	رامكا ئاففىن ئۆزگەرتىشنى قوللايدۇ؛ پېرسپېكتىۋا ئۆزگەرتىش ئۈچۈن ئىچىدىكى رەسىمنى تاللاڭ
+	A frame supports affine transforms; select its image to warp it	رامكا ئاففىن ئۆزگەرتىشنى قوللايدۇ؛ ئېگىش ئۈچۈن ئىچىدىكى رەسىمنى تاللاڭ
+	Convert to Frame…	رامكىغا ئايلاندۇرۇش…
+	Create a new custom frame	يېڭى ئىختىيارى رامكا قۇرۇش
+	Create a new polygonal frame	يېڭى كۆپ تەرەپلىك رامكا قۇرۇش
+	Create a new triangular frame	يېڭى ئۈچبۇلۇڭ رامكا قۇرۇش
+	Fit Content to Frame	مەزمۇننى رامكىغا ماسلاشتۇرۇش
+	Fit Frame to Content	رامكىنى مەزمۇنغا ماسلاشتۇرۇش
+	Frame coordinates must be finite and within 600000 pixels	رامكا كوئوردىناتى چەكلىك ۋە 600000 پىكسېل ئىچىدە بولۇشى شەرت
+	Import Image…	تەسۋىر كىرگۈزۈش…
+	Invalid frame transform	ئىناۋەتسىز رامكا ئۆزگەرتىشى
+	Invalid nested file drop	ئىناۋەتسىز ئىچكى ھۆججەت تاشلاش
+	New Frame	يېڭى رامكا
+	Replace Image…	رەسىم ئالماشتۇرۇش…
+	The frame is locked	رامكا قۇلۇپلانغان
+	The frame is unavailable	رامكا ئىشلەتكىلى بولمايدۇ
+	New Channel…	يېڭى قانال…
+	Duplicate Channel	قانالنى كۆپەيتىش
+	Delete Channel	قانالنى ئۆچۈرۈش
+	New Spot Channel…	يېڭى ئالاھىدە رەڭ قانىلى…
+	Merge Spot Channel	ئالاھىدە رەڭ قانىلىنى بىرلەشتۈرۈش
+	Channel Options…	قانال تاللانمىلىرى…
+	Split Channels	قاناللارنى ئايرىش
+	Merge Channels…	بىرلەشتۈرۈش قاناللار
+	Specify Channels:	قاناللارنى بەلگىلەش:
+	Not enough grayscale documents for this mode.	بۇ ھالەت ئۈچۈن يېتەرلىك كۈلرەڭ ھۆججەت يوق.
+	Pick a different document for each channel.	ھەر بىر قانال ئۈچۈن باشقا ھۆججەت تاللاڭ.
+	A picked document is no longer open.	تاللانغان ھۆججەتلەرنىڭ بىرى ئەمدى ئوچۇق ئەمەس.
+	A picked document is no longer a grayscale document of the same size.	تاللانغان ھۆججەتلەرنىڭ بىرى ئوخشاش چوڭلۇقتىكى كۈلرەڭ ھۆججەت ئەمەس.
+	Netscape Gray	Netscape Grey
+	Align top edges	ئۈستۈنكى گىرۋەكلەرنى توغرىلاش
+	Align vertical centers	تىك مەركەزلەرنى توغرىلاش
+	Align bottom edges	ئاستىنقى گىرۋەكلەرنى توغرىلاش
+	Distribute vertically	تىك تەقسىملەش
+	Distribute horizontally	توغرىسىغا تەقسىملەش
+	Show layer bounds on hover	مائۇس ئۈستىگە كەلگەندە قەۋەت چەكلىرىنى كۆرسىتىش
+	Expand layer group on click	چەككەندە قەۋەت گۇرۇپپىسىنى كېڭەيتىش
+	Show hover bounds from Layers	قەۋەتلەردىن گىرۋەك سىزىقىنى كۆرسىتىش
+	Saved Camera Raw settings to {file}	Camera Raw تەڭشەكلىرى {file} غا ساقلاندى
+	Save the settings to each raw's sidecar without opening it	ئاچمايلا تەڭشەكلەرنى ھەر بىر raw يانداش ھۆججىتىگە ساقلاش
+	No settings saved: these raws can't keep a sidecar here	ھېچقانداق تەڭشەك ساقلانمىدى: بۇ يەردە raw ھۆججەتلىرى يانداش ھۆججەت ساقلىيالمايدۇ
+	Some settings could not be saved; the raws stay open	بەزى تەڭشەكلەر ساقلانمىدى؛ raw ھۆججەتلىرى ئوچۇق قالىدۇ
+	Nothing to save: these raws are at their default settings	ساقلايدىغان نەرسە يوق: بۇ raw ھۆججەتلىرى كۆڭۈلدىكى تەڭشەكتە
+	Distribute Widths	كەڭلىكلەرنى تەقسىملەش
+	Distribute Heights	ئېگىزلىكلەرنى تەقسىملەش
+	Auto-nest Layers	قەۋەتلەرنى ئاپتوماتىك قاتلاش
+	Auto-size Canvas	سۈرەت كۆرۈنۈشىنى ئاپتوماتىك چوڭايتىش
+	Keep Relative Position During Layer Reordering	قەۋەت تەرتىپى ئالماشقاندا نىسپىي ئورۇننى ساقلاش
+	Shrinkwrap Canvas on Save	ساقلىغاندا سۈرەت كۆرۈنۈشىنى مەزمۇنغا يىغىش
